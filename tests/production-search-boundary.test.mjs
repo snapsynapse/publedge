@@ -75,6 +75,7 @@ test('mixed DNS, private ranges, and exhausted budgets fail before transport', a
 test('preview must be explicit loopback and cannot redirect out', async () => {
     assert.equal(previewBase('http://127.0.0.1:8088/', origin).production, false);
     assert.throws(() => previewBase('https://attacker.example/', origin), /local HTTP loopback/);
+    assert.throws(() => createTransport({ canonicalOrigin: 'http://publedge.org/', base: 'http://publedge.org/', report: () => {} }), /Canonical origin must use HTTPS/);
     const reports = [];
     const calls = [];
     const transport = createTransport({ canonicalOrigin: origin, base: 'http://127.0.0.1:8088/', limits,

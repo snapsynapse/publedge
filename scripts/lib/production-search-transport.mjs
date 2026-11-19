@@ -132,8 +132,8 @@ export function readBoundedStream(stream, maxBytes) {
 export function createTransport({ canonicalOrigin, base, report, limits = DEFAULT_LIMITS,
     lookup = (host) => dns.lookup(host, { all: true, verbatim: true }), requestOnce = nodeRequestOnce }) {
     const canonical = new URL(canonicalOrigin);
-    const { production } = previewBase(base, canonical.href);
-    const preview = new URL(base);
+    if (canonical.protocol !== 'https:') throw boundary('Canonical origin must use HTTPS');
+    const { production, base: preview } = previewBase(base, canonical.href);
     const legacyOrigins = new Set([
         `http://${canonical.host}`,
         `https://www.${canonical.host}`,
@@ -148,9 +148,6 @@ export function createTransport({ canonicalOrigin, base, report, limits = DEFAUL
         if (parsed.username || parsed.password || parsed.hash ||
             !(parsed.origin === expected || (production && allowLegacy && legacyOrigins.has(parsed.origin)))) {
             throw boundary(`unapproved request target ${parsed.href}`);
-        }
-        if (parsed.protocol !== 'https:' && !(production && allowLegacy && legacyOrigins.has(parsed.origin)) && !(!production && parsed.protocol === 'http:')) {
-            throw boundary(`unapproved request scheme ${parsed.protocol}`);
         }
         return parsed;
     }

@@ -12,7 +12,7 @@ function safePathSegment(value, label = 'path segment') {
 
 function containedPath(root, ...segments) {
     const base = path.resolve(root);
-    if (fs.existsSync(base) && fs.lstatSync(base).isSymbolicLink()) throw new Error('Symlink output root');
+    if (isSymlink(base)) throw new Error('Symlink output root');
     let current = base;
     for (const segment of segments) {
         if (typeof segment !== 'string' || path.isAbsolute(segment) || segment.includes('\\') || segment.includes('//') || segment.includes('\0')) {
@@ -25,15 +25,13 @@ function containedPath(root, ...segments) {
             if (!relative || relative.startsWith('..') || path.isAbsolute(relative)) {
                 throw new Error('Path escapes output root');
             }
-            if (fs.existsSync(current) || isBrokenSymlink(current)) {
-                if (fs.lstatSync(current).isSymbolicLink()) throw new Error('Symlink in output path');
-            }
+            if (isSymlink(current)) throw new Error('Symlink in output path');
         }
     }
     return current;
 }
 
-function isBrokenSymlink(filename) {
+function isSymlink(filename) {
     try { return fs.lstatSync(filename).isSymbolicLink(); }
     catch (error) {
         if (error.code === 'ENOENT') return false;

@@ -603,7 +603,7 @@ files:
 
   - path: scripts/check-production-search.mjs
     role: script
-    hash: sha256:5081b5eb03c2686cd4b0cc122b27fbbdb9cb5429d68cd3294a7dddd5d80762fc
+    hash: sha256:a2cfbb6ac2ba934fb0aef90be0a41edd6ce618553750cb8a4586ca14ac4829b1
     note: scripts/check-production-search.mjs
 
   - path: scripts/check-search.mjs
@@ -793,12 +793,12 @@ files:
 
   - path: scripts/lib/build-safety.js
     role: tooling
-    hash: sha256:f4311e4249e6059e6efc36dea7c533120280c8226510a41652362fea85d31b48
+    hash: sha256:5359d10f2d163ebecdf94c4aa79f60f9907b7ab01b57d568e966e07dacf883ba
     note: Output path containment and script-safe JSON encoding
 
   - path: scripts/lib/production-search-transport.mjs
     role: tooling
-    hash: sha256:2c545d33173ab6a8eab11a0b59e70678ba8e70d1aa588a25a26f0cab13a1e375
+    hash: sha256:9134315f06f3927730947d236af4b8f87b5a51963f4795101e1121720444c5b7
     note: Pinned-address, manual-redirect and bounded search transport
 
   - path: scripts/lib/content.js
@@ -1048,7 +1048,7 @@ files:
 
   - path: tests/production-search-boundary.test.mjs
     role: code
-    hash: sha256:b44c325a114ebcfe241f365338a285435013c4659f5f42db043b43dca39b7e0e
+    hash: sha256:862fb1ad8375c1a1fba09ff48d2e0b4a330a18a70ed5d5044419916ec524831f
     note: Pre-request sitemap, redirect, DNS and response-budget controls
 
   - path: tests/generated-record-schema.test.js

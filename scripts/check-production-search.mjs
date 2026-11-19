@@ -151,7 +151,7 @@ for (const sitemap of config.sitemaps || []) {
 
 const canonicals = [];
 const sitemapLastmods = new Map();
-for (const [sitemap, body] of sitemapBodies) {
+for (const body of sitemapBodies.values()) {
     for (const entry of canonicalPageLocations(body, canonicalOrigin.href, report, DEFAULT_LIMITS.pages - canonicals.length, decode)) {
         const canonical = entry.canonical;
         const lastmod = entry.lastmod;
