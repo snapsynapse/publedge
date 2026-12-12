@@ -458,7 +458,7 @@ files:
 
   - path: README.md
     role: protocol
-    hash: sha256:99d6e8e2b188bed0b75d1fdc776066056925de7c442e755cca69a7551b1e9350
+    hash: sha256:b9e7c875651dbdac28c98969ecc8ee32b96666099b91d43f2491155f8fea6030
     note: README.md
 
   - path: RELEASE_NOTES-v0.2.2.md
@@ -488,7 +488,7 @@ files:
 
   - path: INTENT.md
     role: protocol
-    hash: sha256:11d7a2adf2fcef4640fcb8d406863f91e7d5c48a21afdd1cee4d7c0ab7261b65
+    hash: sha256:ba80b0edee25435deea5466723c2f5d1d24fd4f4172fc921fefd9e81121397a3
     note: INTENT.md
 
   - path: SECURITY.md

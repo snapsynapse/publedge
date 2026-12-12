@@ -1,5 +1,7 @@
 # PubLedge Intent
 
+Project status: Suspended (repostatus.org), as of 2026-12-10.
+
 ## Scope
 
 This file governs strategy for the PubLedge repository. Cross-portfolio strategy remains authoritative in the PAICE Foundation INTENT. Schema semantics remain authoritative in Obligation First.
