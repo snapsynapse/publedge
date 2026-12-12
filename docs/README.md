@@ -1,5 +1,7 @@
 # PubLedge
 
+[![Project Status: Suspended – Initial development has started, but there has not yet been a stable, usable release; work has been stopped for the time being but the author(s) intend on resuming work.](https://www.repostatus.org/badges/latest/suspended.svg)](https://www.repostatus.org/#suspended)
+
 [![CI](https://github.com/snapsynapse/publedge/actions/workflows/build.yml/badge.svg)](https://github.com/snapsynapse/publedge/actions/workflows/build.yml)
 [![Spec](https://img.shields.io/badge/spec-v0.2.0-blue)](PROTOCOL.md)
 [![Registry](https://img.shields.io/badge/registry-18%20instruments%20%C2%B7%2035%20obligations%20%C2%B7%208%20authorities-informational)](data/examples/instruments/)
