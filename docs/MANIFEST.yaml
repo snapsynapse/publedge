@@ -488,7 +488,7 @@ files:
 
   - path: INTENT.md
     role: protocol
-    hash: sha256:ba80b0edee25435deea5466723c2f5d1d24fd4f4172fc921fefd9e81121397a3
+    hash: sha256:f3a1b90705627c14fee722132caf1b77c5d5c9cd0a43ef11b1d7204a6b06a2d6
     note: INTENT.md
 
   - path: SECURITY.md
