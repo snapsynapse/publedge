@@ -10,7 +10,28 @@ function siteBase(config) {
 }
 
 function recordContext(config) {
-    return [OF_CONTEXT, { pub: `${siteBase(config)}/vocab/` }];
+    const vocab = `${siteBase(config)}/vocab/`;
+    return [OF_CONTEXT, {
+        pub: vocab,
+        admission_status: 'pub:admissionStatus',
+        projection_basis: 'pub:projectionBasis',
+        source_review_conflicts: 'pub:sourceReviewConflicts',
+        'pub:evidence_inputs': {
+            '@id': vocab + 'evidence_inputs',
+            '@context': {
+                // An individual input can have a different status from the projection.
+                admission_status: 'pub:inputAdmissionStatus',
+                canonical_sha256: 'pub:canonicalSha256',
+                canonical_unit: 'pub:canonicalUnit',
+                native_file_sha256: 'pub:nativeFileSha256',
+                native_path: 'pub:nativePath',
+                retained_primary_sha256: 'pub:retainedPrimarySha256',
+                review_packet_sha256: 'pub:reviewPacketSha256',
+                unresolved: 'pub:unresolved',
+                unresolved_review_state: 'pub:unresolvedReviewState'
+            }
+        }
+    }];
 }
 
 function ofUri(config, kind, id) { return `${siteBase(config)}/${kind}/${id}.json`; }

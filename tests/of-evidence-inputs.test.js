@@ -176,3 +176,35 @@ test('all Legion projections preserve the instrument limits and exclude unrelate
         assert.ok(!projectedLimits.includes(draftLimit), record['@id']);
     }
 });
+
+test('projection and evidence fields use explicit, scoped adopter predicates', () => {
+    const vocab = 'https://publedge.org/vocab/';
+    const fields = {
+        admission_status: 'pub:inputAdmissionStatus',
+        canonical_sha256: 'pub:canonicalSha256',
+        canonical_unit: 'pub:canonicalUnit',
+        native_file_sha256: 'pub:nativeFileSha256',
+        native_path: 'pub:nativePath',
+        retained_primary_sha256: 'pub:retainedPrimarySha256',
+        review_packet_sha256: 'pub:reviewPacketSha256',
+        unresolved: 'pub:unresolved',
+        unresolved_review_state: 'pub:unresolvedReviewState'
+    };
+    assert.ok(records.length);
+    for (const record of records) {
+        const [, context] = record['@context'];
+        assert.equal(context.pub, vocab);
+        assert.equal(context.admission_status, 'pub:admissionStatus');
+        assert.equal(context.projection_basis, 'pub:projectionBasis');
+        assert.equal(context.source_review_conflicts, 'pub:sourceReviewConflicts');
+        const scope = context['pub:evidence_inputs'];
+        assert.equal(scope['@id'], vocab + 'evidence_inputs');
+        assert.deepEqual(scope['@context'], fields);
+        for (const input of record['pub:evidence_inputs']) {
+            for (const key of Object.keys(input)) {
+                if (key === 'kind') continue; // Shared of:kind
+                assert.ok(Object.hasOwn(fields, key), `Unmapped evidence field ${key}`);
+            }
+        }
+    }
+});
