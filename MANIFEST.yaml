@@ -628,7 +628,7 @@ files:
 
   - path: scripts/check-of-continuity.js
     role: tooling
-    hash: sha256:464d8dfa897f0ae64165bb5e9f4065e32e1e839cf3e3e0e8c578cd5a0727f49f
+    hash: sha256:bbd6ceb009b0b11ede1509093292545877f071bc00f4267cabdc43231828cac1
     note: scripts/check-of-continuity.js
 
   - path: scripts/eval-authority-response.js
