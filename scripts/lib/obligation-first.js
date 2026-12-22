@@ -461,7 +461,23 @@ function writeJson(file, value) {
     fs.writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
 }
 
+// Supplement to the v0.2.1 baseline. The withdrawal predates that snapshot.
+const reviewedRemoval = Object.freeze({
+    id: 'https://publedge.org/determination/us-ut-oaip-jia-2026-001-issuance.json',
+    former_type: 'of:Determination',
+    reviewed: '2026-12-21',
+    reviewer: 'Sam Rogers',
+    reason: 'Unsupported issuance withdrawn for a proposed draft. The Instrument is not a successor.',
+    replacement_status: 'none',
+    evidence: ['v0.1.3', 'e605387d11073867d0d5d7ffcadb61c0036945c3', '5c3baff9ee73e984e03754d22b0f8e889a3092b3']
+});
+
 function writeObligationFirstRecords(config, recordsByKind, docsDir, generated) {
+    for (const rows of Object.values(recordsByKind)) {
+        if (rows.some(row => row['@id'] === reviewedRemoval.id)) {
+            throw new Error('Reserved withdrawn issuance identifier: ' + reviewedRemoval.id);
+        }
+    }
     if (!generated) throw new Error('writeObligationFirstRecords requires a deterministic generated timestamp');
     const apiDir = path.join(docsDir, 'api', 'v1', 'of');
     const recordsDir = path.join(apiDir, 'records');
@@ -491,6 +507,7 @@ function writeObligationFirstRecords(config, recordsByKind, docsDir, generated) 
 }
 
 module.exports = {
+    reviewedRemoval,
     OF_CONTEXT,
     buildObligationFirstRecords,
     writeObligationFirstRecords,

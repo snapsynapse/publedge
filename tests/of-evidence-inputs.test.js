@@ -208,3 +208,25 @@ test('projection and evidence fields use explicit, scoped adopter predicates', (
         }
     }
 });
+
+test('both static discovery files link to the generated naming profile', () => {
+    const path = '/.well-known/obligation-first-naming-profile.jsonld';
+    const profile = JSON.parse(fs.readFileSync(ROOT + '/docs' + path));
+    const url = new URL(path, profile.adopter).href;
+    assert.equal(require('../docs/agents.json').discovery.naming_profile, url);
+    assert.ok(fs.readFileSync(ROOT + '/docs/llms.txt', 'utf8').includes('](' + url + ')'));
+});
+
+test('withdrawn draft issuance remains reserved without a successor', t => {
+    const { reviewedRemoval, writeObligationFirstRecords } = require('../scripts/lib/obligation-first');
+    const id = 'https://publedge.org/determination/us-ut-oaip-jia-2026-001-issuance.json';
+    assert.equal(reviewedRemoval.id, id);
+    assert.equal(reviewedRemoval.replacement_status, 'none');
+    assert.equal(reviewedRemoval.replaced_by, undefined);
+    assert.equal(byId.has(id), false);
+    const dir = fs.mkdtempSync(path.join(require('node:os').tmpdir(), 'pub-withdrawal-'));
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    assert.throws(() => writeObligationFirstRecords({}, { determinations: [{ '@id': id }] }, dir, '2026-12-21'),
+        /Reserved withdrawn issuance/);
+    assert.deepEqual(fs.readdirSync(dir), []);
+});

@@ -598,7 +598,7 @@ files:
 
   - path: scripts/build.js
     role: tooling
-    hash: sha256:7507dba08fc322a16dfa6a43efc641e31fd1cac6fa4b094b41d641659d2b6b9b
+    hash: sha256:4dad90440aca97f4710fd58af43c595847628c3c68a7a7cac75ef0de1ce4c3f8
     note: scripts/build.js
 
   - path: scripts/check-production-search.mjs
@@ -823,7 +823,7 @@ files:
 
   - path: scripts/lib/obligation-first.js
     role: tooling
-    hash: sha256:728df95d8455d25b908b2a93ab16fe2210f7ec94c9f5a06d7ec4509047d3c101
+    hash: sha256:fb2f7fe29d74a2be2fc4d91ed81a40bf1318237d81fd16bdff5668b83d2571b6
     note: scripts/lib/obligation-first.js
 
   - path: scripts/lib/temporal-status.js
@@ -1083,7 +1083,7 @@ files:
 
   - path: tests/of-evidence-inputs.test.js
     role: code
-    hash: sha256:c84a5065ecdda21ea55f6a3aa672d66ac8002b803dceb2860dfccb2ed8ab905c
+    hash: sha256:363422b14e293e49b848d783d2c715a03fa0c8ffbe1e5764446649a626b1ed49
     note: Per-kind native evidence input and review-boundary regressions
 
   - path: tests/colorado-order24.test.js
