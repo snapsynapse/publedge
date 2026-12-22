@@ -77,6 +77,7 @@ Weekly checks flag overdue records and temporal inconsistencies for human review
 
 - [JSON API](https://publedge.org/api/v1/index.json): Programmatic access to all data
 - [Record schema](https://publedge.org/schema/json/record.schema.json): record.json shape, including authority_response annotations
+- [Obligation-First naming profile](https://publedge.org/.well-known/obligation-first-naming-profile.jsonld)
 - [agents.json](https://publedge.org/agents.json): Agent discovery metadata
 - [MCP discovery](https://publedge.org/.well-known/mcp.json): Installable stdio server configuration
 - [Sitemap](https://publedge.org/sitemap.xml): All pages

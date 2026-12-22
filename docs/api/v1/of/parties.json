@@ -6,7 +6,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -59,7 +76,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -112,7 +146,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -167,7 +218,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -222,7 +290,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -277,7 +362,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -338,7 +440,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -399,7 +518,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -460,7 +596,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -541,7 +694,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -622,7 +792,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -703,7 +890,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -760,7 +964,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -817,7 +1038,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
@@ -874,7 +1112,24 @@
       "@context": [
         "https://obligationfirst.org/v1/context.jsonld",
         {
-          "pub": "https://publedge.org/vocab/"
+          "pub": "https://publedge.org/vocab/",
+          "admission_status": "pub:admissionStatus",
+          "projection_basis": "pub:projectionBasis",
+          "source_review_conflicts": "pub:sourceReviewConflicts",
+          "pub:evidence_inputs": {
+            "@id": "https://publedge.org/vocab/evidence_inputs",
+            "@context": {
+              "admission_status": "pub:inputAdmissionStatus",
+              "canonical_sha256": "pub:canonicalSha256",
+              "canonical_unit": "pub:canonicalUnit",
+              "native_file_sha256": "pub:nativeFileSha256",
+              "native_path": "pub:nativePath",
+              "retained_primary_sha256": "pub:retainedPrimarySha256",
+              "review_packet_sha256": "pub:reviewPacketSha256",
+              "unresolved": "pub:unresolved",
+              "unresolved_review_state": "pub:unresolvedReviewState"
+            }
+          }
         }
       ],
       "@type": "of:Party",
