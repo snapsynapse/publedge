@@ -2259,9 +2259,10 @@
     "Instrument",
     "Obligation",
     "Party",
-    "Term"
+    "Term",
+    "Tombstone"
   ],
-  "naming_profile_version": "2.0.0",
+  "naming_profile_version": "2.0.2",
   "nested_edges": [
     [
       "https://publedge.org/instrument/us-ut-oaip-jia-2026-001.json",

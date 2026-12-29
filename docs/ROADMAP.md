@@ -7,6 +7,10 @@ status: living
 
 # PubLedge Roadmap
 
+## December 29, 2026 example retirement
+
+Two IRS examples and one SEC example left the catalog. Their 15 [identifier notices](https://publedge.org/api/v1/of/tombstones.json) preserve continuity without replacement. Earlier counts below describe the registry at the time of each entry.
+
 Living housekeeping document. Tracks what shipped, what's pending, and what's deferred. Updated as milestones move. The original workshop plan lives at [_workshop/ROADMAP.md](_workshop/ROADMAP.md) and is frozen as historical record.
 
 ## Current bounded maintenance queue
@@ -55,23 +59,20 @@ Shipped 2026-04-19 (engineering + schema session):
 Shipped 2026-04-19 (prior-art remap + spec v0.2 session):
 
 - Frontmatter spec **v0.2** in [_workshop/CONTENT-GUIDE.md](_workshop/CONTENT-GUIDE.md): decoupled top-level `@type` (artifact class) from `obligation_kind` (posture chip); locked `type:` enum to seven values; new shared "Interpretive-instrument core fields" block used by JIA/RMA/no-action/advisory/PLR; new sections 2a–2d for no-action letters, advisory opinions, PLRs, and interpretive letters; canonical `statute_anchors[]` object shape `{cite, url}`; canonical authority pattern (both `authority:` slug and `issued_by:` typed block required); added `source`, `publication_citations[]`, withdrawal triplet (`withdrawn_date` / `withdrawal_reason` / `withdrawn_by_instrument`), `redaction_level`; replaced fixed per-file disclaimer with renderer-composed disclaimer keyed off `source` + `status`
-- Three demonstration remaps under `data/examples/instruments/`:
-  - [sec-latham-watkins-rule-506c-2025.md](data/examples/instruments/sec-latham-watkins-rule-506c-2025.md) — SEC no-action letter (Rule 506(c) verification, 2025-03-12); exercises `obligation_kind: [permission]` + `reliance_scope: similarly-situated-third-parties`
-  - [cfpb-pay-to-pay-fees-2022.md](data/examples/instruments/cfpb-pay-to-pay-fees-2022.md) — CFPB advisory opinion (Pay-to-Pay Fees, Reg F, 2022-06-29); exercises `obligation_kind: [restriction]` + `reliance_scope: public` + `requesting_party: null`
-  - [irs-plr-202506001.md](data/examples/instruments/irs-plr-202506001.md) — IRS PLR 202506001 (§141 management contracts, 2025-02-07); exercises `reliance_scope: requesting-party-only` + `redaction_level: full` + PDF-only source
+- Three demonstration remaps were added. One remains in the catalog.
+  - [us-cfpb-ao-2022-001.md](data/examples/instruments/us-cfpb-ao-2022-001.md) — CFPB advisory opinion (Pay-to-Pay Fees, Reg F, 2022-06-29); exercises `obligation_kind: [restriction]` + `reliance_scope: public` + `requesting_party: null`
 - Utah us-ut-oaip-jia-0001 demo retrofitted to v0.2 frontmatter
 - [PRIOR-ART.md](PRIOR-ART.md) updated with "Reference remaps" section linking the three demo instruments
 
 Shipped 2026-04-19 (late session — Utah RMA quartet + federal expansions + ID migration):
 
-- Six new demonstration instruments under `data/examples/instruments/` ingested via `publedge-source-ingest` skill:
-  - [irs-plr-202614036.md](data/examples/instruments/irs-plr-202614036.md) — IRS adverse PLR, §501(c)(3) denial (2026-01-12); exercises `obligation_kind: [restriction]` in a PLR, dual-letter structure, `authority: irs-tege` (second distinct IRS sub-agency)
-  - [cftc-fia-cta-registration-2017.md](data/examples/instruments/cftc-fia-cta-registration-2017.md) — CFTC Letter 17-65, CTA registration / MiFID II unbundling (2017-12-11); first `type: interpretive-letter` in registry
+- Six demonstration instruments were added. Five remain in the catalog.
+  - [us-cftc-dsio-il-2017-001.md](data/examples/instruments/us-cftc-dsio-il-2017-001.md) — CFTC Letter 17-65, CTA registration / MiFID II unbundling (2017-12-11); first `type: interpretive-letter` in registry
   - [utah-elizachat-teen-mental-health-2024.md](data/examples/instruments/utah-elizachat-teen-mental-health-2024.md) — `us-ut-oaip-rma-0001`; incident-triggered 30-day cure forbearance, phased school-district rollout, pre-§13-77 GenAI disclosure anchor
   - [utah-dentacor-ai-radiograph-2025.md](data/examples/instruments/utah-dentacor-ai-radiograph-2025.md) — `us-ut-oaip-rma-0002`; scope-of-practice RMA for non-prescribing profession, single-statute forbearance (§58-69-5)
   - [utah-doctronic-rx-renewal-2025.md](data/examples/instruments/utah-doctronic-rx-renewal-2025.md) — `us-ut-oaip-rma-0003`; three-party contract, multi-statute mitigation bundle across seven prescriber chapters
   - [utah-legion-health-psych-refill-2026.md](data/examples/instruments/utah-legion-health-psych-refill-2026.md) — `us-ut-oaip-rma-0004`; two-entity participant, deferred Commencement Date (`term_start: null`), statute-renumbering straddle (§13-72-302 → §13-72-401), two-tier affiliated-provider forbearance
-- **Jurisdiction-scoped ID migration**: IDs changed from `PL-{KIND}-NNNN` to `{jurisdiction}-{authority}-{kind}-{seq}`, lowercase, with native document numbers preserved (`us-irs-plr-202506001`, `us-cftc-il-17-65`) and zero-padded sequences scoped to `{jurisdiction, kind}` by effective date (`us-ut-oaip-rma-0001`..`0004`). Bare `us` replaces `us-federal`. Schema regex patterns, `PROTOCOL.md` identifier section, `SKILL.md` Phase 4 spec, and all templates/docs updated.
+- **Jurisdiction-scoped ID migration**: IDs changed from `PL-{KIND}-NNNN` to `{jurisdiction}-{authority}-{kind}-{seq}`, lowercase, with native document numbers preserved (`us-cftc-il-17-65`) and zero-padded sequences scoped to `{jurisdiction, kind}` by effective date (`us-ut-oaip-rma-0001`..`0004`). Bare `us` replaces `us-federal`. Schema regex patterns, `PROTOCOL.md` identifier section, `SKILL.md` Phase 4 spec, and all templates/docs updated.
 - Registry totals: 10 instruments spanning 6 authorities (Utah OAIP, SEC, CFPB, IRS Chief Counsel, IRS TEGE, CFTC DSIO) and 5 instrument types (`jia`, `rma`, `no-action-letter`, `advisory-opinion`, `private-letter-ruling`, `interpretive-letter`). Every value of `obligation_kind` and `reliance_scope` is now exercised by at least one instrument.
 - [PRIOR-ART.md](PRIOR-ART.md) expanded with the four Utah RMAs + CFTC interpretive letter + IRS adverse PLR rows; count updated 3 → 9 remaps.
 
@@ -97,7 +98,7 @@ Shipped 2026-04-21 (canonical URL architecture + status vocabulary + EAL UI pari
 
 Shipped 2026-04-21 (obligations + mapping extraction):
 
-- 25 new obligation records under `data/examples/obligations/` (1 → 26 total): 6 Utah statute obligations drawn from SB 149, SB 226, HB 452, HB 320; 14 Utah OAIP RMA obligations (6 cross-RMA shared + ElizaChat, Dentacor, Doctronic/Legion-specific); 5 federal obligations (CFPB pay-to-pay, CFTC unbundled-fee, IRS incentive-fee PLR, IRS 501(c)(3) adverse PLR, SEC Rule 506(c)).
+- 25 new obligation records under `data/examples/obligations/` (1 → 26 total): 6 Utah statute obligations drawn from SB 149, SB 226, HB 452, HB 320; 14 Utah OAIP RMA obligations (6 cross-RMA shared + ElizaChat, Dentacor, Doctronic/Legion-specific); 5 federal obligations (CFPB pay-to-pay, CFTC unbundled-fee, three now-retired examples).
 - 13 new mapping entries in `data/examples/mapping/index.yml` (1 → 14): every instrument in the registry now maps to one or more obligations.
 - Homepage stats move from 1 → 26 obligations, 1 → 14 provisions mapped; `/matrix.html` shows filled cells across the full registry; `/obligations.html` groups obligations by requirement/restriction/permission; 47 `requires/*` bridge pages auto-generated.
 - SB 271 personal-identity-abuse obligation deferred — no SB 271 instrument record yet in PubLedge.

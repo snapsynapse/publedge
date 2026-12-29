@@ -876,7 +876,7 @@ function writeMcpDiscovery() {
 // aspirational: the regex patterns below are derived from the published
 // records, so `npm run validate:of` and this file cannot disagree silently.
 // PubLedge mints no Proceeding or Allegation records, so those types are absent.
-const OF_NAMING_PROFILE_VERSION = '2.0.0';
+const OF_NAMING_PROFILE_VERSION = '2.0.2';
 const OF_SPEC_APPLIES_TO = 'obligation-first >=0.6.0 <0.7.0';
 const OF_SPEC_VERSION_RANGE = '>=0.6.0, <0.7.0';
 
@@ -906,7 +906,12 @@ function writeNamingProfile() {
             Instrument: ofEntityProfile('instrument', ['citation']),
             Term: ofEntityProfile('term', ['section']),
             Obligation: ofEntityProfile('obligation', []),
-            Determination: ofEntityProfile('determination', [])
+            Determination: ofEntityProfile('determination', []),
+            Tombstone: {
+                'void:uriSpace': SITE_URL,
+                'void:uriRegexPattern': `^${SITE_URL.replace(/[.]/g, '\\$&')}(?:authority|instrument|term|obligation|determination)/[a-z0-9-]+\\.json$`,
+                crosswalks: []
+            }
         }
     };
 

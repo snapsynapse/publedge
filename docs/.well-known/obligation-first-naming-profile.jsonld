@@ -1,7 +1,7 @@
 {
   "@context": "https://obligationfirst.org/v1/context.jsonld",
   "@type": "of:NamingProfile",
-  "profileVersion": "2.0.0",
+  "profileVersion": "2.0.2",
   "appliesTo": "obligation-first >=0.6.0 <0.7.0",
   "adopter": "https://publedge.org/",
   "entities": {
@@ -45,6 +45,11 @@
       "void:uriSpace": "https://publedge.org/determination/",
       "void:uriRegexPattern": "^https://publedge\\.org/determination/[a-z0-9-]+\\.json$",
       "uriTemplate": "https://publedge.org/determination/{slug}.json",
+      "crosswalks": []
+    },
+    "Tombstone": {
+      "void:uriSpace": "https://publedge.org/",
+      "void:uriRegexPattern": "^https://publedge\\.org/(?:authority|instrument|term|obligation|determination)/[a-z0-9-]+\\.json$",
       "crosswalks": []
     }
   }

@@ -78,7 +78,7 @@ What is missing:
 - No structured connection between a PLR and the Internal Revenue Code sections it interprets.
 - Third parties cannot rely on PLRs by design, which is a feature of the tax system but limits the registry's public utility.
 
-PubLedge inherits the permanent-identifier discipline (jurisdiction-scoped IDs like `us-irs-plr-202506001` that preserve the authority's native numbering) and the explicit reliance-scope frontmatter field.
+PubLedge inherits the permanent-identifier discipline and the explicit reliance-scope frontmatter field.
 
 ## 4. CFPB Advisory Opinion Program
 

@@ -398,12 +398,12 @@ files:
 
   - path: DEFINITIONS.md
     role: protocol
-    hash: sha256:85415c7f59d0241f96505fd733cb9792aeaac0be8f2f1f595a3541d20f531dbd
+    hash: sha256:e45a4784061a9a5cba64f17e45f4e03703ae4ebdb767bd036a7e1607fce11c85
     note: DEFINITIONS.md
 
   - path: PRIOR-ART.md
     role: protocol
-    hash: sha256:306ee52453ccfdb3c9880d4b85fdd5beb3ef03f783a5d5883d9ff6b945e4b8f0
+    hash: sha256:c50ec6c519ec2c3f51ca15a46d5994a309c0539e390f08588b78aef80d2691af
     note: PRIOR-ART.md
 
   - path: PROTOCOL.md
@@ -438,7 +438,7 @@ files:
 
   - path: ROADMAP.md
     role: protocol
-    hash: sha256:d6da63a2fceb9baec63baaed58662665609f09a2d3d3a63c70990ade90f03770
+    hash: sha256:899af62f2847b0bb2fcb12b75137bed9536836cea3a42273922905f8fd1bfb02
     note: ROADMAP.md
 
   - path: INTENT.md
@@ -548,7 +548,7 @@ files:
 
   - path: scripts/build-extras.js
     role: tooling
-    hash: sha256:4fb97635f136ccc527950d62bb065e62fa8e0336593f4b7552f5114ea975a548
+    hash: sha256:06938d45991384aeea75911430ecafaef5a35ec22412b8079b605f280758b0bb
     note: scripts/build-extras.js
 
   - path: scripts/build.js
@@ -1038,7 +1038,7 @@ files:
 
   - path: tests/of-evidence-inputs.test.js
     role: code
-    hash: sha256:338d84ea6a09b4edd7ba2f9f820c23d9f1d0a691a0c6e2602732ecbe17a18810
+    hash: sha256:8a15788c1fbdf938a1382f1eb3ca98f7cc9ddaec120b7e51bca8285e62579cb1
     note: Per-kind native evidence input and review-boundary regressions
 
   - path: tests/colorado-order24.test.js
