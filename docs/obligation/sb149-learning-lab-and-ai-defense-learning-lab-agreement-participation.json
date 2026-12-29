@@ -25,8 +25,8 @@
   "@type": "of:Permission",
   "@id": "https://publedge.org/obligation/sb149-learning-lab-and-ai-defense-learning-lab-agreement-participation.json",
   "pub:id": "sb149-learning-lab-and-ai-defense-learning-lab-agreement-participation",
-  "title": "Learning Lab Agreement — Eligibility and Participation",
-  "content": "A participant, the Office and a relevant agency or eligible governmental entity may enter a regulatory mitigation agreement (RMA) or joint interpretation agreement (JIA). An RMA can allow a specified use subject to a cure period or similar remedy, reduced civil fines, or other tailored terms. Each participant remains subject to requirements outside any express waiver or modification. A JIA clarifies how a provision of state law or rule applies to the technology. The initial demonstration period may last up to twelve months. The participant may request a twelve-month extension at least thirty days before expiry, and the Office must grant or deny the request before expiry. The Office may grant up to two extensions. Counterparties include OAIP plus the relevant state agency (or the judiciary, a state-funded higher or public education institution, or a political subdivision under HB 320), and participants must satisfy five statutory eligibility prongs.",
+  "title": "Regulatory mitigation agreement as enacted",
+  "content": "As enacted, a participant using or seeking to use AI in Utah may apply under Office rules and must demonstrate eligibility under §13-70-303. The Office may grant temporary mitigation by agreement with the participant and relevant agencies. Requirements outside express waivers or modifications remain applicable. The initial term is at most 12 months. A participant may request one 12-month extension at least 30 days before the initial 12-month period ends. The Office decides the request before expiration. Maximum total duration is 24 months.",
   "created_by": [
     "https://publedge.org/term/sb149-learning-lab-and-ai-defense.json"
   ],
@@ -40,7 +40,7 @@
     ]
   },
   "source": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-  "source_locator": "Summary",
+  "source_locator": "Enrolled SB 149 §§13-70-302–303, 13-70-305",
   "source_citation": "Utah SB 149 (2024 General Session), Governor Signed March 13, 2024",
   "evidence_type": "reviewed-source-reference",
   "verified": "2026-04-21",

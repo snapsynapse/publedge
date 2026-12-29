@@ -25,8 +25,8 @@
   "@type": "of:Requirement",
   "@id": "https://publedge.org/obligation/utah-mental-health-chatbot-disclosure-2026q2-first-session-disclose-genai-on-first-session.json",
   "pub:id": "utah-mental-health-chatbot-disclosure-2026q2-first-session-disclose-genai-on-first-session",
-  "title": "Disclose GenAI on First Session",
-  "content": "Disclose plainly that the person is interacting with generative AI and not a human. When the disclosure is due depends on the Utah provision: on a clear request in a consumer transaction (§13-77-103(1)); at the start of a high-risk interaction in a regulated occupation (§13-77-103(2)-(3)); and for a mental health chatbot, before a Utah user may access its features, at the beginning of an interaction if the user has not accessed it within the previous seven days, and any time the user asks or otherwise prompts it about whether AI is being used (§13-72a-203(2)). These anchored provisions do not require re-display at every session or after 30 minutes of inactivity; the statutory seven-day absence-of-access condition remains distinct.",
+  "title": "Proposed first-access and resumption disclosure",
+  "content": "Proposed interpretation: provider displays the standardized GenAI disclosure before first access and again on session resumption after 30 minutes of inactivity. The 30-minute re-display is a proposed term stricter than the statute's seven-day trigger, not a statutory requirement.",
   "created_by": [
     "https://publedge.org/term/utah-mental-health-chatbot-disclosure-2026q2-first-session.json"
   ],

@@ -25,8 +25,8 @@
   "@type": "of:Restriction",
   "@id": "https://publedge.org/obligation/sb149-learning-lab-and-ai-defense-ai-defense-elimination.json",
   "pub:id": "sb149-learning-lab-and-ai-defense-ai-defense-elimination",
-  "title": "GenAI Is Not A Defense — Civil And Criminal",
-  "content": "For a violation of a statute administered and enforced by the Utah Division of Consumer Protection under §13-2-102, §13-77-102 precludes a defense that generative AI made the statement, undertook the act, or furthered the violation. SB 149 first enacted the civil provision at §13-2-12(2), and enrolled SB 226 placed it at §13-75-102. Criminal §76-2-107(2) separately provides that an actor may be found guilty when the actor commits an offense with generative AI’s aid or intentionally prompts or otherwise causes generative AI to commit it.",
+  "title": "Civil defense limitation",
+  "content": "For a violation of a statute administered and enforced by the Division of Consumer Protection under §13-2-1, it is no defense that generative AI made the statement, undertook the act or furthered the violation. This rule does not establish the underlying violation.",
   "created_by": [
     "https://publedge.org/term/sb149-learning-lab-and-ai-defense.json"
   ],
@@ -40,7 +40,7 @@
     ]
   },
   "source": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-  "source_locator": "Summary",
+  "source_locator": "Enrolled SB 149 §13-2-12(2)",
   "source_citation": "Utah SB 149 (2024 General Session), Governor Signed March 13, 2024",
   "evidence_type": "reviewed-source-reference",
   "verified": "2026-04-21",

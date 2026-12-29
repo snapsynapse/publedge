@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/legion-rma-obligations-ai-authorized-rx-renewal.json",
   "pub:id": "legion-rma-obligations-ai-authorized-rx-renewal",
   "title": "AI-Authorized Prescription Renewal (Utah Pilot)",
-  "content": "During the mitigation period, a participant may use its AI technology to authorize the renewal of a verified prescription for a Utah resident and issue such prescriptions to a pharmacist licensed under Utah Code §58-17b. Mitigation applies solely to the renewal workflow described in the Proposal; it does not extend to new prescriptions, other services, or products outside the authorized scope.",
+  "content": "During the mitigation period, a participant may use its AI technology to authorize the renewal of a verified prescription for a Utah resident and issue such prescriptions to a pharmacist licensed under Utah Code §58-17b. Mitigation applies solely to the renewal workflow described in the Proposal; it does not extend to new prescriptions, other services, or products outside the authorized scope. The Proposal limits this to eligible maintenance psychiatric medications for stable patients, subject to formulary exclusions, review and escalation requirements. No new prescriptions, dose changes or switching. Provider review is required after ten automated refills or six months, whichever comes first.",
   "created_by": [
     "https://publedge.org/term/legion-rma-obligations.json"
   ],
@@ -40,7 +40,7 @@
     ]
   },
   "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
-  "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+  "source_locator": "Schedule A §16.A and Schedule B",
   "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
   "evidence_type": "legacy-unreviewed-source-reference",
   "verified": "2026-04-21",

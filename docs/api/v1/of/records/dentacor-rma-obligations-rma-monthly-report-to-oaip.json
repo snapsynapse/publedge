@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/dentacor-rma-obligations-rma-monthly-report-to-oaip.json",
   "pub:id": "dentacor-rma-obligations-rma-monthly-report-to-oaip",
   "title": "RMA — Monthly Report To OAIP",
-  "content": "The four mapped agreements require a monthly report to OAIP. The agreement sets its contents. Dentacor reports dental pilot demographics, efficacy and incidents. Doctronic and Legion include prescription-renewal and clinical-review metrics. ElizaChat reports on its app demonstration.",
+  "content": "Dentacor must report monthly to OAIP. Topics include pilot demographics, efficacy, incidents, complaints and hygienist observations without protected health information.",
   "created_by": [
     "https://publedge.org/term/dentacor-rma-obligations.json"
   ],

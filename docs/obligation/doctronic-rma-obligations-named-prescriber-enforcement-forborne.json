@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/doctronic-rma-obligations-named-prescriber-enforcement-forborne.json",
   "pub:id": "doctronic-rma-obligations-named-prescriber-enforcement-forborne",
   "title": "Named-Prescriber Enforcement Forborne",
-  "content": "DOPL forgoes unlawful-conduct and unprofessional-conduct enforcement under §58-1-501(1)-(2) and related professional-licensing provisions against any provider who (1) acts solely as the named prescriber for AI-authorized renewals and (2) does not interact directly with a patient or other provider. Legion §16(D) adds a condition that the provider abides by the agreement and any agreement with the participant; Doctronic §15(D) states no such condition. The covered chapter provisions differ by agreement. Forbearance applies only to conduct authorized by the agreement.",
+  "content": "The Division will forgo enforcement of the provisions listed in the cited subsection against a provider employed or contracted by the participant solely for acting as named prescriber in reliance on the participant’s AI for prescription renewals, without direct interaction with a patient or another health care provider. This is limited forbearance.",
   "created_by": [
     "https://publedge.org/term/doctronic-rma-obligations.json"
   ],
@@ -40,7 +40,7 @@
     ]
   },
   "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/doctronic/",
-  "source_locator": "Obligations summary (Section 6 and Schedule A §16)",
+  "source_locator": "Schedule A §15.D",
   "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
   "evidence_type": "legacy-unreviewed-source-reference",
   "verified": "2026-04-21",

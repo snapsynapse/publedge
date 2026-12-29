@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/doctronic-rma-obligations-telehealth-compliance-per-proposal.json",
   "pub:id": "doctronic-rma-obligations-telehealth-compliance-per-proposal",
   "title": "Telehealth Compliance Anchored To Participant Proposal",
-  "content": "A participant operating AI-assisted prescription renewal must adhere to Utah's telehealth provider requirements in §26B-4-704, with specific subsections deemed satisfied by following protocols described in the participant's Proposal (Schedule B): Doctronic Parts 2B and 3B; Legion Proposal section 4. Certain subsections (e.g., the patient-records portability default) are inapplicable; others are substituted by Proposal-section conformance.",
+  "content": "The participant’s AI must follow Utah Code §26B-4-704 subject to the agreement’s exceptions. Following the specified protocols satisfies the corresponding requirements. Proposal Part 2B applies to subsections (2)(b), (2)(c) and (4), and Part 3B to (2)(e). The AI technology is exempt from the patient records requirement in (2)(f). Subsection (5) does not apply to the AI technology.",
   "created_by": [
     "https://publedge.org/term/doctronic-rma-obligations.json"
   ],
@@ -40,7 +40,7 @@
     ]
   },
   "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/doctronic/",
-  "source_locator": "Obligations summary (Section 6 and Schedule A §16)",
+  "source_locator": "Schedule A §16.A",
   "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
   "evidence_type": "legacy-unreviewed-source-reference",
   "verified": "2026-04-21",
