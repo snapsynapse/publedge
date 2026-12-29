@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-29",
+  "source_commit": "ec3d9dcaae957ccbf86bed02ad3cfec094837cdf",
+  "reason": "Three demonstration examples retired from the catalog by owner decision. No replacement. This is an editorial change only.",
+  "files": {
+    "data/examples/authorities/irs-chief-counsel.md": "15f4deda1cff5f9109dff32e5a755de1cdf983afe6a964973948bc8f0f802a39",
+    "data/examples/authorities/irs-tege.md": "14810026ee3543cfaa05202015da2fcbd2e92bdd907275430e81899e8cfc3d91",
+    "data/examples/authorities/sec-corpfin.md": "d23c71772b40e27a16fc8227d372343f39b5e59d59e6cb68d8c871486af71655",
+    "data/examples/instruments/us-irs-chief-counsel-plr-2025-001.md": "62b3258937a91b7aac5945a9d109989d1c52a45c0984c4ee1344e0bb55a7a743",
+    "data/examples/instruments/us-irs-tege-plr-2026-001.md": "97f54e8f04e6fb31afb5bb4dedd076faef354f05f901becdef419bd4fa7c5b9e",
+    "data/examples/instruments/us-sec-corpfin-nal-2025-001.md": "e0ffd88a0a52fc894e27315548db393bd6ffc8a3d19db7fbd6e1f4b70fae07da",
+    "data/examples/obligations/irs-501c3-dual-test-failure.md": "46dc5e0c5791926f1a59a52db356ecc77bd8157dd925c605af8dd4f605de2867",
+    "data/examples/obligations/irs-incentive-fee-not-net-profits-share.md": "207e0c196c1cd0bc24c089f37449a3b16d29fa880a4194d5c397c2e8e8d89058",
+    "data/examples/obligations/sec-reg-d-506c-verification-safe-harbor.md": "d06249a75480e12c8ea5176b1eb67ef0d210f07cb91d944e8cb3bda576571461"
+  },
+  "identifiers": {
+    "https://publedge.org/authority/irs-chief-counsel.json": "of:Authority",
+    "https://publedge.org/authority/irs-tege.json": "of:Authority",
+    "https://publedge.org/authority/sec-corpfin.json": "of:Authority",
+    "https://publedge.org/determination/us-irs-chief-counsel-plr-2025-001-issuance.json": "of:Determination",
+    "https://publedge.org/determination/us-irs-tege-plr-2026-001-issuance.json": "of:Determination",
+    "https://publedge.org/determination/us-sec-corpfin-nal-2025-001-issuance.json": "of:Determination",
+    "https://publedge.org/instrument/us-irs-chief-counsel-plr-2025-001.json": "of:Instrument",
+    "https://publedge.org/instrument/us-irs-tege-plr-2026-001.json": "of:Instrument",
+    "https://publedge.org/instrument/us-sec-corpfin-nal-2025-001.json": "of:Instrument",
+    "https://publedge.org/obligation/irs-plr-202506001-incentive-fee-irs-incentive-fee-not-net-profits-share.json": "of:Permission",
+    "https://publedge.org/obligation/irs-tege-2026-001-501c3-adverse-irs-501c3-dual-test-failure.json": "of:Restriction",
+    "https://publedge.org/obligation/sec-corpfin-nal-2025-001-rule-506c-sec-reg-d-506c-verification-safe-harbor.json": "of:Permission",
+    "https://publedge.org/term/irs-plr-202506001-incentive-fee.json": "of:Term",
+    "https://publedge.org/term/irs-tege-2026-001-501c3-adverse.json": "of:Term",
+    "https://publedge.org/term/sec-corpfin-nal-2025-001-rule-506c.json": "of:Term"
+  },
+  "created": "2026-12-29"
+}

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated": "2026-11-25T00:00:00.000Z",
-    "count": 8
+    "generated": "2026-12-29T00:00:00.000Z",
+    "count": 5
   },
   "items": [
     {
@@ -18,21 +18,6 @@
       "id": "colorado-legislature",
       "name": "Colorado General Assembly",
       "jurisdiction": "us-co"
-    },
-    {
-      "id": "irs-chief-counsel",
-      "name": "IRS Office of Chief Counsel",
-      "jurisdiction": "us"
-    },
-    {
-      "id": "irs-tege",
-      "name": "IRS Tax Exempt and Government Entities Division",
-      "jurisdiction": "us"
-    },
-    {
-      "id": "sec-corpfin",
-      "name": "SEC Division of Corporation Finance",
-      "jurisdiction": "us"
     },
     {
       "id": "utah-legislature",

@@ -141,30 +141,6 @@
   obligations:
     - cftc-unbundled-fee-not-cta-trigger
 
-- id: irs-plr-202506001-incentive-fee
-  regulation: us-irs-chief-counsel-plr-2025-001
-  authority: irs-chief-counsel
-  source_file: data/examples/instruments/us-irs-chief-counsel-plr-2025-001.md
-  source_heading: Holding
-  obligations:
-    - irs-incentive-fee-not-net-profits-share
-
-- id: irs-tege-2026-001-501c3-adverse
-  regulation: us-irs-tege-plr-2026-001
-  authority: irs-tege
-  source_file: data/examples/instruments/us-irs-tege-plr-2026-001.md
-  source_heading: Holding
-  obligations:
-    - irs-501c3-dual-test-failure
-
-- id: sec-corpfin-nal-2025-001-rule-506c
-  regulation: us-sec-corpfin-nal-2025-001
-  authority: sec-corpfin
-  source_file: data/examples/instruments/us-sec-corpfin-nal-2025-001.md
-  source_heading: Staff position
-  obligations:
-    - sec-reg-d-506c-verification-safe-harbor
-
 # --- Colorado statutes ---
 
 # Legacy identifier preserved for continuity; operative history is unresolved.

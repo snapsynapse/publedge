@@ -190,7 +190,7 @@ test('generated record schema preserves the same issued-evidence boundary', () =
 test('current admission accounting matches every emitted source collection exactly', () => {
     const result = admissionCheck.runCurrent({ root: ROOT });
     assert.deepEqual(result.errors, []);
-    assert.equal(result.total_records, 62);
+    assert.equal(result.total_records, 53);
     assert.equal(result.legacy_unreviewed_records + result.records_with_reviewed_changes, result.total_records);
 
     const counts = Object.fromEntries(['containers', 'primaries', 'authorities', 'mappings'].map(name => {
@@ -198,7 +198,7 @@ test('current admission accounting matches every emitted source collection exact
         assert.equal(payload.meta.count, payload.items.length, `${name} count must match emitted items`);
         return [name, payload.items.length];
     }));
-    assert.deepEqual(counts, { containers: 18, primaries: 35, authorities: 8, mappings: 16 });
+    assert.deepEqual(counts, { containers: 15, primaries: 32, authorities: 5, mappings: 13 });
     const ofCounts = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs/api/v1/of/index.json'), 'utf8')).counts;
     assert.equal(ofCounts.instruments, counts.containers);
     assert.equal(ofCounts.authorities, counts.authorities);
@@ -209,7 +209,7 @@ test('an unreviewed source change blocks the build and local MCP before output',
     for (const entry of ['scripts', 'data', 'mcp-server.js', 'package.json', 'project.yml']) {
         fs.cpSync(path.join(ROOT, entry), path.join(root, entry), { recursive: true });
     }
-    fs.appendFileSync(path.join(root, 'data/examples/instruments/us-sec-corpfin-nal-2025-001.md'), '\nUnreviewed claim.\n');
+    fs.appendFileSync(path.join(root, 'data/examples/instruments/us-cftc-dsio-il-2017-001.md'), '\nUnreviewed claim.\n');
 
     // This copied fixture has no owner Git history. Its receipt snapshot still
     // rejects unreviewed content; a production CI base cannot resolve here.
@@ -367,7 +367,7 @@ test('aggregate exports and derived counts keep draft and demonstration labellin
     assert.deepEqual({ source: jia.source, status: jia.status, editorial_status: jia.editorial_status }, { source: 'publedge-original-draft', status: 'proposed', editorial_status: 'draft' });
     assert.equal(summaries.find(item => item.id === 'us-ut-oaip-rma-2025-002').source, 'demonstration-remap');
     const counts = projection.countByStatus(summaries);
-    assert.equal(counts.enforcing, 10);
+    assert.equal(counts.enforcing, 7);
     assert.equal(counts.unresolved, 1);
     assert.equal(summaries.find(item => item.id === 'us-ut-oaip-rma-2025-002').status, 'unresolved');
     assert.equal(summaries.find(item => item.id === 'us-cfpb-ao-2022-001').status, 'withdrawn');
@@ -419,7 +419,7 @@ test('Obligation-First issuance determinations exclude original drafts even when
     assert.equal(determinations([remap]).length, 1);
 
     const emitted = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs/api/v1/of/index.json'), 'utf8'));
-    assert.equal(emitted.counts.determinations, 17);
+    assert.equal(emitted.counts.determinations, 14);
     const ids = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs/api/v1/of/determinations.json'), 'utf8')).determinations.map(record => record['pub:id']);
     assert.equal(ids.includes('us-ut-oaip-jia-2026-001-issuance'), false);
 });
@@ -605,4 +605,19 @@ test('the history comparison reads accepted receipts larger than one MiB', t => 
     fs.writeFileSync(filename, current);
     const result = admissionCheck.run({ root, base: 'HEAD' });
     assert.deepEqual(result.errors, [`${removedPath}: previously reviewed record lost its receipt`]);
+});
+
+test('retirement rejects reactivation and unrelated legacy disappearance', () => {
+    const plan = require('../data/admission/sources/publedge-catalog/retirements-2026-12-29.json');
+    const legacy = require('../data/admission/legacy.json');
+    assert.equal(Object.keys(plan.files).length, 9);
+    for (const [file, sha256] of Object.entries(plan.files)) {
+        assert.equal(legacy.records[file].sha256, sha256);
+        const input = {current:{[file]:{sha256}}, legacy:{...legacy,records:{[file]:{sha256}}},
+            admissions:{version:1,records:{}}};
+        assert.match(admission.validateAdmission(input).errors.join(), /retired source reintroduced/);
+        input.current = {};
+        input.legacy.records[file].sha256 = '0'.repeat(64);
+        assert.match(admission.validateAdmission(input).errors.join(), /legacy record removal/);
+    }
 });

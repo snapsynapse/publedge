@@ -78,7 +78,7 @@ What is missing:
 - No structured connection between a PLR and the Internal Revenue Code sections it interprets.
 - Third parties cannot rely on PLRs by design, which is a feature of the tax system but limits the registry's public utility.
 
-PubLedge inherits the permanent-identifier discipline (jurisdiction-scoped IDs like `us-irs-plr-202506001` that preserve the authority's native numbering) and the explicit reliance-scope frontmatter field.
+PubLedge inherits the permanent-identifier discipline and the explicit reliance-scope frontmatter field.
 
 ## 4. CFPB Advisory Opinion Program
 
@@ -125,15 +125,12 @@ The Utah Court Forms Library matters here as a model of *posture*: a state autho
 
 ## Reference remaps
 
-To show that the PubLedge schema is not Utah-specific — that the same frontmatter shape applies to existing federal-agency interpretive artifacts — three reference instruments have been retrofitted from publicly archived authority artifacts into PubLedge v0.2 frontmatter. These are demonstration remaps, not authority-issued PubLedge instruments; each carries `source: demonstration-remap` and a composed disclaimer directing readers to the official source for any reliance question.
+The catalog includes federal and Utah demonstration records. Each remap identifies its source. Consult the issuing authority for questions of reliance.
 
 | Remap | Source letter | Demonstrates |
 |---|---|---|
-| [SEC no-action letter](data/examples/instruments/sec-latham-watkins-rule-506c-2025.md) | Latham & Watkins re Rule 506(c) (2025-03-12) | `obligation_kind: [permission]`, `reliance_scope: similarly-situated-third-parties` |
-| [CFPB advisory opinion](data/examples/instruments/cfpb-pay-to-pay-fees-2022.md) | Pay-to-Pay Fees, Regulation F (2022-06-29) | `obligation_kind: [restriction]`, `reliance_scope: public`, `requesting_party: null` |
-| [IRS private letter ruling](data/examples/instruments/irs-plr-202506001.md) | PLR 202506001 re §141 management contracts (2025-02-07) | `reliance_scope: requesting-party-only`, `redaction_level: full`, PDF-only source |
-| [IRS adverse determination](data/examples/instruments/irs-plr-202614036.md) | PLR 202614036, §501(c)(3) exemption denied (2026-01-12) | `obligation_kind: [restriction]` in a PLR (adverse/denial), dual-letter structure (proposed + final), private inurement ground, `authority: irs-tege` (second distinct IRS sub-agency) |
-| [CFTC interpretive letter](data/examples/instruments/cftc-fia-cta-registration-2017.md) | CFTC Letter 17-65, CTA registration / MiFID II unbundling (2017-12-11) | `type: interpretive-letter` (first in registry), trade-association requester, cross-jurisdictional trigger (MiFID II), `authority: cftc-dsio` (first CFTC authority) |
+| [CFPB advisory opinion](data/examples/instruments/us-cfpb-ao-2022-001.md) | Pay-to-Pay Fees, Regulation F (2022-06-29) | `obligation_kind: [restriction]`, `reliance_scope: public`, `requesting_party: null` |
+| [CFTC interpretive letter](data/examples/instruments/us-cftc-dsio-il-2017-001.md) | CFTC Letter 17-65, CTA registration / MiFID II unbundling (2017-12-11) | `type: interpretive-letter` (first in registry), trade-association requester, cross-jurisdictional trigger (MiFID II), `authority: cftc-dsio` (first CFTC authority) |
 | [Utah OAIP × ElizaChat RMA](data/examples/instruments/utah-elizachat-teen-mental-health-2024.md) | ElizaChat Agreement (signed 2024-11-18) | First RMA in registry (`us-ut-oaip-rma-0001`, earliest by effective date), incident-triggered 30-day cure forbearance, phased school-district rollout, pre-§13-77 GenAI disclosure anchor (§13-2-12(4)) |
 | [Utah OAIP × Dentacor RMA](data/examples/instruments/utah-dentacor-ai-radiograph-2025.md) | Dentacor Mitigation Agreement (signed 2025-05-31) | Scope-of-practice RMA for non-prescribing profession, single-statute forbearance (§58-69-5), closed list of three diagnoses + two procedures, dual-verification AI/human concurrence |
 | [Utah OAIP × Doctronic RMA](data/examples/instruments/utah-doctronic-rx-renewal-2025.md) | Doctronic Agreement (signed 2025-10-24) | Three-party contract (OAIP + DOPL + participant), multi-statute mitigation bundle (seven prescriber chapters), permission + requirement + restriction mix in one instrument |

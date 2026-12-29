@@ -15,7 +15,7 @@ const text = bytes.toString('utf8');
 
 test('top-level mapping entries have stable units and malformed input fails closed', () => {
     const parsed = parseMappingIndex(text);
-    assert.equal(parsed.length, 16);
+    assert.equal(parsed.length, 13);
     assert.equal(parsed[0].obligations[0], 'disclose-genai-on-first-session');
     const current = admission.nativeSnapshot(FILE, bytes);
     const retargeted = admission.nativeSnapshot(FILE, Buffer.from(text.replace(

@@ -116,7 +116,7 @@ Every instrument carries two identifiers:
 - **Stable identifier** (`id` field, URL filename): `{country}-{jurisdiction}-{authority}-{type}-{YYYY}-{NNN}`. Example: `us-ut-oaip-rma-2025-001`. This is the canonical citation form; remains valid even if the URL architecture changes.
 - **Canonical URL**: `/{country}/{jurisdiction}/{authority}/{type}/{YYYY-NNN}/`. Example: `/us/utah/oaip/rma/2025-001/`. Human-browseable hierarchy.
 - **Legacy identifier** (`legacy_id` field, when applicable): the pre-migration ID preserved for redirect resolution and historical citation resolution.
-- **Official reference** (`official_ref` field, when applicable): the issuing authority's own citation convention. Example: IRS "PLR 202506001", CFTC "Letter 17-65".
+- **Official reference** (`official_ref` field, when applicable): the issuing authority's own citation convention. Example: CFTC "Letter 17-65".
 
 The `record.json` endpoint emits all identifiers alongside the full record payload and a Schema.org `LegalDocument` JSON-LD block.
 

@@ -533,6 +533,20 @@ function buildDeterminationRecords(config, data) {
         }, [container._evidence_input]));
 }
 
+const retired = require('../../data/admission/sources/publedge-catalog/retirements-2026-12-29.json');
+
+function retirementNotices(config) {
+    return Object.entries(retired.identifiers).map(([id, former_type]) => ({
+        '@context': [OF_CONTEXT, { pub: siteBase(config) + '/vocab/' }],
+        '@id': id,
+        '@type': 'of:Tombstone',
+        'pub:id': path.basename(id, '.json'),
+        former_type,
+        deprecated: true,
+        notes: 'Example retired from PubLedge on ' + retired.date + '. No replacement.'
+    }));
+}
+
 function buildObligationFirstRecords(config, data) {
     const determinations = buildDeterminationRecords(config, data);
     return {
@@ -562,7 +576,13 @@ const reviewedRemoval = Object.freeze({
 });
 
 function writeObligationFirstRecords(config, recordsByKind, docsDir, generated) {
+    recordsByKind = { ...recordsByKind, tombstones: retirementNotices(config) };
+    const stems = new Set();
     for (const rows of Object.values(recordsByKind)) {
+        for (const row of rows) {
+            if (stems.has(localId(row))) throw new Error('Duplicate flat record identifier: ' + localId(row));
+            stems.add(localId(row));
+        }
         if (rows.some(row => row['@id'] === reviewedRemoval.id)) {
             throw new Error('Reserved withdrawn issuance identifier: ' + reviewedRemoval.id);
         }
@@ -591,7 +611,11 @@ function writeObligationFirstRecords(config, recordsByKind, docsDir, generated) 
         determinations: 'determination'
     };
     for (const [kind, records] of Object.entries(recordsByKind)) {
-        for (const record of records) writeJson(path.join(docsDir, companionDirs[kind], `${localId(record)}.json`), record);
+        for (const record of records) {
+            const dir = kind === 'tombstones' ? new URL(record['@id']).pathname.split('/')[1] : companionDirs[kind];
+            if (!Object.values(companionDirs).includes(dir)) throw new Error('Invalid companion type');
+            writeJson(path.join(docsDir, dir, `${localId(record)}.json`), record);
+        }
     }
 }
 

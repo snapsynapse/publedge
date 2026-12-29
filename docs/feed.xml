@@ -5,7 +5,7 @@
     <link>https://publedge.org/</link>
     <description>Transparent recordkeeping protocol for fact-specific written interpretations between two parties — JIAs, RMAs, no-action letters, private letter rulings, and analogous instruments.</description>
     <atom:link href="https://publedge.org/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 25 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>Utah SB 149 (2024) — Artificial Intelligence Amendments</title>
       <link>https://publedge.org/us/utah/legislature/statute/2024-001/</link>
@@ -109,27 +109,6 @@
       <link>https://publedge.org/us/federal/cftc-dsio/il/2017-001/</link>
       <guid>https://publedge.org/us/federal/cftc-dsio/il/2017-001/</guid>
       <description>CFTC Letter 17-65 — CTA Registration Exemption Survives MiFID II Fee Unbundling: enforcing; source: demonstration-remap. 0 clause-level provisions indexed; this is not a count of obligations.</description>
-      <pubDate>Sun, 19 Apr 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>IRS Private Letter Ruling 202506001 — Management Contract Private Business Use (§141)</title>
-      <link>https://publedge.org/us/federal/irs-chief-counsel/plr/2025-001/</link>
-      <guid>https://publedge.org/us/federal/irs-chief-counsel/plr/2025-001/</guid>
-      <description>IRS Private Letter Ruling 202506001 — Management Contract Private Business Use (§141): enforcing; source: demonstration-remap. 0 clause-level provisions indexed; this is not a count of obligations.</description>
-      <pubDate>Sun, 19 Apr 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>IRS PLR 202614036 — Adverse Determination: §501(c)(3) Exemption Denied, Mixed-Use Facility</title>
-      <link>https://publedge.org/us/federal/irs-tege/plr/2026-001/</link>
-      <guid>https://publedge.org/us/federal/irs-tege/plr/2026-001/</guid>
-      <description>IRS PLR 202614036 — Adverse Determination: §501(c)(3) Exemption Denied, Mixed-Use Facility: enforcing; source: demonstration-remap. 0 clause-level provisions indexed; this is not a count of obligations.</description>
-      <pubDate>Sun, 19 Apr 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SEC No-Action Letter — Latham &amp; Watkins (Rule 506(c) Verification)</title>
-      <link>https://publedge.org/us/federal/sec-corpfin/nal/2025-001/</link>
-      <guid>https://publedge.org/us/federal/sec-corpfin/nal/2025-001/</guid>
-      <description>SEC No-Action Letter — Latham &amp; Watkins (Rule 506(c) Verification): enforcing; source: demonstration-remap. 0 clause-level provisions indexed; this is not a count of obligations.</description>
       <pubDate>Sun, 19 Apr 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

@@ -57,6 +57,9 @@ for (const file of findRecordJsonFiles()) {
 }
 
 for (const type of configTypes) {
+    if (!schemaTypes.has(type)) failures.push('Missing configured type in record schema: ' + type);
+    // These protocol types remain supported without a live demonstration.
+    if (['private-letter-ruling', 'no-action-letter'].includes(type)) continue;
     if (!recordTypes.has(type)) failures.push(`configured type "${type}" is not emitted by any record.json`);
 }
 for (const type of recordTypes) {

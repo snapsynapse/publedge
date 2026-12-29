@@ -61,21 +61,6 @@ files:
     hash: sha256:47978720282f317a7e9e3bc8442e483b80b11b9e9c8da0afbbc162c5b7fcdd28
     note: data/examples/authorities/colorado-legislature.md
 
-  - path: data/examples/authorities/irs-chief-counsel.md
-    role: authority
-    hash: sha256:140ce6fb936c2a1680bc861e8f2a35648a37a6e5d3a362526b1ff72616e1cab9
-    note: data/examples/authorities/irs-chief-counsel.md
-
-  - path: data/examples/authorities/irs-tege.md
-    role: authority
-    hash: sha256:cb3dbe7a81caab15581f97a431c72a4263bf1153fe72893eca2a062e8452ea03
-    note: data/examples/authorities/irs-tege.md
-
-  - path: data/examples/authorities/sec-corpfin.md
-    role: authority
-    hash: sha256:a607fa1dc00920969072a3d12b038ff41f7c2e3b077182a4488ef31a93ead586
-    note: data/examples/authorities/sec-corpfin.md
-
   - path: data/examples/authorities/utah-legislature.md
     role: authority
     hash: sha256:627652d3301589e33a0dc71818f096fc34679c08c65b671882c68e1698dff148
@@ -88,7 +73,7 @@ files:
 
   - path: .github/workflows/build.yml
     role: ci
-    hash: sha256:f4dfadfdcb1a5f159456a043a98d50989313b5663e8b2db3765882a4007936c7
+    hash: sha256:5cc2a1270182d4edc2e468e7210a2fde7852da2d9280c215c0255330912d2d26
     note: .github/workflows/build.yml
 
   - path: .github/workflows/verify.yml
@@ -138,7 +123,7 @@ files:
 
   - path: project.yml
     role: config
-    hash: sha256:b7e598ea5802352930fd9baaada04913a13d11f252c6f3e38ebb9c55cfe43f4c
+    hash: sha256:2fe7454317e94e958ff0c531385b51ff3cb60d2a715c085e41d61684bbba8f4a
     note: project.yml
 
   - path: data/examples/instruments/us-cfpb-ao-2022-001.md
@@ -165,21 +150,6 @@ files:
     role: instrument
     hash: sha256:40a7ba2708b6eb5eea01dd63ad167b208cd1c7e2b3ead8ba9526c0dfb2412e53
     note: data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md
-
-  - path: data/examples/instruments/us-irs-chief-counsel-plr-2025-001.md
-    role: instrument
-    hash: sha256:fdb1b3b30e3302f8dbb9251404c797e85c6e65afa0766e9cee688abd0b62ea8e
-    note: data/examples/instruments/us-irs-chief-counsel-plr-2025-001.md
-
-  - path: data/examples/instruments/us-irs-tege-plr-2026-001.md
-    role: instrument
-    hash: sha256:69ec685c082f53120e5efa8614086b800ecc48be8cbb5a4cd4560390ac95823d
-    note: data/examples/instruments/us-irs-tege-plr-2026-001.md
-
-  - path: data/examples/instruments/us-sec-corpfin-nal-2025-001.md
-    role: instrument
-    hash: sha256:f180079d030d1e75c7d3680e9e2b4cd0676e0a336d33e01a5b3c8701da734d23
-    note: data/examples/instruments/us-sec-corpfin-nal-2025-001.md
 
   - path: data/examples/instruments/us-ut-legislature-statute-2024-sb149.md
     role: instrument
@@ -253,7 +223,7 @@ files:
 
   - path: data/examples/mapping/index.yml
     role: mapping
-    hash: sha256:0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f
+    hash: sha256:120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357
     note: data/examples/mapping/index.yml
 
   - path: data/examples/obligations/admt-60-day-cure-period.md
@@ -371,16 +341,6 @@ files:
     hash: sha256:6b61e3a2851878f0d0a3b64c85287af94bf3e05cf145dcdfffca032e4da64a31
     note: data/examples/obligations/high-risk-ai-reasonable-care-against-algorithmic-discrimination.md
 
-  - path: data/examples/obligations/irs-501c3-dual-test-failure.md
-    role: obligation
-    hash: sha256:5ce0eca27a7e1667dd20127a3d44b16c2eee2e9743c0040ca12200dd9c12eb58
-    note: data/examples/obligations/irs-501c3-dual-test-failure.md
-
-  - path: data/examples/obligations/irs-incentive-fee-not-net-profits-share.md
-    role: obligation
-    hash: sha256:1c9983092b7376d8b5cd77875258ba481868733260f4f2fe737793cd840a9f81
-    note: data/examples/obligations/irs-incentive-fee-not-net-profits-share.md
-
   - path: data/examples/obligations/learning-lab-agreement-participation.md
     role: obligation
     hash: sha256:aa924e1c63baed1db9902a427d2b39fa739116ea870079529c9f472f17cc30f4
@@ -421,11 +381,6 @@ files:
     hash: sha256:c8081587d37f0a37ef53fa6a7fc30500aa964e2055620d266bb58a94b58bdc19
     note: data/examples/obligations/rma-no-advertising-reference.md
 
-  - path: data/examples/obligations/sec-reg-d-506c-verification-safe-harbor.md
-    role: obligation
-    hash: sha256:c562ee10857f5ab070bf08c3ef07afcfad5f8b7797d59cebbc3b2c78360dbc9b
-    note: data/examples/obligations/sec-reg-d-506c-verification-safe-harbor.md
-
   - path: data/examples/obligations/telehealth-compliance-per-proposal.md
     role: obligation
     hash: sha256:ee6e7f615e88f8defb62bb6c58442887c9f13e51afd01a63249deff01c8e9bda
@@ -443,22 +398,22 @@ files:
 
   - path: DEFINITIONS.md
     role: protocol
-    hash: sha256:85415c7f59d0241f96505fd733cb9792aeaac0be8f2f1f595a3541d20f531dbd
+    hash: sha256:e45a4784061a9a5cba64f17e45f4e03703ae4ebdb767bd036a7e1607fce11c85
     note: DEFINITIONS.md
 
   - path: PRIOR-ART.md
     role: protocol
-    hash: sha256:38af1101db25dac94fd7e76dbed559cde7db3f2df7b1af1ad1262f6066964e19
+    hash: sha256:c50ec6c519ec2c3f51ca15a46d5994a309c0539e390f08588b78aef80d2691af
     note: PRIOR-ART.md
 
   - path: PROTOCOL.md
     role: protocol
-    hash: sha256:7695259a2c0f084acf332eb53237f78142cd3a89bf8547e2a07f601937ce9d4d
+    hash: sha256:9d8bb67279e410f8916c432728d2ed85dab5e5595d8aec8d0d911381110c3ba1
     note: PROTOCOL.md
 
   - path: README.md
     role: protocol
-    hash: sha256:b9e7c875651dbdac28c98969ecc8ee32b96666099b91d43f2491155f8fea6030
+    hash: sha256:67c5bc75b598ba925087dd801274a63238eae90b518d085d5ce7533cf972fef0
     note: README.md
 
   - path: RELEASE_NOTES-v0.2.2.md
@@ -483,12 +438,12 @@ files:
 
   - path: ROADMAP.md
     role: protocol
-    hash: sha256:d6da63a2fceb9baec63baaed58662665609f09a2d3d3a63c70990ade90f03770
+    hash: sha256:899af62f2847b0bb2fcb12b75137bed9536836cea3a42273922905f8fd1bfb02
     note: ROADMAP.md
 
   - path: INTENT.md
     role: protocol
-    hash: sha256:f3a1b90705627c14fee722132caf1b77c5d5c9cd0a43ef11b1d7204a6b06a2d6
+    hash: sha256:4a8d7a00426ca0e4a4089f65f1d950a33d7b0da1a5281b3ccd1fedaa53b142ab
     note: INTENT.md
 
   - path: SECURITY.md
@@ -498,7 +453,7 @@ files:
 
   - path: VERIFICATION.md
     role: protocol
-    hash: sha256:5f46a806170e83d95b256f0cd22c93f61ebb1243e2bcc766f35afd1b1247688a
+    hash: sha256:6ad9bd9542b07d60239accb11d608e9f1b2f9f497988e5d4fc959c23b5cb290d
     note: VERIFICATION.md
 
   - path: schema/context.jsonld
@@ -563,7 +518,7 @@ files:
 
   - path: scripts/lib/source-admission.js
     role: tooling
-    hash: sha256:ebe06f383661905f0e63183eba8c79c1e56c62793f7b86b6b6cad7bf1b69c724
+    hash: sha256:761a125de028a30315d776a003035165fdd08d090bc1a4eaeb604220f9ddee42
     note: Source admission digest and evidence policy
 
   - path: scripts/lib/api-projection.js
@@ -593,12 +548,12 @@ files:
 
   - path: scripts/build-extras.js
     role: tooling
-    hash: sha256:3988397907de6906e0fc8eb4a4d6c4c40b636df96624897f01617e49f9e1b7e1
+    hash: sha256:06938d45991384aeea75911430ecafaef5a35ec22412b8079b605f280758b0bb
     note: scripts/build-extras.js
 
   - path: scripts/build.js
     role: tooling
-    hash: sha256:167341c090902375d40c715b212424aeebf7ddd6a2a9e6f2e7a7648765c0976e
+    hash: sha256:c0028bccfe74472b5f819365cdfe1831b98afae350f6bc6ec3f0aff1ff6ddf05
     note: scripts/build.js
 
   - path: scripts/check-production-search.mjs
@@ -708,7 +663,7 @@ files:
 
   - path: scripts/eval-obligation-first-binding.js
     role: tooling
-    hash: sha256:b1f42111db82b40f4c51c37c50c98d439d74d0684f21ce6cf499e8950aab037b
+    hash: sha256:a56dbe5fbe5bb880801d1dfb32df5040cfd92283884f2b8627028d5b5fde711c
     note: scripts/eval-obligation-first-binding.js
 
   - path: scripts/eval-parser.js
@@ -748,7 +703,7 @@ files:
 
   - path: scripts/eval-schema-parity.js
     role: tooling
-    hash: sha256:f7780fb24cd6309f10469532f806ef0bd87d251a2f976f49a2c914f828a7ff84
+    hash: sha256:e2e885667a5481a89e271e05b1f2c7aaae391a04cba764cb98f90abfa1f02534
     note: scripts/eval-schema-parity.js
 
   - path: scripts/eval-elizachat-source-fidelity.js
@@ -823,7 +778,7 @@ files:
 
   - path: scripts/lib/obligation-first.js
     role: tooling
-    hash: sha256:e095ca65bea4e925eef610b7778539a6bfe8b279ffe19028599855cb2b62b971
+    hash: sha256:0798a4fc789cca4519b36ba177a93e8c35bc93152efabceae277fa1c5d64c5ac
     note: scripts/lib/obligation-first.js
 
   - path: scripts/lib/temporal-status.js
@@ -928,7 +883,7 @@ files:
 
   - path: reference/registry/index.html
     role: site-source
-    hash: sha256:bd49b438359cb6959560c2954a0908762b3b75bc1902816df52989417847a5cb
+    hash: sha256:9a5f198c7649ca165971126f309b12652cb31d696e5dba5131471252f7cc2cd6
     note: reference/registry/index.html
 
   - path: reference/verify/index.html
@@ -1063,7 +1018,7 @@ files:
 
   - path: tests/source-admission.test.js
     role: code
-    hash: sha256:538f7282d55a2fc5ff9594e424ffeaa9f254ca2c1b0a39d3265b6a35e73e9e34
+    hash: sha256:c8afdfdbfc2cc149786c282db2d2e378c89429c8352c80f821ef7f1683f7ab3c
     note: Source admission policy and producer-gate regressions
 
   - path: tests/publication-state.test.js
@@ -1078,12 +1033,12 @@ files:
 
   - path: tests/source-owned-mapping.test.js
     role: code
-    hash: sha256:cbdd835801664732ce76c71528d022ebf12b92d877f8f691369116227db5e7e0
+    hash: sha256:66312975f32cbd173e1568f5798712566553c47ac3e891ec66fcfc93934804e2
     note: Source-owned relationship mapping and parser regressions
 
   - path: tests/of-evidence-inputs.test.js
     role: code
-    hash: sha256:f0ff14c189de7560363de028e8fc4bf2a551b4146c9772f4e4dec54465de5010
+    hash: sha256:8a15788c1fbdf938a1382f1eb3ca98f7cc9ddaec120b7e51bca8285e62579cb1
     note: Per-kind native evidence input and review-boundary regressions
 
   - path: tests/colorado-order24.test.js

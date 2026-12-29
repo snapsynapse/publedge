@@ -2,8 +2,8 @@
 
 This offline compatibility fixture uses the 130 records at the revision in `candidate.json` without migrating them. Only the candidate naming profile targets `>=1.0.0 <1.0.1`. Keep these files out of the served export. The published profile remains on the 0.6 line.
 
-The 13 exclusions identify individual claims withheld from v1 acceptance. They do not remove records or change identifiers.
-- Six `operator-evidence` holds preserve historical Utah types for two defenses, one filing and three forbearances.
-- Seven `legacy-source` holds cover ambiguous federal fields. These comprise three IRS dates and the type and content of one IRS and one SEC obligation. Content digests cover the exact UTF-8 string.
+Of 130 identifiers, 115 remain active and 15 carry retirement notices. The seven historical federal holds left this scope with their examples. The previous declaration remains available at ec3d9dca. No withdrawn field was approved by this change.
+
+Six operator assertions remain withheld for two Utah defenses, one filing and three forbearances. Keep the original type and identifier in each case.
 
 The evidence test pins the declaration independently of its file hashes. Review the full exclusion set before changing that pin. Passing this check establishes fixture integrity only. Source adjudication and release approval remain separate.

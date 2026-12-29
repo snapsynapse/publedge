@@ -10,7 +10,8 @@
     "instruments",
     "terms",
     "obligations",
-    "determinations"
+    "determinations",
+    "tombstones"
   ],
   "companions": {
     "root": "docs",
@@ -26,7 +27,9 @@
   "deprecated": {
     "notApplicable": "Deprecated records included inline."
   },
-  "tombstones": {
-    "notApplicable": "No retired identifiers in the index."
+  "tombstones": "included",
+  "layout": {
+    "individual": "stem",
+    "tombstones": "former-type"
   }
 }

@@ -259,6 +259,11 @@ function successorBase(receipt, previous, options) {
     }
     return base;
 }
+// Reviewed native removals are limited to the frozen legacy digests in the
+// owner decision. A new or previously admitted record cannot use this path.
+const retirementBytes = fs.readFileSync(path.join(__dirname, '../../data/admission/sources/publedge-catalog/retirements-2026-12-29.json'));
+requireValue(hash(retirementBytes) === 'e3415407c3f366552c940b50289085f3e9432562f8bb91e71207f8506b709eeb', 'Retirement inventory changed');
+const retired = JSON.parse(retirementBytes);
 function validateAdmission({ current, legacy, admissions, read, now = new Date() }) {
     requireValue(legacy.version === 1 && admissions.version === 1, 'Unknown admission contract version');
     requireValue(legacy.status === 'legacy-unreviewed', 'Historical corpus must remain explicitly legacy-unreviewed');
@@ -268,7 +273,13 @@ function validateAdmission({ current, legacy, admissions, read, now = new Date()
     let reviewedCount = 0;
     let changedUnits = 0;
     const attempt = (where, action) => { try { action(); } catch (error) { errors.push(`${where}: ${error.message}`); } };
-    for (const filename of Object.keys(legacy.records)) if (!Object.hasOwn(current, filename)) errors.push(`${filename}: legacy record removal requires a separately reviewed retirement migration`);
+    for (const [filename, prior] of Object.entries(legacy.records)) {
+        if (Object.hasOwn(retired.files, filename) && retired.files[filename] === prior.sha256) {
+            if (Object.hasOwn(current, filename)) errors.push(filename + ': retired source reintroduced');
+        } else if (!Object.hasOwn(current, filename)) {
+            errors.push(filename + ': legacy record removal requires a separately reviewed retirement migration');
+        }
+    }
     for (const filename of Object.keys(admissions.records)) if (!Object.hasOwn(current, filename)) errors.push(`${filename}: admission references a missing record`);
     for (const [filename, snapshot] of Object.entries(current)) attempt(filename, () => {
         const previous = legacy.records[filename];

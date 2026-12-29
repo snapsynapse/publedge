@@ -2547,6 +2547,27 @@ function build() {
     }
     console.log(`  Container detail pages: ${containers.length} (canonical paths)`);
     console.log(`  JSON record endpoints: ${jsonEndpointCount}`);
+    // Keep bookmarks to the former catalog pages useful, outside search and
+    // active record discovery. The machine-readable OF identifiers remain live.
+    for (const [id, route] of [
+        ['us-irs-chief-counsel-plr-2025-001', 'irs-chief-counsel/plr/2025-001'],
+        ['us-irs-tege-plr-2026-001', 'irs-tege/plr/2026-001'],
+        ['us-sec-corpfin-nal-2025-001', 'sec-corpfin/nal/2025-001']
+    ]) {
+        const target = '/instrument/' + id + '.json';
+        const dir = containedPath(DOCS_DIR, 'us/federal/' + route);
+        ensureDir(dir);
+        fs.writeFileSync(path.join(dir, 'index.html'), `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retired example | PubLedge</title><meta name="robots" content="noindex">
+<link rel="canonical" href="https://publedge.org/us/federal/${route}/"></head>
+<body><main><h1>Retired example</h1><p>PubLedge retired this example on December 29, 2026. There is no replacement.</p>
+<p><a href="${target}">Identifier notice (JSON)</a> · <a href="/instruments.html">Browse the catalog</a></p></main></body></html>
+`);
+        const alias = containedPath(DOCS_DIR, 'container', id);
+        ensureDir(alias);
+        fs.writeFileSync(path.join(alias, 'index.html'), generateRedirectStub('/us/federal/' + route + '/', 'Retired example'));
+    }
     console.log(`  Legacy redirect stubs: ${legacyStubCount}`);
 
     // Hierarchy index pages — /us/, /us/{region}/, /us/{region}/{authority}/, /us/{region}/{authority}/{type}/

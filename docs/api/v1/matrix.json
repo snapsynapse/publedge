@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-11-25T00:00:00.000Z"
+    "generated": "2026-12-29T00:00:00.000Z"
   },
   "matrix": {
     "admt-60-day-cure-period": {
@@ -205,22 +205,6 @@
         ]
       }
     },
-    "irs-501c3-dual-test-failure": {
-      "us-irs-tege-plr-2026-001": {
-        "covered": true,
-        "provisions": [
-          "irs-tege-2026-001-501c3-adverse"
-        ]
-      }
-    },
-    "irs-incentive-fee-not-net-profits-share": {
-      "us-irs-chief-counsel-plr-2025-001": {
-        "covered": true,
-        "provisions": [
-          "irs-plr-202506001-incentive-fee"
-        ]
-      }
-    },
     "learning-lab-agreement-participation": {
       "us-ut-legislature-statute-2024-sb149": {
         "covered": true,
@@ -384,14 +368,6 @@
         "covered": true,
         "provisions": [
           "legion-rma-obligations"
-        ]
-      }
-    },
-    "sec-reg-d-506c-verification-safe-harbor": {
-      "us-sec-corpfin-nal-2025-001": {
-        "covered": true,
-        "provisions": [
-          "sec-corpfin-nal-2025-001-rule-506c"
         ]
       }
     },

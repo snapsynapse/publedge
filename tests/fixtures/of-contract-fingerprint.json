@@ -11,7 +11,8 @@
   "adopter": "https://publedge.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"pub\":\"https://publedge.org/vocab/\",\"admission_status\":\"pub:admissionStatus\",\"projection_basis\":\"pub:projectionBasis\",\"source_review_conflicts\":\"pub:sourceReviewConflicts\",\"pub:evidence_inputs\":{\"@id\":\"https://publedge.org/vocab/evidence_inputs\",\"@context\":{\"admission_status\":\"pub:inputAdmissionStatus\",\"canonical_sha256\":\"pub:canonicalSha256\",\"canonical_unit\":\"pub:canonicalUnit\",\"native_file_sha256\":\"pub:nativeFileSha256\",\"native_path\":\"pub:nativePath\",\"retained_primary_sha256\":\"pub:retainedPrimarySha256\",\"review_packet_sha256\":\"pub:reviewPacketSha256\",\"unresolved\":\"pub:unresolved\",\"unresolved_review_state\":\"pub:unresolvedReviewState\"}}}]": 130
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"pub\":\"https://publedge.org/vocab/\",\"admission_status\":\"pub:admissionStatus\",\"projection_basis\":\"pub:projectionBasis\",\"source_review_conflicts\":\"pub:sourceReviewConflicts\",\"pub:evidence_inputs\":{\"@id\":\"https://publedge.org/vocab/evidence_inputs\",\"@context\":{\"admission_status\":\"pub:inputAdmissionStatus\",\"canonical_sha256\":\"pub:canonicalSha256\",\"canonical_unit\":\"pub:canonicalUnit\",\"native_file_sha256\":\"pub:nativeFileSha256\",\"native_path\":\"pub:nativePath\",\"retained_primary_sha256\":\"pub:retainedPrimarySha256\",\"review_packet_sha256\":\"pub:reviewPacketSha256\",\"unresolved\":\"pub:unresolved\",\"unresolved_review_state\":\"pub:unresolvedReviewState\"}}}]": 115,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"pub\":\"https://publedge.org/vocab/\"}]": 15
   },
   "exact_edges": [
     [
@@ -23,11 +24,6 @@
       "https://publedge.org/authority/colorado-legislature.json",
       "sameAs",
       "https://wikidata.org/wiki/Q515231"
-    ],
-    [
-      "https://publedge.org/authority/sec-corpfin.json",
-      "sameAs",
-      "https://wikidata.org/wiki/Q28945713"
     ],
     [
       "https://publedge.org/authority/utah-legislature.json",
@@ -83,36 +79,6 @@
       "https://publedge.org/determination/us-co-legislature-statute-2026-sb26-189-issuance.json",
       "resulting_instrument",
       "https://publedge.org/instrument/us-co-legislature-statute-2026-sb26-189.json"
-    ],
-    [
-      "https://publedge.org/determination/us-irs-chief-counsel-plr-2025-001-issuance.json",
-      "issuedBy",
-      "https://publedge.org/authority/irs-chief-counsel.json"
-    ],
-    [
-      "https://publedge.org/determination/us-irs-chief-counsel-plr-2025-001-issuance.json",
-      "resulting_instrument",
-      "https://publedge.org/instrument/us-irs-chief-counsel-plr-2025-001.json"
-    ],
-    [
-      "https://publedge.org/determination/us-irs-tege-plr-2026-001-issuance.json",
-      "issuedBy",
-      "https://publedge.org/authority/irs-tege.json"
-    ],
-    [
-      "https://publedge.org/determination/us-irs-tege-plr-2026-001-issuance.json",
-      "resulting_instrument",
-      "https://publedge.org/instrument/us-irs-tege-plr-2026-001.json"
-    ],
-    [
-      "https://publedge.org/determination/us-sec-corpfin-nal-2025-001-issuance.json",
-      "issuedBy",
-      "https://publedge.org/authority/sec-corpfin.json"
-    ],
-    [
-      "https://publedge.org/determination/us-sec-corpfin-nal-2025-001-issuance.json",
-      "resulting_instrument",
-      "https://publedge.org/instrument/us-sec-corpfin-nal-2025-001.json"
     ],
     [
       "https://publedge.org/determination/us-ut-legislature-statute-2024-sb149-issuance.json",
@@ -288,51 +254,6 @@
       "https://publedge.org/instrument/us-co-legislature-statute-2026-sb26-189.json",
       "supersedes",
       "https://publedge.org/instrument/us-co-legislature-statute-2024-sb24-205.json"
-    ],
-    [
-      "https://publedge.org/instrument/us-irs-chief-counsel-plr-2025-001.json",
-      "embodies_determination",
-      "https://publedge.org/determination/us-irs-chief-counsel-plr-2025-001-issuance.json"
-    ],
-    [
-      "https://publedge.org/instrument/us-irs-chief-counsel-plr-2025-001.json",
-      "hasTerm",
-      "https://publedge.org/term/irs-plr-202506001-incentive-fee.json"
-    ],
-    [
-      "https://publedge.org/instrument/us-irs-chief-counsel-plr-2025-001.json",
-      "issuedBy",
-      "https://publedge.org/authority/irs-chief-counsel.json"
-    ],
-    [
-      "https://publedge.org/instrument/us-irs-tege-plr-2026-001.json",
-      "embodies_determination",
-      "https://publedge.org/determination/us-irs-tege-plr-2026-001-issuance.json"
-    ],
-    [
-      "https://publedge.org/instrument/us-irs-tege-plr-2026-001.json",
-      "hasTerm",
-      "https://publedge.org/term/irs-tege-2026-001-501c3-adverse.json"
-    ],
-    [
-      "https://publedge.org/instrument/us-irs-tege-plr-2026-001.json",
-      "issuedBy",
-      "https://publedge.org/authority/irs-tege.json"
-    ],
-    [
-      "https://publedge.org/instrument/us-sec-corpfin-nal-2025-001.json",
-      "embodies_determination",
-      "https://publedge.org/determination/us-sec-corpfin-nal-2025-001-issuance.json"
-    ],
-    [
-      "https://publedge.org/instrument/us-sec-corpfin-nal-2025-001.json",
-      "hasTerm",
-      "https://publedge.org/term/sec-corpfin-nal-2025-001-rule-506c.json"
-    ],
-    [
-      "https://publedge.org/instrument/us-sec-corpfin-nal-2025-001.json",
-      "issuedBy",
-      "https://publedge.org/authority/sec-corpfin.json"
     ],
     [
       "https://publedge.org/instrument/us-ut-legislature-statute-2024-sb149.json",
@@ -695,16 +616,6 @@
       "https://publedge.org/term/hb452-mental-health-chatbot-stack.json"
     ],
     [
-      "https://publedge.org/obligation/irs-plr-202506001-incentive-fee-irs-incentive-fee-not-net-profits-share.json",
-      "created_by",
-      "https://publedge.org/term/irs-plr-202506001-incentive-fee.json"
-    ],
-    [
-      "https://publedge.org/obligation/irs-tege-2026-001-501c3-adverse-irs-501c3-dual-test-failure.json",
-      "created_by",
-      "https://publedge.org/term/irs-tege-2026-001-501c3-adverse.json"
-    ],
-    [
       "https://publedge.org/obligation/legion-rma-obligations-ai-authorized-rx-renewal.json",
       "created_by",
       "https://publedge.org/term/legion-rma-obligations.json"
@@ -813,11 +724,6 @@
       "https://publedge.org/obligation/sb26-189-admt-act-obligations-admt-post-adverse-explanation-30-days.json",
       "created_by",
       "https://publedge.org/term/sb26-189-admt-act-obligations.json"
-    ],
-    [
-      "https://publedge.org/obligation/sec-corpfin-nal-2025-001-rule-506c-sec-reg-d-506c-verification-safe-harbor.json",
-      "created_by",
-      "https://publedge.org/term/sec-corpfin-nal-2025-001-rule-506c.json"
     ],
     [
       "https://publedge.org/obligation/utah-mental-health-chatbot-disclosure-2026q2-first-session-disclose-genai-on-first-session.json",
@@ -1015,26 +921,6 @@
       "https://publedge.org/instrument/us-ut-legislature-statute-2025-hb452.json"
     ],
     [
-      "https://publedge.org/term/irs-plr-202506001-incentive-fee.json",
-      "creates",
-      "https://publedge.org/obligation/irs-plr-202506001-incentive-fee-irs-incentive-fee-not-net-profits-share.json"
-    ],
-    [
-      "https://publedge.org/term/irs-plr-202506001-incentive-fee.json",
-      "parent_instrument",
-      "https://publedge.org/instrument/us-irs-chief-counsel-plr-2025-001.json"
-    ],
-    [
-      "https://publedge.org/term/irs-tege-2026-001-501c3-adverse.json",
-      "creates",
-      "https://publedge.org/obligation/irs-tege-2026-001-501c3-adverse-irs-501c3-dual-test-failure.json"
-    ],
-    [
-      "https://publedge.org/term/irs-tege-2026-001-501c3-adverse.json",
-      "parent_instrument",
-      "https://publedge.org/instrument/us-irs-tege-plr-2026-001.json"
-    ],
-    [
       "https://publedge.org/term/legion-rma-obligations.json",
       "creates",
       "https://publedge.org/obligation/legion-rma-obligations-ai-authorized-rx-renewal.json"
@@ -1170,16 +1056,6 @@
       "https://publedge.org/instrument/us-co-legislature-statute-2026-sb26-189.json"
     ],
     [
-      "https://publedge.org/term/sec-corpfin-nal-2025-001-rule-506c.json",
-      "creates",
-      "https://publedge.org/obligation/sec-corpfin-nal-2025-001-rule-506c-sec-reg-d-506c-verification-safe-harbor.json"
-    ],
-    [
-      "https://publedge.org/term/sec-corpfin-nal-2025-001-rule-506c.json",
-      "parent_instrument",
-      "https://publedge.org/instrument/us-sec-corpfin-nal-2025-001.json"
-    ],
-    [
       "https://publedge.org/term/utah-mental-health-chatbot-disclosure-2026q2-first-session.json",
       "anchors",
       "https://everyailaw.com/term/utah-sb149-chatbot-disclosure.json"
@@ -1195,412 +1071,411 @@
       "https://publedge.org/instrument/us-ut-oaip-jia-2026-001.json"
     ]
   ],
-  "exact_edges_sha256": "72d84e147710665b6bb92f3c8151a72bf8acab191ee38ce5e84dc7a210214eae",
+  "exact_edges_sha256": "2ad776804bccbd583b4b08b8f795789078628ab5355b41342e112abd6e742934",
   "field_coverage": {
     "of:Authority": {
       "@context": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 5,
+        "present": 5
       },
       "@id": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 5,
+        "present": 5
       },
       "@type": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
-      },
-      "admission_status": {
-        "missing": 0,
-        "populated": 8,
-        "present": 8
-      },
-      "asserted_by_adopter": {
-        "missing": 0,
-        "populated": 8,
-        "present": 8
-      },
-      "evidence_type": {
-        "missing": 0,
-        "populated": 8,
-        "present": 8
-      },
-      "jurisdiction": {
-        "missing": 0,
-        "populated": 8,
-        "present": 8
-      },
-      "organization": {
-        "missing": 0,
-        "populated": 8,
-        "present": 8
-      },
-      "projection_basis": {
-        "missing": 0,
-        "populated": 8,
-        "present": 8
-      },
-      "pub:evidence_inputs": {
-        "missing": 0,
-        "populated": 8,
-        "present": 8
-      },
-      "pub:id": {
-        "missing": 0,
-        "populated": 8,
-        "present": 8
-      },
-      "pub:source_review_state": {
-        "explicit_unknown": 7,
-        "missing": 0,
-        "populated": 1,
-        "present": 8
-      },
-      "pub:source_review_unresolved": {
-        "missing": 0,
-        "null": 8,
-        "present": 8
-      },
-      "sameAs": {
-        "missing": 4,
-        "populated": 4,
-        "present": 4
-      },
-      "source": {
-        "missing": 0,
-        "populated": 8,
-        "present": 8
-      },
-      "source_review_conflicts": {
-        "missing": 0,
-        "null": 8,
-        "present": 8
-      },
-      "territorial_scope": {
-        "missing": 0,
-        "populated": 8,
-        "present": 8
-      },
-      "verified": {
-        "missing": 0,
-        "populated": 8,
-        "present": 8
-      }
-    },
-    "of:Determination": {
-      "@context": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "@id": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "@type": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "admission_status": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "asserted_by_adopter": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "decides": {
-        "empty_array": 17,
-        "missing": 0,
-        "present": 17
-      },
-      "disposition": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "evidence_type": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "issued_date": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "issuedBy": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "jurisdiction": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "notes": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "projection_basis": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "pub:evidence_inputs": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "pub:id": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "pub:source_review_state": {
-        "explicit_unknown": 5,
-        "missing": 0,
-        "populated": 12,
-        "present": 17
-      },
-      "pub:source_review_unresolved": {
-        "missing": 0,
-        "null": 5,
-        "populated": 12,
-        "present": 17
-      },
-      "resulting_instrument": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "source": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "source_citation": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      },
-      "source_review_conflicts": {
-        "missing": 0,
-        "null": 17,
-        "present": 17
-      },
-      "verified": {
-        "missing": 0,
-        "populated": 17,
-        "present": 17
-      }
-    },
-    "of:Instrument": {
-      "@context": {
-        "missing": 0,
-        "populated": 18,
-        "present": 18
-      },
-      "@id": {
-        "missing": 0,
-        "populated": 18,
-        "present": 18
-      },
-      "@type": {
-        "missing": 0,
-        "populated": 18,
-        "present": 18
-      },
-      "actor_roles": {
-        "missing": 13,
         "populated": 5,
         "present": 5
       },
       "admission_status": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 5,
+        "present": 5
       },
       "asserted_by_adopter": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 5,
+        "present": 5
+      },
+      "evidence_type": {
+        "missing": 0,
+        "populated": 5,
+        "present": 5
+      },
+      "jurisdiction": {
+        "missing": 0,
+        "populated": 5,
+        "present": 5
+      },
+      "organization": {
+        "missing": 0,
+        "populated": 5,
+        "present": 5
+      },
+      "projection_basis": {
+        "missing": 0,
+        "populated": 5,
+        "present": 5
+      },
+      "pub:evidence_inputs": {
+        "missing": 0,
+        "populated": 5,
+        "present": 5
+      },
+      "pub:id": {
+        "missing": 0,
+        "populated": 5,
+        "present": 5
+      },
+      "pub:source_review_state": {
+        "explicit_unknown": 4,
+        "missing": 0,
+        "populated": 1,
+        "present": 5
+      },
+      "pub:source_review_unresolved": {
+        "missing": 0,
+        "null": 5,
+        "present": 5
+      },
+      "sameAs": {
+        "missing": 2,
+        "populated": 3,
+        "present": 3
+      },
+      "source": {
+        "missing": 0,
+        "populated": 5,
+        "present": 5
+      },
+      "source_review_conflicts": {
+        "missing": 0,
+        "null": 5,
+        "present": 5
+      },
+      "territorial_scope": {
+        "missing": 0,
+        "populated": 5,
+        "present": 5
+      },
+      "verified": {
+        "missing": 0,
+        "populated": 5,
+        "present": 5
+      }
+    },
+    "of:Determination": {
+      "@context": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "@id": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "@type": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "admission_status": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "asserted_by_adopter": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "decides": {
+        "empty_array": 14,
+        "missing": 0,
+        "present": 14
+      },
+      "disposition": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "evidence_type": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "issued_date": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "issuedBy": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "jurisdiction": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "notes": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "projection_basis": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "pub:evidence_inputs": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "pub:id": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "pub:source_review_state": {
+        "explicit_unknown": 2,
+        "missing": 0,
+        "populated": 12,
+        "present": 14
+      },
+      "pub:source_review_unresolved": {
+        "missing": 0,
+        "null": 2,
+        "populated": 12,
+        "present": 14
+      },
+      "resulting_instrument": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "source": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "source_citation": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      },
+      "source_review_conflicts": {
+        "missing": 0,
+        "null": 14,
+        "present": 14
+      },
+      "verified": {
+        "missing": 0,
+        "populated": 14,
+        "present": 14
+      }
+    },
+    "of:Instrument": {
+      "@context": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
+      },
+      "@id": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
+      },
+      "@type": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
+      },
+      "actor_roles": {
+        "missing": 10,
+        "populated": 5,
+        "present": 5
+      },
+      "admission_status": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
+      },
+      "asserted_by_adopter": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
       },
       "citation": {
         "missing": 1,
-        "populated": 17,
-        "present": 17
+        "populated": 14,
+        "present": 14
       },
       "describesSameEntityAs": {
-        "missing": 16,
+        "missing": 13,
         "populated": 2,
         "present": 2
       },
       "effective": {
         "missing": 2,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "embodies_determination": {
         "missing": 1,
-        "populated": 17,
-        "present": 17
+        "populated": 14,
+        "present": 14
       },
       "enacted": {
         "missing": 1,
-        "populated": 17,
-        "present": 17
+        "populated": 14,
+        "present": 14
       },
       "enforcement_status": {
         "explicit_unknown": 4,
         "missing": 0,
-        "populated": 14,
-        "present": 18
+        "populated": 11,
+        "present": 15
       },
       "evidence_type": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "hasTerm": {
         "empty_array": 2,
         "missing": 0,
-        "populated": 16,
-        "present": 18
+        "populated": 13,
+        "present": 15
       },
       "issuedBy": {
         "missing": 1,
-        "populated": 17,
-        "present": 17
+        "populated": 14,
+        "present": 14
       },
       "jurisdiction": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "kind": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "lifecycle_status": {
         "explicit_unknown": 1,
         "missing": 0,
-        "populated": 17,
-        "present": 18
+        "populated": 14,
+        "present": 15
       },
       "normative_force": {
-        "explicit_unknown": 2,
         "missing": 0,
-        "populated": 16,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "notes": {
-        "missing": 17,
+        "missing": 14,
         "populated": 1,
         "present": 1
       },
       "operative_status": {
         "explicit_unknown": 5,
         "missing": 0,
-        "populated": 13,
-        "present": 18
+        "populated": 10,
+        "present": 15
       },
       "parties": {
-        "missing": 13,
+        "missing": 10,
         "populated": 5,
         "present": 5
       },
       "projection_basis": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "pub:canonical_url": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "pub:editorial_status": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "pub:evidence_inputs": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "pub:id": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "pub:source_review_state": {
-        "explicit_unknown": 5,
+        "explicit_unknown": 2,
         "missing": 0,
         "populated": 13,
-        "present": 18
+        "present": 15
       },
       "pub:source_review_unresolved": {
         "missing": 0,
-        "null": 5,
+        "null": 2,
         "populated": 13,
-        "present": 18
+        "present": 15
       },
       "pub:status": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "short_title": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "source": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "source_citation": {
         "missing": 1,
-        "populated": 17,
-        "present": 17
+        "populated": 14,
+        "present": 14
       },
       "source_review_conflicts": {
         "missing": 0,
-        "null": 18,
-        "present": 18
+        "null": 15,
+        "present": 15
       },
       "supersedes": {
-        "missing": 17,
+        "missing": 14,
         "populated": 1,
         "present": 1
       },
       "territorial_scope": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "title": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       },
       "verified": {
         "missing": 0,
-        "populated": 18,
-        "present": 18
+        "populated": 15,
+        "present": 15
       }
     },
     "of:Party": {
@@ -1703,148 +1578,148 @@
     "of:Permission": {
       "@context": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "@id": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "@type": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "admission_status": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "asserted_by_adopter": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "content": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "created_by": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "enforcement_status": {
-        "explicit_unknown": 8,
+        "explicit_unknown": 7,
         "missing": 0,
-        "populated": 4,
-        "present": 12
+        "populated": 3,
+        "present": 10
       },
       "evidence_type": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "jurisdiction": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "lifecycle_status": {
-        "explicit_unknown": 10,
+        "explicit_unknown": 8,
         "missing": 0,
         "populated": 2,
-        "present": 12
+        "present": 10
       },
       "operative_status": {
-        "explicit_unknown": 10,
+        "explicit_unknown": 8,
         "missing": 0,
         "populated": 2,
-        "present": 12
+        "present": 10
       },
       "projection_basis": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "pub:evidence_inputs": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "pub:group": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "pub:id": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "pub:lifecycle_status": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "pub:primary_id": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "pub:search_terms": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "pub:source_review_state": {
-        "explicit_unknown": 3,
+        "explicit_unknown": 1,
         "missing": 0,
         "populated": 9,
-        "present": 12
+        "present": 10
       },
       "pub:source_review_unresolved": {
         "missing": 0,
-        "null": 3,
+        "null": 1,
         "populated": 9,
-        "present": 12
+        "present": 10
       },
       "pub:status": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "source": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "source_citation": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "source_locator": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "source_review_conflicts": {
         "missing": 0,
-        "null": 12,
-        "present": 12
+        "null": 10,
+        "present": 10
       },
       "title": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       },
       "verified": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 10,
+        "present": 10
       }
     },
     "of:Requirement": {
@@ -2000,313 +1875,348 @@
     "of:Restriction": {
       "@context": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "@id": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "@type": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "admission_status": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "asserted_by_adopter": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "content": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "created_by": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "enforcement_status": {
-        "explicit_unknown": 8,
+        "explicit_unknown": 7,
         "missing": 0,
         "populated": 1,
-        "present": 9
+        "present": 8
       },
       "evidence_type": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "jurisdiction": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "lifecycle_status": {
-        "explicit_unknown": 8,
+        "explicit_unknown": 7,
         "missing": 0,
         "populated": 1,
-        "present": 9
+        "present": 8
       },
       "operative_status": {
-        "explicit_unknown": 9,
+        "explicit_unknown": 8,
         "missing": 0,
-        "present": 9
+        "present": 8
       },
       "projection_basis": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "pub:evidence_inputs": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "pub:group": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "pub:id": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "pub:lifecycle_status": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "pub:primary_id": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "pub:search_terms": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "pub:source_review_state": {
-        "explicit_unknown": 1,
         "missing": 0,
         "populated": 8,
-        "present": 9
+        "present": 8
       },
       "pub:source_review_unresolved": {
         "missing": 0,
-        "null": 1,
         "populated": 8,
-        "present": 9
+        "present": 8
       },
       "pub:status": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "source": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "source_citation": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "source_locator": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "source_review_conflicts": {
         "missing": 0,
-        "null": 9,
-        "present": 9
+        "null": 8,
+        "present": 8
       },
       "title": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       },
       "verified": {
         "missing": 0,
-        "populated": 9,
-        "present": 9
+        "populated": 8,
+        "present": 8
       }
     },
     "of:Term": {
       "@context": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "@id": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "@type": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "admission_status": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "anchors": {
-        "missing": 15,
+        "missing": 12,
         "populated": 1,
         "present": 1
       },
       "asserted_by_adopter": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "creates": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "enforcement_status": {
         "explicit_unknown": 4,
         "missing": 0,
-        "populated": 12,
-        "present": 16
+        "populated": 9,
+        "present": 13
       },
       "evidence_type": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "jurisdiction": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "lifecycle_status": {
         "explicit_unknown": 1,
         "missing": 0,
-        "populated": 15,
-        "present": 16
+        "populated": 12,
+        "present": 13
       },
       "operative_status": {
         "explicit_unknown": 5,
         "missing": 0,
-        "populated": 11,
-        "present": 16
+        "populated": 8,
+        "present": 13
       },
       "parent_instrument": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "projection_basis": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "pub:evidence_inputs": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "pub:id": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "pub:source_file": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "pub:source_heading": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "pub:source_review_state": {
-        "explicit_unknown": 4,
+        "explicit_unknown": 1,
         "missing": 0,
         "populated": 12,
-        "present": 16
+        "present": 13
       },
       "pub:source_review_unresolved": {
         "missing": 0,
-        "null": 4,
+        "null": 1,
         "populated": 12,
-        "present": 16
+        "present": 13
       },
       "section": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "source": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "source_citation": {
         "missing": 1,
-        "populated": 15,
-        "present": 15
+        "populated": 12,
+        "present": 12
       },
       "source_locator": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
       },
       "source_review_conflicts": {
         "missing": 0,
-        "null": 16,
-        "present": 16
+        "null": 13,
+        "present": 13
       },
       "summary": {
         "missing": 1,
-        "populated": 15,
-        "present": 15
+        "populated": 12,
+        "present": 12
       },
       "text": {
-        "missing": 15,
+        "missing": 12,
         "populated": 1,
         "present": 1
       },
       "verified": {
         "missing": 0,
-        "populated": 16,
-        "present": 16
+        "populated": 13,
+        "present": 13
+      }
+    },
+    "of:Tombstone": {
+      "@context": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
+      },
+      "@id": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
+      },
+      "@type": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
+      },
+      "deprecated": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
+      },
+      "former_type": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
+      },
+      "notes": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
+      },
+      "pub:id": {
+        "missing": 0,
+        "populated": 15,
+        "present": 15
       }
     }
   },
   "fingerprint_version": 3,
   "id_inventory": {
     "of:Authority": {
-      "count": 8,
-      "file_names_sha256": "2da3163d0431879719efdf7eda3844d9c696bbc4d67c01c96e79516d3d4582e0",
-      "ids_sha256": "729307e6735c0bfde4bfc089f57051420279e9a1062505e43188f3ae37ec8ced"
+      "count": 5,
+      "file_names_sha256": "b41dd71acdb4cbb9ded4ba203b7e0ba02883d319a2e29eb804cf7843954ada9a",
+      "ids_sha256": "2b11b9a7096db57d773b943831b7f91b8386d8f7ea8524b481a7f73d5a57ffc8"
     },
     "of:Determination": {
-      "count": 17,
-      "file_names_sha256": "e11d1be40efc57b4abba2d1d8e84914bb57056a8269e4d0859ab4a4d8e9cb63f",
-      "ids_sha256": "3b35783563053cb8bede16fc98cdb125c87fd560d8b2f89d2293ec2aa6d6a3bc"
+      "count": 14,
+      "file_names_sha256": "063ed8dfefbc53266ae44fbd7718efd7cd1e2c44376620c13e7a765fbfe08780",
+      "ids_sha256": "e48dc94818ea7722f522ceadb9d5879bf314429f7b73142884824a7ae25f2885"
     },
     "of:Instrument": {
-      "count": 18,
-      "file_names_sha256": "196423d5a5e02e3006156f4439a05a138a7b4ba56e346bfff35c35cd21461dca",
-      "ids_sha256": "fb35b3d51e946d456b41edce771e2febcda19e821426234ec4eb323bd79c4ea5"
+      "count": 15,
+      "file_names_sha256": "6f1efc86bb593a551acede3a819e557ccf63d7a67c731b1f3ca4c8a8742da8e8",
+      "ids_sha256": "7d9fd786bf6f562c63eea3a793f98f2449ae77020cb113879314945d47286387"
     },
     "of:Party": {
       "count": 15,
@@ -2314,9 +2224,9 @@
       "ids_sha256": "111415c71db1ec23f499f9378b4029015e8580fa231497729c99b6180186b1a1"
     },
     "of:Permission": {
-      "count": 12,
-      "file_names_sha256": "7aa2645736dfd4c8ddc1de8da8bec3d7b2d0954d9005a5a71c720e836560c218",
-      "ids_sha256": "4d8f92389261b37e9c95072f94c3573cac0114963e6ee093b84af4ad031ebbd6"
+      "count": 10,
+      "file_names_sha256": "b6d75ee7d420d281341875c9792ee5db8b28d6a2183c46fac55557641907960f",
+      "ids_sha256": "3e7231da77277d47c46ad8d99757e487d0f20407427a3c7016d5f6865e52655a"
     },
     "of:Requirement": {
       "count": 35,
@@ -2324,19 +2234,24 @@
       "ids_sha256": "8e9d68973d46be284248f838ecd2527d39d7225b5dbcf6906a3df77a46f2f493"
     },
     "of:Restriction": {
-      "count": 9,
-      "file_names_sha256": "0b7b033379858c3092efa4da71ea55b194e62f9aeb4e82f7325e2d6bfedb8848",
-      "ids_sha256": "4c0edb94fe599e15b563e0c5c3629ceac9e6e11a3ddcbb5aa4d1e3c3bf36b771"
+      "count": 8,
+      "file_names_sha256": "ee93044c0695b76216778f5c1ba6f61e8e3460855b655c4ed1ca42a041abd060",
+      "ids_sha256": "fb63359ac64a3753ce1ba766d4b7194e48b7ab714e64be8fad122b0666de5a96"
     },
     "of:Term": {
-      "count": 16,
-      "file_names_sha256": "83dee3d8402d6981e1fc3a9428ab3dae42f902ffe144170e5f7fa5446cc206ee",
-      "ids_sha256": "aaa1e75a17970930b7952e6bf83bfafbd6881e32c23d2d654afdfe33be340feb"
+      "count": 13,
+      "file_names_sha256": "471baef92a9fe34b0bf7ef4a655442d8584b75eebda024a4a5067c3cc1520ab0",
+      "ids_sha256": "0d4925350cc6af2a5ad0d4ba2d8764a3b207499a45ad9dbb8028941086a828db"
+    },
+    "of:Tombstone": {
+      "count": 15,
+      "file_names_sha256": "fe5c0cb4936a7c46e681870f20a764a217d2c5a1d9342984cd15dbc77b0b49dd",
+      "ids_sha256": "9eca78736578bc2f525d982c5ac08bffd2ab85d6f615c9d6801da6f420ac424d"
     }
   },
   "jurisdiction_shapes": {
-    "missing": 15,
-    "object:of:Jurisdiction": 115
+    "missing": 30,
+    "object:of:Jurisdiction": 100
   },
   "naming_profile_entities": [
     "Authority",
@@ -2344,9 +2259,10 @@
     "Instrument",
     "Obligation",
     "Party",
-    "Term"
+    "Term",
+    "Tombstone"
   ],
-  "naming_profile_version": "2.0.0",
+  "naming_profile_version": "2.0.2",
   "nested_edges": [
     [
       "https://publedge.org/instrument/us-ut-oaip-jia-2026-001.json",
@@ -2580,78 +2496,6 @@
       "source": "https://leg.colorado.gov/",
       "source_review_conflicts": null
     },
-    "https://publedge.org/authority/irs-chief-counsel.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "15f4deda1cff5f9109dff32e5a755de1cdf983afe6a964973948bc8f0f802a39",
-          "canonical_unit": null,
-          "kind": "authority",
-          "native_file_sha256": "140ce6fb936c2a1680bc861e8f2a35648a37a6e5d3a362526b1ff72616e1cab9",
-          "native_path": "data/examples/authorities/irs-chief-counsel.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://www.irs.gov/privacy-disclosure/written-determinations",
-      "source_review_conflicts": null
-    },
-    "https://publedge.org/authority/irs-tege.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "14810026ee3543cfaa05202015da2fcbd2e92bdd907275430e81899e8cfc3d91",
-          "canonical_unit": null,
-          "kind": "authority",
-          "native_file_sha256": "cb3dbe7a81caab15581f97a431c72a4263bf1153fe72893eca2a062e8452ea03",
-          "native_path": "data/examples/authorities/irs-tege.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://www.irs.gov/about-irs/tax-exempt-government-entities-at-a-glance",
-      "source_review_conflicts": null
-    },
-    "https://publedge.org/authority/sec-corpfin.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "d23c71772b40e27a16fc8227d372343f39b5e59d59e6cb68d8c871486af71655",
-          "canonical_unit": null,
-          "kind": "authority",
-          "native_file_sha256": "a607fa1dc00920969072a3d12b038ff41f7c2e3b077182a4488ef31a93ead586",
-          "native_path": "data/examples/authorities/sec-corpfin.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://www.sec.gov/divisions/corpfin",
-      "source_review_conflicts": null
-    },
     "https://publedge.org/authority/utah-legislature.json": {
       "admission_status": "legacy-unreviewed",
       "asserted_by_adopter": "https://publedge.org/",
@@ -2868,81 +2712,6 @@
       ],
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
-      "source_review_conflicts": null
-    },
-    "https://publedge.org/determination/us-irs-chief-counsel-plr-2025-001-issuance.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "62b3258937a91b7aac5945a9d109989d1c52a45c0984c4ee1344e0bb55a7a743",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "fdb1b3b30e3302f8dbb9251404c797e85c6e65afa0766e9cee688abd0b62ea8e",
-          "native_path": "data/examples/instruments/us-irs-chief-counsel-plr-2025-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://www.irs.gov/pub/irs-wd/202506001.pdf",
-      "source_citation": "IRS Written Determinations, PLR 202506001 (Feb. 7, 2025)",
-      "source_review_conflicts": null
-    },
-    "https://publedge.org/determination/us-irs-tege-plr-2026-001-issuance.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "97f54e8f04e6fb31afb5bb4dedd076faef354f05f901becdef419bd4fa7c5b9e",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "69ec685c082f53120e5efa8614086b800ecc48be8cbb5a4cd4560390ac95823d",
-          "native_path": "data/examples/instruments/us-irs-tege-plr-2026-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://irs.gov/pub/irs-wd/202614036.pdf",
-      "source_citation": "IRS Written Determinations, PLR 202614036 (Jan. 12, 2026; released Apr. 3, 2026)",
-      "source_review_conflicts": null
-    },
-    "https://publedge.org/determination/us-sec-corpfin-nal-2025-001-issuance.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "e0ffd88a0a52fc894e27315548db393bd6ffc8a3d19db7fbd6e1f4b70fae07da",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "f180079d030d1e75c7d3680e9e2b4cd0676e0a336d33e01a5b3c8701da734d23",
-          "native_path": "data/examples/instruments/us-sec-corpfin-nal-2025-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/latham-watkins-503c-031225",
-      "source_citation": "SEC Division of Corporation Finance No-Action Letter archive (2025)",
       "source_review_conflicts": null
     },
     "https://publedge.org/determination/us-ut-legislature-statute-2024-sb149-issuance.json": {
@@ -3513,81 +3282,6 @@
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
       "source_review_conflicts": null
     },
-    "https://publedge.org/instrument/us-irs-chief-counsel-plr-2025-001.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "62b3258937a91b7aac5945a9d109989d1c52a45c0984c4ee1344e0bb55a7a743",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "fdb1b3b30e3302f8dbb9251404c797e85c6e65afa0766e9cee688abd0b62ea8e",
-          "native_path": "data/examples/instruments/us-irs-chief-counsel-plr-2025-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://www.irs.gov/pub/irs-wd/202506001.pdf",
-      "source_citation": "IRS Written Determinations, PLR 202506001 (Feb. 7, 2025)",
-      "source_review_conflicts": null
-    },
-    "https://publedge.org/instrument/us-irs-tege-plr-2026-001.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "97f54e8f04e6fb31afb5bb4dedd076faef354f05f901becdef419bd4fa7c5b9e",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "69ec685c082f53120e5efa8614086b800ecc48be8cbb5a4cd4560390ac95823d",
-          "native_path": "data/examples/instruments/us-irs-tege-plr-2026-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://irs.gov/pub/irs-wd/202614036.pdf",
-      "source_citation": "IRS Written Determinations, PLR 202614036 (Jan. 12, 2026; released Apr. 3, 2026)",
-      "source_review_conflicts": null
-    },
-    "https://publedge.org/instrument/us-sec-corpfin-nal-2025-001.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "e0ffd88a0a52fc894e27315548db393bd6ffc8a3d19db7fbd6e1f4b70fae07da",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "f180079d030d1e75c7d3680e9e2b4cd0676e0a336d33e01a5b3c8701da734d23",
-          "native_path": "data/examples/instruments/us-sec-corpfin-nal-2025-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/latham-watkins-503c-031225",
-      "source_citation": "SEC Division of Corporation Finance No-Action Letter archive (2025)",
-      "source_review_conflicts": null
-    },
     "https://publedge.org/instrument/us-ut-legislature-statute-2024-sb149.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://publedge.org/",
@@ -4050,7 +3744,7 @@
           "canonical_sha256": "e20e0bcb6fa5c62776f77e650f41e715b8d0ce8458a1f56e75a3a91709f998e5",
           "canonical_unit": "entry:cfpb-ao-2022-001-pay-to-pay",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4107,7 +3801,7 @@
           "canonical_sha256": "cb56b0ebd2521dd3f2e355886a0b19d77ceda42cd5ad315aa03459673efec377",
           "canonical_unit": "entry:cftc-il-17-65-cta-unbundled-fee",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4168,7 +3862,7 @@
           "canonical_sha256": "e9dab4526948a1a8bc2c9a496d9aceec2a9dbd7998b36eb976e7b1099c444602",
           "canonical_unit": "entry:dentacor-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4242,7 +3936,7 @@
           "canonical_sha256": "e9dab4526948a1a8bc2c9a496d9aceec2a9dbd7998b36eb976e7b1099c444602",
           "canonical_unit": "entry:dentacor-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4309,7 +4003,7 @@
           "canonical_sha256": "e9dab4526948a1a8bc2c9a496d9aceec2a9dbd7998b36eb976e7b1099c444602",
           "canonical_unit": "entry:dentacor-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4376,7 +4070,7 @@
           "canonical_sha256": "e9dab4526948a1a8bc2c9a496d9aceec2a9dbd7998b36eb976e7b1099c444602",
           "canonical_unit": "entry:dentacor-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4451,7 +4145,7 @@
           "canonical_sha256": "e9dab4526948a1a8bc2c9a496d9aceec2a9dbd7998b36eb976e7b1099c444602",
           "canonical_unit": "entry:dentacor-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4518,7 +4212,7 @@
           "canonical_sha256": "e9dab4526948a1a8bc2c9a496d9aceec2a9dbd7998b36eb976e7b1099c444602",
           "canonical_unit": "entry:dentacor-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4585,7 +4279,7 @@
           "canonical_sha256": "e9dab4526948a1a8bc2c9a496d9aceec2a9dbd7998b36eb976e7b1099c444602",
           "canonical_unit": "entry:dentacor-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4660,7 +4354,7 @@
           "canonical_sha256": "e9dab4526948a1a8bc2c9a496d9aceec2a9dbd7998b36eb976e7b1099c444602",
           "canonical_unit": "entry:dentacor-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4749,7 +4443,7 @@
           "canonical_sha256": "983a05b1054d5be1992813ca2c6de182c8a4f269fd1e44cec124a8d4f7cc13c3",
           "canonical_unit": "entry:doctronic-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4836,7 +4530,7 @@
           "canonical_sha256": "983a05b1054d5be1992813ca2c6de182c8a4f269fd1e44cec124a8d4f7cc13c3",
           "canonical_unit": "entry:doctronic-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -4931,7 +4625,7 @@
           "canonical_sha256": "983a05b1054d5be1992813ca2c6de182c8a4f269fd1e44cec124a8d4f7cc13c3",
           "canonical_unit": "entry:doctronic-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5026,7 +4720,7 @@
           "canonical_sha256": "983a05b1054d5be1992813ca2c6de182c8a4f269fd1e44cec124a8d4f7cc13c3",
           "canonical_unit": "entry:doctronic-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5113,7 +4807,7 @@
           "canonical_sha256": "983a05b1054d5be1992813ca2c6de182c8a4f269fd1e44cec124a8d4f7cc13c3",
           "canonical_unit": "entry:doctronic-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5200,7 +4894,7 @@
           "canonical_sha256": "983a05b1054d5be1992813ca2c6de182c8a4f269fd1e44cec124a8d4f7cc13c3",
           "canonical_unit": "entry:doctronic-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5295,7 +4989,7 @@
           "canonical_sha256": "983a05b1054d5be1992813ca2c6de182c8a4f269fd1e44cec124a8d4f7cc13c3",
           "canonical_unit": "entry:doctronic-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5390,7 +5084,7 @@
           "canonical_sha256": "983a05b1054d5be1992813ca2c6de182c8a4f269fd1e44cec124a8d4f7cc13c3",
           "canonical_unit": "entry:doctronic-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5466,7 +5160,7 @@
           "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
           "canonical_unit": "entry:elizachat-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5527,7 +5221,7 @@
           "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
           "canonical_unit": "entry:elizachat-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5595,7 +5289,7 @@
           "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
           "canonical_unit": "entry:elizachat-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5664,7 +5358,7 @@
           "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
           "canonical_unit": "entry:elizachat-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5725,7 +5419,7 @@
           "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
           "canonical_unit": "entry:elizachat-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5786,7 +5480,7 @@
           "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
           "canonical_unit": "entry:elizachat-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5847,7 +5541,7 @@
           "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
           "canonical_unit": "entry:elizachat-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5916,7 +5610,7 @@
           "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
           "canonical_unit": "entry:elizachat-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -5989,7 +5683,7 @@
           "canonical_sha256": "b85f1f2ef1628ab2a223640d36314be87543371986c0cb7fdd43099d48765c2e",
           "canonical_unit": "entry:hb320-joint-interpretation-agreements",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -6066,7 +5760,7 @@
           "canonical_sha256": "d07ec388553139cf8d52342b5d0d2327d55eaadfc88b1caea45feb7b2eb2eb03",
           "canonical_unit": "entry:hb452-mental-health-chatbot-stack",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8",
@@ -6076,7 +5770,7 @@
             "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c",
             "f7c786495cb6f6cfbf9c81fd21a3d78db4e4670616a5fc997b8e128073bff21f"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -6169,7 +5863,7 @@
           "canonical_sha256": "d07ec388553139cf8d52342b5d0d2327d55eaadfc88b1caea45feb7b2eb2eb03",
           "canonical_unit": "entry:hb452-mental-health-chatbot-stack",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8",
@@ -6179,7 +5873,7 @@
             "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c",
             "f7c786495cb6f6cfbf9c81fd21a3d78db4e4670616a5fc997b8e128073bff21f"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -6268,7 +5962,7 @@
           "canonical_sha256": "d07ec388553139cf8d52342b5d0d2327d55eaadfc88b1caea45feb7b2eb2eb03",
           "canonical_unit": "entry:hb452-mental-health-chatbot-stack",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8",
@@ -6278,7 +5972,7 @@
             "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c",
             "f7c786495cb6f6cfbf9c81fd21a3d78db4e4670616a5fc997b8e128073bff21f"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -6340,106 +6034,6 @@
       "source_locator": "HB 452 §5, §13-72a-203(1)–(2)",
       "source_review_conflicts": null
     },
-    "https://publedge.org/obligation/irs-plr-202506001-incentive-fee-irs-incentive-fee-not-net-profits-share.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "62b3258937a91b7aac5945a9d109989d1c52a45c0984c4ee1344e0bb55a7a743",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "fdb1b3b30e3302f8dbb9251404c797e85c6e65afa0766e9cee688abd0b62ea8e",
-          "native_path": "data/examples/instruments/us-irs-chief-counsel-plr-2025-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        },
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "c2145852b85e818957983272334c5f4d57d23b7aecb92fa4ab317cb205d88489",
-          "canonical_unit": "entry:irs-plr-202506001-incentive-fee",
-          "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
-          "native_path": "data/examples/mapping/index.yml",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        },
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "207e0c196c1cd0bc24c089f37449a3b16d29fa880a4194d5c397c2e8e8d89058",
-          "canonical_unit": null,
-          "kind": "obligation-definition",
-          "native_file_sha256": "1c9983092b7376d8b5cd77875258ba481868733260f4f2fe737793cd840a9f81",
-          "native_path": "data/examples/obligations/irs-incentive-fee-not-net-profits-share.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://www.irs.gov/pub/irs-wd/202506001.pdf",
-      "source_citation": "IRS Written Determinations, PLR 202506001 (Feb. 7, 2025)",
-      "source_locator": "Holding",
-      "source_review_conflicts": null
-    },
-    "https://publedge.org/obligation/irs-tege-2026-001-501c3-adverse-irs-501c3-dual-test-failure.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "97f54e8f04e6fb31afb5bb4dedd076faef354f05f901becdef419bd4fa7c5b9e",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "69ec685c082f53120e5efa8614086b800ecc48be8cbb5a4cd4560390ac95823d",
-          "native_path": "data/examples/instruments/us-irs-tege-plr-2026-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        },
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "baba5d8ce4007aca04c51194d650f7639c767679b1e300d0f35b9ce0f8cb88bc",
-          "canonical_unit": "entry:irs-tege-2026-001-501c3-adverse",
-          "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
-          "native_path": "data/examples/mapping/index.yml",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        },
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "46dc5e0c5791926f1a59a52db356ecc77bd8157dd925c605af8dd4f605de2867",
-          "canonical_unit": null,
-          "kind": "obligation-definition",
-          "native_file_sha256": "5ce0eca27a7e1667dd20127a3d44b16c2eee2e9743c0040ca12200dd9c12eb58",
-          "native_path": "data/examples/obligations/irs-501c3-dual-test-failure.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://irs.gov/pub/irs-wd/202614036.pdf",
-      "source_citation": "IRS Written Determinations, PLR 202614036 (Jan. 12, 2026; released Apr. 3, 2026)",
-      "source_locator": "Holding",
-      "source_review_conflicts": null
-    },
     "https://publedge.org/obligation/legion-rma-obligations-ai-authorized-rx-renewal.json": {
       "admission_status": "legacy-unreviewed",
       "asserted_by_adopter": "https://publedge.org/",
@@ -6472,12 +6066,12 @@
           "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
           "canonical_unit": "entry:legion-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "No written commencement date or status finding."
           ],
@@ -6540,12 +6134,12 @@
           "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
           "canonical_unit": "entry:legion-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "No written commencement date or status finding."
           ],
@@ -6616,12 +6210,12 @@
           "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
           "canonical_unit": "entry:legion-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "No written commencement date or status finding."
           ],
@@ -6692,12 +6286,12 @@
           "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
           "canonical_unit": "entry:legion-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "No written commencement date or status finding."
           ],
@@ -6760,12 +6354,12 @@
           "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
           "canonical_unit": "entry:legion-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "No written commencement date or status finding."
           ],
@@ -6828,12 +6422,12 @@
           "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
           "canonical_unit": "entry:legion-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "No written commencement date or status finding."
           ],
@@ -6904,12 +6498,12 @@
           "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
           "canonical_unit": "entry:legion-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "No written commencement date or status finding."
           ],
@@ -6980,12 +6574,12 @@
           "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
           "canonical_unit": "entry:legion-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "No written commencement date or status finding."
           ],
@@ -7058,13 +6652,13 @@
           "canonical_sha256": "56836cab160c49426e9224ae78e504cdbfa8c30d175cba082b10d0b98f1a2b21",
           "canonical_unit": "entry:sb149-learning-lab-and-ai-defense",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835",
             "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -7160,13 +6754,13 @@
           "canonical_sha256": "56836cab160c49426e9224ae78e504cdbfa8c30d175cba082b10d0b98f1a2b21",
           "canonical_unit": "entry:sb149-learning-lab-and-ai-defense",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835",
             "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -7261,7 +6855,7 @@
           "canonical_sha256": "b67ced14eea2f25de35bfb2632e67869db161b125b455ebb2f282892e8a0f109",
           "canonical_unit": "entry:sb226-disclosure-and-ai-defense",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8",
@@ -7271,7 +6865,7 @@
             "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c",
             "f7c786495cb6f6cfbf9c81fd21a3d78db4e4670616a5fc997b8e128073bff21f"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -7375,7 +6969,7 @@
           "canonical_sha256": "b67ced14eea2f25de35bfb2632e67869db161b125b455ebb2f282892e8a0f109",
           "canonical_unit": "entry:sb226-disclosure-and-ai-defense",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8",
@@ -7385,7 +6979,7 @@
             "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c",
             "f7c786495cb6f6cfbf9c81fd21a3d78db4e4670616a5fc997b8e128073bff21f"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -7494,7 +7088,7 @@
           "canonical_sha256": "b67ced14eea2f25de35bfb2632e67869db161b125b455ebb2f282892e8a0f109",
           "canonical_unit": "entry:sb226-disclosure-and-ai-defense",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8",
@@ -7504,7 +7098,7 @@
             "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c",
             "f7c786495cb6f6cfbf9c81fd21a3d78db4e4670616a5fc997b8e128073bff21f"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -7602,7 +7196,7 @@
           "canonical_sha256": "4849304cb37f40f5cb292b4ab29c1230e89a3dbce9c3f16ba17c1d63f50f8e1b",
           "canonical_unit": "entry:sb24-205-never-operative-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -7664,7 +7258,7 @@
           "canonical_sha256": "4849304cb37f40f5cb292b4ab29c1230e89a3dbce9c3f16ba17c1d63f50f8e1b",
           "canonical_unit": "entry:sb24-205-never-operative-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -7726,7 +7320,7 @@
           "canonical_sha256": "4849304cb37f40f5cb292b4ab29c1230e89a3dbce9c3f16ba17c1d63f50f8e1b",
           "canonical_unit": "entry:sb24-205-never-operative-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -7795,7 +7389,7 @@
           "canonical_sha256": "8208176ce48fdbdfcd77357ea089231259a600b6827dd8a0fcd6ed41047afd4d",
           "canonical_unit": "entry:sb26-189-admt-act-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -7871,7 +7465,7 @@
           "canonical_sha256": "8208176ce48fdbdfcd77357ea089231259a600b6827dd8a0fcd6ed41047afd4d",
           "canonical_unit": "entry:sb26-189-admt-act-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -7947,7 +7541,7 @@
           "canonical_sha256": "8208176ce48fdbdfcd77357ea089231259a600b6827dd8a0fcd6ed41047afd4d",
           "canonical_unit": "entry:sb26-189-admt-act-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -8023,7 +7617,7 @@
           "canonical_sha256": "8208176ce48fdbdfcd77357ea089231259a600b6827dd8a0fcd6ed41047afd4d",
           "canonical_unit": "entry:sb26-189-admt-act-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -8099,7 +7693,7 @@
           "canonical_sha256": "8208176ce48fdbdfcd77357ea089231259a600b6827dd8a0fcd6ed41047afd4d",
           "canonical_unit": "entry:sb26-189-admt-act-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -8175,7 +7769,7 @@
           "canonical_sha256": "8208176ce48fdbdfcd77357ea089231259a600b6827dd8a0fcd6ed41047afd4d",
           "canonical_unit": "entry:sb26-189-admt-act-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -8214,56 +7808,6 @@
       "source_locator": "Summary",
       "source_review_conflicts": null
     },
-    "https://publedge.org/obligation/sec-corpfin-nal-2025-001-rule-506c-sec-reg-d-506c-verification-safe-harbor.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "e0ffd88a0a52fc894e27315548db393bd6ffc8a3d19db7fbd6e1f4b70fae07da",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "f180079d030d1e75c7d3680e9e2b4cd0676e0a336d33e01a5b3c8701da734d23",
-          "native_path": "data/examples/instruments/us-sec-corpfin-nal-2025-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        },
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "9c7546b5135751e232852b0e9fcdf18e02973c38dd7c819d999b897a259e32e4",
-          "canonical_unit": "entry:sec-corpfin-nal-2025-001-rule-506c",
-          "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
-          "native_path": "data/examples/mapping/index.yml",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        },
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "d06249a75480e12c8ea5176b1eb67ef0d210f07cb91d944e8cb3bda576571461",
-          "canonical_unit": null,
-          "kind": "obligation-definition",
-          "native_file_sha256": "c562ee10857f5ab070bf08c3ef07afcfad5f8b7797d59cebbc3b2c78360dbc9b",
-          "native_path": "data/examples/obligations/sec-reg-d-506c-verification-safe-harbor.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/latham-watkins-503c-031225",
-      "source_citation": "SEC Division of Corporation Finance No-Action Letter archive (2025)",
-      "source_locator": "Staff position",
-      "source_review_conflicts": null
-    },
     "https://publedge.org/obligation/utah-mental-health-chatbot-disclosure-2026q2-first-session-disclose-genai-on-first-session.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://publedge.org/",
@@ -8294,12 +7838,12 @@
           "canonical_sha256": "c307d8182e42993daa76516e2a364800ab0cccdea4fa8febf65c53f4371cb5d6",
           "canonical_unit": "entry:utah-mental-health-chatbot-disclosure-2026q2-first-session",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -9026,7 +8570,7 @@
           "canonical_sha256": "e20e0bcb6fa5c62776f77e650f41e715b8d0ce8458a1f56e75a3a91709f998e5",
           "canonical_unit": "entry:cfpb-ao-2022-001-pay-to-pay",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -9066,7 +8610,7 @@
           "canonical_sha256": "cb56b0ebd2521dd3f2e355886a0b19d77ceda42cd5ad315aa03459673efec377",
           "canonical_unit": "entry:cftc-il-17-65-cta-unbundled-fee",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -9115,7 +8659,7 @@
           "canonical_sha256": "e9dab4526948a1a8bc2c9a496d9aceec2a9dbd7998b36eb976e7b1099c444602",
           "canonical_unit": "entry:dentacor-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -9184,7 +8728,7 @@
           "canonical_sha256": "983a05b1054d5be1992813ca2c6de182c8a4f269fd1e44cec124a8d4f7cc13c3",
           "canonical_unit": "entry:doctronic-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -9242,7 +8786,7 @@
           "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
           "canonical_unit": "entry:elizachat-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -9295,7 +8839,7 @@
           "canonical_sha256": "b85f1f2ef1628ab2a223640d36314be87543371986c0cb7fdd43099d48765c2e",
           "canonical_unit": "entry:hb320-joint-interpretation-agreements",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -9352,7 +8896,7 @@
           "canonical_sha256": "d07ec388553139cf8d52342b5d0d2327d55eaadfc88b1caea45feb7b2eb2eb03",
           "canonical_unit": "entry:hb452-mental-health-chatbot-stack",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8",
@@ -9362,7 +8906,7 @@
             "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c",
             "f7c786495cb6f6cfbf9c81fd21a3d78db4e4670616a5fc997b8e128073bff21f"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -9394,82 +8938,6 @@
       "source": "https://le.utah.gov/~2025/bills/static/HB0452.html",
       "source_citation": "Utah HB 452 (2025 General Session)",
       "source_locator": "Summary",
-      "source_review_conflicts": null
-    },
-    "https://publedge.org/term/irs-plr-202506001-incentive-fee.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "62b3258937a91b7aac5945a9d109989d1c52a45c0984c4ee1344e0bb55a7a743",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "fdb1b3b30e3302f8dbb9251404c797e85c6e65afa0766e9cee688abd0b62ea8e",
-          "native_path": "data/examples/instruments/us-irs-chief-counsel-plr-2025-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        },
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "c2145852b85e818957983272334c5f4d57d23b7aecb92fa4ab317cb205d88489",
-          "canonical_unit": "entry:irs-plr-202506001-incentive-fee",
-          "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
-          "native_path": "data/examples/mapping/index.yml",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://www.irs.gov/pub/irs-wd/202506001.pdf",
-      "source_citation": "IRS Written Determinations, PLR 202506001 (Feb. 7, 2025)",
-      "source_locator": "Holding",
-      "source_review_conflicts": null
-    },
-    "https://publedge.org/term/irs-tege-2026-001-501c3-adverse.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "97f54e8f04e6fb31afb5bb4dedd076faef354f05f901becdef419bd4fa7c5b9e",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "69ec685c082f53120e5efa8614086b800ecc48be8cbb5a4cd4560390ac95823d",
-          "native_path": "data/examples/instruments/us-irs-tege-plr-2026-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        },
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "baba5d8ce4007aca04c51194d650f7639c767679b1e300d0f35b9ce0f8cb88bc",
-          "canonical_unit": "entry:irs-tege-2026-001-501c3-adverse",
-          "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
-          "native_path": "data/examples/mapping/index.yml",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://irs.gov/pub/irs-wd/202614036.pdf",
-      "source_citation": "IRS Written Determinations, PLR 202614036 (Jan. 12, 2026; released Apr. 3, 2026)",
-      "source_locator": "Holding",
       "source_review_conflicts": null
     },
     "https://publedge.org/term/legion-rma-obligations.json": {
@@ -9504,12 +8972,12 @@
           "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
           "canonical_unit": "entry:legion-rma-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "No written commencement date or status finding."
           ],
@@ -9564,13 +9032,13 @@
           "canonical_sha256": "56836cab160c49426e9224ae78e504cdbfa8c30d175cba082b10d0b98f1a2b21",
           "canonical_unit": "entry:sb149-learning-lab-and-ai-defense",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835",
             "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -9645,7 +9113,7 @@
           "canonical_sha256": "b67ced14eea2f25de35bfb2632e67869db161b125b455ebb2f282892e8a0f109",
           "canonical_unit": "entry:sb226-disclosure-and-ai-defense",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8",
@@ -9655,7 +9123,7 @@
             "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c",
             "f7c786495cb6f6cfbf9c81fd21a3d78db4e4670616a5fc997b8e128073bff21f"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -9722,7 +9190,7 @@
           "canonical_sha256": "4849304cb37f40f5cb292b4ab29c1230e89a3dbce9c3f16ba17c1d63f50f8e1b",
           "canonical_unit": "entry:sb24-205-never-operative-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -9779,7 +9247,7 @@
           "canonical_sha256": "8208176ce48fdbdfcd77357ea089231259a600b6827dd8a0fcd6ed41047afd4d",
           "canonical_unit": "entry:sb26-189-admt-act-obligations",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": null,
           "review_packet_sha256": null,
@@ -9802,44 +9270,6 @@
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
       "source_locator": "Summary",
-      "source_review_conflicts": null
-    },
-    "https://publedge.org/term/sec-corpfin-nal-2025-001-rule-506c.json": {
-      "admission_status": "legacy-unreviewed",
-      "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
-      "projection_basis": "native-record-projection",
-      "pub:evidence_inputs": [
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "e0ffd88a0a52fc894e27315548db393bd6ffc8a3d19db7fbd6e1f4b70fae07da",
-          "canonical_unit": null,
-          "kind": "instrument",
-          "native_file_sha256": "f180079d030d1e75c7d3680e9e2b4cd0676e0a336d33e01a5b3c8701da734d23",
-          "native_path": "data/examples/instruments/us-sec-corpfin-nal-2025-001.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        },
-        {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "9c7546b5135751e232852b0e9fcdf18e02973c38dd7c819d999b897a259e32e4",
-          "canonical_unit": "entry:sec-corpfin-nal-2025-001-rule-506c",
-          "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
-          "native_path": "data/examples/mapping/index.yml",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
-        }
-      ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
-      "source": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/latham-watkins-503c-031225",
-      "source_citation": "SEC Division of Corporation Finance No-Action Letter archive (2025)",
-      "source_locator": "Staff position",
       "source_review_conflicts": null
     },
     "https://publedge.org/term/utah-mental-health-chatbot-disclosure-2026q2-first-session.json": {
@@ -9872,12 +9302,12 @@
           "canonical_sha256": "c307d8182e42993daa76516e2a364800ab0cccdea4fa8febf65c53f4371cb5d6",
           "canonical_unit": "entry:utah-mental-health-chatbot-disclosure-2026q2-first-session",
           "kind": "mapping-entry",
-          "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+          "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
           "native_path": "data/examples/mapping/index.yml",
           "retained_primary_sha256": [
             "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
           ],
-          "review_packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+          "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
             "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
@@ -9913,9 +9343,6 @@
     "https://publedge.org/authority/cfpb.json|verified": "2026-04-19",
     "https://publedge.org/authority/cftc-dsio.json|verified": "2026-04-19",
     "https://publedge.org/authority/colorado-legislature.json|verified": "2026-05-21",
-    "https://publedge.org/authority/irs-chief-counsel.json|verified": "2026-04-19",
-    "https://publedge.org/authority/irs-tege.json|verified": "2026-04-19",
-    "https://publedge.org/authority/sec-corpfin.json|verified": "2026-04-19",
     "https://publedge.org/authority/utah-legislature.json|verified": "2026-04-21",
     "https://publedge.org/authority/utah-oaip.json|verified": "2026-04-18",
     "https://publedge.org/determination/us-cfpb-ao-2022-001-issuance.json|verified": "2026-04-19",
@@ -9923,9 +9350,6 @@
     "https://publedge.org/determination/us-co-legislature-statute-2024-sb24-205-issuance.json|verified": "2026-07-25",
     "https://publedge.org/determination/us-co-legislature-statute-2025-sb25b-004-issuance.json|verified": "2026-09-05",
     "https://publedge.org/determination/us-co-legislature-statute-2026-sb26-189-issuance.json|verified": "2026-07-25",
-    "https://publedge.org/determination/us-irs-chief-counsel-plr-2025-001-issuance.json|verified": "2026-04-19",
-    "https://publedge.org/determination/us-irs-tege-plr-2026-001-issuance.json|verified": "2026-04-19",
-    "https://publedge.org/determination/us-sec-corpfin-nal-2025-001-issuance.json|verified": "2026-04-19",
     "https://publedge.org/determination/us-ut-legislature-statute-2024-sb149-issuance.json|verified": "2026-09-23",
     "https://publedge.org/determination/us-ut-legislature-statute-2025-hb452-issuance.json|verified": "2026-09-23",
     "https://publedge.org/determination/us-ut-legislature-statute-2025-sb226-issuance.json|verified": "2026-09-23",
@@ -9940,9 +9364,6 @@
     "https://publedge.org/instrument/us-co-legislature-statute-2024-sb24-205.json|verified": "2026-07-25",
     "https://publedge.org/instrument/us-co-legislature-statute-2025-sb25b-004.json|verified": "2026-09-05",
     "https://publedge.org/instrument/us-co-legislature-statute-2026-sb26-189.json|verified": "2026-07-25",
-    "https://publedge.org/instrument/us-irs-chief-counsel-plr-2025-001.json|verified": "2026-04-19",
-    "https://publedge.org/instrument/us-irs-tege-plr-2026-001.json|verified": "2026-04-19",
-    "https://publedge.org/instrument/us-sec-corpfin-nal-2025-001.json|verified": "2026-04-19",
     "https://publedge.org/instrument/us-ut-legislature-statute-2024-sb149.json|verified": "2026-09-23",
     "https://publedge.org/instrument/us-ut-legislature-statute-2025-hb452.json|verified": "2026-09-23",
     "https://publedge.org/instrument/us-ut-legislature-statute-2025-sb226.json|verified": "2026-09-23",
@@ -9983,8 +9404,6 @@
     "https://publedge.org/obligation/hb452-mental-health-chatbot-stack-chatbot-data-no-third-party-sharing.json|verified": "2026-04-21",
     "https://publedge.org/obligation/hb452-mental-health-chatbot-stack-chatbot-safety-policy-filing.json|verified": "2026-04-21",
     "https://publedge.org/obligation/hb452-mental-health-chatbot-stack-disclose-genai-on-first-session.json|verified": "2026-04-18",
-    "https://publedge.org/obligation/irs-plr-202506001-incentive-fee-irs-incentive-fee-not-net-profits-share.json|verified": "2026-04-21",
-    "https://publedge.org/obligation/irs-tege-2026-001-501c3-adverse-irs-501c3-dual-test-failure.json|verified": "2026-04-21",
     "https://publedge.org/obligation/legion-rma-obligations-ai-authorized-rx-renewal.json|verified": "2026-04-21",
     "https://publedge.org/obligation/legion-rma-obligations-named-prescriber-enforcement-forborne.json|verified": "2026-04-21",
     "https://publedge.org/obligation/legion-rma-obligations-rma-data-security-63a-19-102.json|verified": "2026-04-21",
@@ -10007,7 +9426,6 @@
     "https://publedge.org/obligation/sb26-189-admt-act-obligations-admt-deployer-pre-decision-notice.json|verified": "2026-07-25",
     "https://publedge.org/obligation/sb26-189-admt-act-obligations-admt-developer-documentation-to-deployer.json|verified": "2026-07-25",
     "https://publedge.org/obligation/sb26-189-admt-act-obligations-admt-post-adverse-explanation-30-days.json|verified": "2026-07-25",
-    "https://publedge.org/obligation/sec-corpfin-nal-2025-001-rule-506c-sec-reg-d-506c-verification-safe-harbor.json|verified": "2026-04-21",
     "https://publedge.org/obligation/utah-mental-health-chatbot-disclosure-2026q2-first-session-disclose-genai-on-first-session.json|verified": "2026-04-18",
     "https://publedge.org/party/us-ut-oaip-jia-2026-001-publedge-illustrative-requesting-party.json|verified": "2026-09-23",
     "https://publedge.org/party/us-ut-oaip-jia-2026-001-utah-oaip.json|verified": "2026-09-23",
@@ -10031,26 +9449,24 @@
     "https://publedge.org/term/elizachat-rma-obligations.json|verified": "2026-09-23",
     "https://publedge.org/term/hb320-joint-interpretation-agreements.json|verified": "2026-09-23",
     "https://publedge.org/term/hb452-mental-health-chatbot-stack.json|verified": "2026-09-23",
-    "https://publedge.org/term/irs-plr-202506001-incentive-fee.json|verified": "2026-04-19",
-    "https://publedge.org/term/irs-tege-2026-001-501c3-adverse.json|verified": "2026-04-19",
     "https://publedge.org/term/legion-rma-obligations.json|verified": "2026-09-23",
     "https://publedge.org/term/sb149-learning-lab-and-ai-defense.json|verified": "2026-09-23",
     "https://publedge.org/term/sb226-disclosure-and-ai-defense.json|verified": "2026-09-23",
     "https://publedge.org/term/sb24-205-never-operative-obligations.json|verified": "2026-07-25",
     "https://publedge.org/term/sb26-189-admt-act-obligations.json|verified": "2026-07-25",
-    "https://publedge.org/term/sec-corpfin-nal-2025-001-rule-506c.json|verified": "2026-04-19",
     "https://publedge.org/term/utah-mental-health-chatbot-disclosure-2026q2-first-session.json|verified": "2026-09-23"
   },
   "records": {
     "by_type": {
-      "of:Authority": 8,
-      "of:Determination": 17,
-      "of:Instrument": 18,
+      "of:Authority": 5,
+      "of:Determination": 14,
+      "of:Instrument": 15,
       "of:Party": 15,
-      "of:Permission": 12,
+      "of:Permission": 10,
       "of:Requirement": 35,
-      "of:Restriction": 9,
-      "of:Term": 16
+      "of:Restriction": 8,
+      "of:Term": 13,
+      "of:Tombstone": 15
     },
     "total": 130
   },
@@ -10063,17 +9479,17 @@
       }
     },
     "created_by": {
-      "edges": 56,
-      "sources": 56,
+      "edges": 53,
+      "sources": 53,
       "target_hosts": {
-        "publedge.org": 56
+        "publedge.org": 53
       }
     },
     "creates": {
-      "edges": 56,
-      "sources": 16,
+      "edges": 53,
+      "sources": 13,
       "target_hosts": {
-        "publedge.org": 56
+        "publedge.org": 53
       }
     },
     "describesSameEntityAs": {
@@ -10084,31 +9500,31 @@
       }
     },
     "embodies_determination": {
-      "edges": 17,
-      "sources": 17,
+      "edges": 14,
+      "sources": 14,
       "target_hosts": {
-        "publedge.org": 17
+        "publedge.org": 14
       }
     },
     "hasTerm": {
-      "edges": 16,
-      "sources": 16,
+      "edges": 13,
+      "sources": 13,
       "target_hosts": {
-        "publedge.org": 16
+        "publedge.org": 13
       }
     },
     "issuedBy": {
-      "edges": 34,
-      "sources": 34,
+      "edges": 28,
+      "sources": 28,
       "target_hosts": {
-        "publedge.org": 34
+        "publedge.org": 28
       }
     },
     "parent_instrument": {
-      "edges": 16,
-      "sources": 16,
+      "edges": 13,
+      "sources": 13,
       "target_hosts": {
-        "publedge.org": 16
+        "publedge.org": 13
       }
     },
     "parties": {
@@ -10119,17 +9535,17 @@
       }
     },
     "resulting_instrument": {
-      "edges": 17,
-      "sources": 17,
+      "edges": 14,
+      "sources": 14,
       "target_hosts": {
-        "publedge.org": 17
+        "publedge.org": 14
       }
     },
     "sameAs": {
-      "edges": 4,
-      "sources": 4,
+      "edges": 3,
+      "sources": 3,
       "target_hosts": {
-        "wikidata.org": 4
+        "wikidata.org": 3
       }
     },
     "supersedes": {
@@ -10147,14 +9563,21 @@
       "values_sha256": "f192987327c581a973d70a26a11bdc4e226037775447b6415b0a5ecec91a4c60"
     },
     "pub:primary_id": {
-      "records": 56,
-      "unique_values": 35,
-      "values_sha256": "1041bbf741d6797b2f007af7f2112ab82d6efc4bc038df62dceacee91221f535"
+      "records": 53,
+      "unique_values": 32,
+      "values_sha256": "52f31af319550958f63274946e8b30783ca18ecaac0b660c8b5e3f2c0c8f4a6a"
     }
   },
   "tombstones": {
-    "count": 0,
-    "former_types": {},
+    "count": 15,
+    "former_types": {
+      "of:Authority": 3,
+      "of:Determination": 3,
+      "of:Instrument": 3,
+      "of:Permission": 2,
+      "of:Restriction": 1,
+      "of:Term": 3
+    },
     "replacement_edges": 0,
     "replacements_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
   }

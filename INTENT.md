@@ -19,7 +19,7 @@ Standalone product ambitions are parked. The repository remains public and recei
 ## Active work
 
 - Routine security, dependency, accessibility, build, and registry maintenance.
-- Accurate maintenance of existing Utah demonstration remaps. The federal demonstration remaps are frozen schema fixtures, published but not reviewed for currentness.
+- Accurate maintenance of existing Utah demonstration remaps. The remaining CFPB and CFTC demonstration remaps are frozen schema fixtures, published but not reviewed for currentness.
 - Obligation-First naming-profile and schema compatibility.
 - Legal-graph integration work required by an active downstream consumer.
 - Corrections and authority responses that improve record fidelity.
@@ -51,5 +51,6 @@ Reconsider parked work only when at least one of these occurs:
 - 2026-07-21: Promoted that disposition into the repository's authoritative intent and aligned maintenance priorities around it.
 - 2026-07-28: Clarified the administrative issuance boundary with AI Incident Law's adjudicative determinations.
 - 2026-09-24: Recorded the served-only `agents.json` exception to Repo Standards.
+- 2026-12-29: Retired two IRS examples and one SEC example from the catalog and v1 source scope. Keep the 15 published identifiers as notices without successors. Preserve historical evidence and support for the instrument types.
 - 2026-10-11: Froze the five federal demonstration remaps, with the obligations and authorities reachable only from them, as schema fixtures (supply comparison S3, `design/SUPPLY-COMPARISON-2026-10-11.md`).
 - 2026-12-18: Confirmed project status Suspended (repostatus.org), set 2026-12-10 under the portfolio's strict stable line. Evidence: latest release `v0.2.5` and npm `0.2.5` are pre-stable `0.x`; no protocol or MCP 1.0 has been declared, so Inactive does not apply; work is limited to demand-gated maintenance. Reworded the disposition so the MCP server is described as published `0.x`, not stable.

@@ -1,23 +1,5 @@
 [
   {
-    "subject": "https://publedge.org/determination/us-irs-chief-counsel-plr-2025-001-issuance.json",
-    "predicate": "issued_date",
-    "object": "2025-02-07",
-    "reason": "legacy-source"
-  },
-  {
-    "subject": "https://publedge.org/instrument/us-irs-chief-counsel-plr-2025-001.json",
-    "predicate": "effective",
-    "object": "2025-02-07",
-    "reason": "legacy-source"
-  },
-  {
-    "subject": "https://publedge.org/instrument/us-irs-chief-counsel-plr-2025-001.json",
-    "predicate": "enacted",
-    "object": "2025-02-07",
-    "reason": "legacy-source"
-  },
-  {
     "subject": "https://publedge.org/obligation/dentacor-rma-obligations-dentacor-58-69-5-enforcement-forborne.json",
     "predicate": "@type",
     "object": "of:Permission",
@@ -36,20 +18,6 @@
     "reason": "operator-evidence"
   },
   {
-    "subject": "https://publedge.org/obligation/irs-plr-202506001-incentive-fee-irs-incentive-fee-not-net-profits-share.json",
-    "predicate": "@type",
-    "object": "of:Permission",
-    "reason": "legacy-source"
-  },
-  {
-    "subject": "https://publedge.org/obligation/irs-plr-202506001-incentive-fee-irs-incentive-fee-not-net-profits-share.json",
-    "predicate": "content",
-    "object": {
-      "sha256": "2c80397bf6ba05cb096e83a169197d622cbcf238296fa4f34e26facc6ce072fb"
-    },
-    "reason": "legacy-source"
-  },
-  {
     "subject": "https://publedge.org/obligation/legion-rma-obligations-named-prescriber-enforcement-forborne.json",
     "predicate": "@type",
     "object": "of:Permission",
@@ -66,19 +34,5 @@
     "predicate": "@type",
     "object": "of:Restriction",
     "reason": "operator-evidence"
-  },
-  {
-    "subject": "https://publedge.org/obligation/sec-corpfin-nal-2025-001-rule-506c-sec-reg-d-506c-verification-safe-harbor.json",
-    "predicate": "@type",
-    "object": "of:Permission",
-    "reason": "legacy-source"
-  },
-  {
-    "subject": "https://publedge.org/obligation/sec-corpfin-nal-2025-001-rule-506c-sec-reg-d-506c-verification-safe-harbor.json",
-    "predicate": "content",
-    "object": {
-      "sha256": "c280f7bc66cccf334c99ad78cc6c720568376b1620a321f058614f6d2ddd708c"
-    },
-    "reason": "legacy-source"
   }
 ]
