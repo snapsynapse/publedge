@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/dentacor-rma-obligations-dentacor-58-69-5-enforcement-forborne.json",
   "pub:id": "dentacor-rma-obligations-dentacor-58-69-5-enforcement-forborne",
   "title": "Dentacor — §58-69-5 Enforcement Forborne",
-  "content": "The Dentacor Agreement states that the Utah Division of Professional Licensing (DOPL) will forgo enforcement action under Utah Code §58-69-5 during the demonstration period so long as Participant abides by the Agreement. This applies only to authorized conduct and does not preclude enforcement for other unlawful or unprofessional conduct. The recorded initial mitigation period ended May 31, 2026; the retained original does not establish whether a later extension or termination decision exists.",
+  "content": "The Dentacor Agreement states that the Utah Division of Professional Licensing (DOPL) will forgo enforcement action under Utah Code §58-69-5 during the demonstration period so long as Participant abides by the Agreement. This applies only to authorized conduct and does not preclude enforcement for other unlawful or unprofessional conduct. The recorded initial mitigation period ended May 31, 2026; the retained original does not establish whether a later extension or termination decision exists. This forbearance does not itself authorize other conduct.",
   "created_by": [
     "https://publedge.org/term/dentacor-rma-obligations.json"
   ],
@@ -40,7 +40,7 @@
     ]
   },
   "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
-  "source_locator": "Obligations summary (Section 6 and Schedule A §15C–D)",
+  "source_locator": "Schedule A §15.D",
   "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
   "evidence_type": "legacy-unreviewed-source-reference",
   "verified": "2026-07-25",

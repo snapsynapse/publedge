@@ -327,8 +327,8 @@
       "@type": "of:Restriction",
       "@id": "https://publedge.org/obligation/sb149-learning-lab-and-ai-defense-ai-defense-elimination.json",
       "pub:id": "sb149-learning-lab-and-ai-defense-ai-defense-elimination",
-      "title": "GenAI Is Not A Defense — Civil And Criminal",
-      "content": "For a violation of a statute administered and enforced by the Utah Division of Consumer Protection under §13-2-102, §13-77-102 precludes a defense that generative AI made the statement, undertook the act, or furthered the violation. SB 149 first enacted the civil provision at §13-2-12(2), and enrolled SB 226 placed it at §13-75-102. Criminal §76-2-107(2) separately provides that an actor may be found guilty when the actor commits an offense with generative AI’s aid or intentionally prompts or otherwise causes generative AI to commit it.",
+      "title": "Civil defense limitation",
+      "content": "For a violation of a statute administered and enforced by the Division of Consumer Protection under §13-2-1, it is no defense that generative AI made the statement, undertook the act or furthered the violation. This rule does not establish the underlying violation.",
       "created_by": [
         "https://publedge.org/term/sb149-learning-lab-and-ai-defense.json"
       ],
@@ -342,7 +342,7 @@
         ]
       },
       "source": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-      "source_locator": "Summary",
+      "source_locator": "Enrolled SB 149 §13-2-12(2)",
       "source_citation": "Utah SB 149 (2024 General Session), Governor Signed March 13, 2024",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",
@@ -824,8 +824,8 @@
       "@type": "of:Restriction",
       "@id": "https://publedge.org/obligation/sb226-disclosure-and-ai-defense-ai-defense-elimination.json",
       "pub:id": "sb226-disclosure-and-ai-defense-ai-defense-elimination",
-      "title": "GenAI Is Not A Defense — Civil And Criminal",
-      "content": "For a violation of a statute administered and enforced by the Utah Division of Consumer Protection under §13-2-102, §13-77-102 precludes a defense that generative AI made the statement, undertook the act, or furthered the violation. SB 149 first enacted the civil provision at §13-2-12(2), and enrolled SB 226 placed it at §13-75-102. Criminal §76-2-107(2) separately provides that an actor may be found guilty when the actor commits an offense with generative AI’s aid or intentionally prompts or otherwise causes generative AI to commit it.",
+      "title": "Civil defense limitation",
+      "content": "For a violation of a statute administered and enforced by the Division of Consumer Protection under §13-2-1, it is no defense that generative AI made the statement, undertook the act or furthered the violation. This rule does not establish the underlying violation.",
       "created_by": [
         "https://publedge.org/term/sb226-disclosure-and-ai-defense.json"
       ],
@@ -839,7 +839,7 @@
         ]
       },
       "source": "https://le.utah.gov/~2025/bills/static/SB0226.html",
-      "source_locator": "Summary",
+      "source_locator": "Enrolled SB 226 §13-75-102",
       "source_citation": "Utah SB 226 (2025 General Session)",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",
@@ -1305,8 +1305,8 @@
       "@type": "of:Requirement",
       "@id": "https://publedge.org/obligation/hb452-mental-health-chatbot-stack-chatbot-safety-policy-filing.json",
       "pub:id": "hb452-mental-health-chatbot-stack-chatbot-safety-policy-filing",
-      "title": "Mental Health Chatbot — File 15-Element Safety Policy",
-      "content": "Filing is a condition of an affirmative defense, not a free-standing mandate. A mental health chatbot supplier has an affirmative defense against §58-1-501(1)-(2) unauthorized-practice actions if it shows that it created, maintained, and implemented a written policy meeting §58-60-118(3), including the fifteen procedure elements in (3)(c)(i)-(xv); maintains the development and implementation documentation required by (2)(b); filed the policy with Utah's Division of Consumer Protection; and complied with the filed policy at the time of the alleged violation.",
+      "title": "Safety policy conditions for the affirmative defense",
+      "content": "Filing is a condition of an affirmative defense, not a free-standing mandate. In administrative or civil actions alleging violations of §58-1-501(1) or (2), the supplier must show it created, maintained and implemented the written policy specified in subsection (3), maintains the documentation in (2)(b), filed with the division as specified in (4), and complied with the policy when the alleged violation occurred. An annual fee is discretionary. This neither bars enforcement nor licenses a chatbot as a therapist.",
       "created_by": [
         "https://publedge.org/term/hb452-mental-health-chatbot-stack.json"
       ],
@@ -1320,7 +1320,7 @@
         ]
       },
       "source": "https://le.utah.gov/~2025/bills/static/HB0452.html",
-      "source_locator": "Summary",
+      "source_locator": "§58-60-118(2)–(7)",
       "source_citation": "Utah HB 452 (2025 General Session)",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",
@@ -3249,7 +3249,7 @@
       "@id": "https://publedge.org/obligation/dentacor-rma-obligations-dentacor-58-69-5-enforcement-forborne.json",
       "pub:id": "dentacor-rma-obligations-dentacor-58-69-5-enforcement-forborne",
       "title": "Dentacor — §58-69-5 Enforcement Forborne",
-      "content": "The Dentacor Agreement states that the Utah Division of Professional Licensing (DOPL) will forgo enforcement action under Utah Code §58-69-5 during the demonstration period so long as Participant abides by the Agreement. This applies only to authorized conduct and does not preclude enforcement for other unlawful or unprofessional conduct. The recorded initial mitigation period ended May 31, 2026; the retained original does not establish whether a later extension or termination decision exists.",
+      "content": "The Dentacor Agreement states that the Utah Division of Professional Licensing (DOPL) will forgo enforcement action under Utah Code §58-69-5 during the demonstration period so long as Participant abides by the Agreement. This applies only to authorized conduct and does not preclude enforcement for other unlawful or unprofessional conduct. The recorded initial mitigation period ended May 31, 2026; the retained original does not establish whether a later extension or termination decision exists. This forbearance does not itself authorize other conduct.",
       "created_by": [
         "https://publedge.org/term/dentacor-rma-obligations.json"
       ],
@@ -3263,7 +3263,7 @@
         ]
       },
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §15C–D)",
+      "source_locator": "Schedule A §15.D",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
       "evidence_type": "legacy-unreviewed-source-reference",
       "verified": "2026-07-25",
@@ -4347,7 +4347,7 @@
       "@id": "https://publedge.org/obligation/doctronic-rma-obligations-named-prescriber-enforcement-forborne.json",
       "pub:id": "doctronic-rma-obligations-named-prescriber-enforcement-forborne",
       "title": "Named-Prescriber Enforcement Forborne",
-      "content": "DOPL forgoes unlawful-conduct and unprofessional-conduct enforcement under §58-1-501(1)-(2) and related professional-licensing provisions against any provider who (1) acts solely as the named prescriber for AI-authorized renewals and (2) does not interact directly with a patient or other provider. Legion §16(D) adds a condition that the provider abides by the agreement and any agreement with the participant; Doctronic §15(D) states no such condition. The covered chapter provisions differ by agreement. Forbearance applies only to conduct authorized by the agreement.",
+      "content": "The Division will forgo enforcement of the provisions listed in the cited subsection against a provider employed or contracted by the participant solely for acting as named prescriber in reliance on the participant’s AI for prescription renewals, without direct interaction with a patient or another health care provider. This is limited forbearance.",
       "created_by": [
         "https://publedge.org/term/doctronic-rma-obligations.json"
       ],
@@ -4361,7 +4361,7 @@
         ]
       },
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/doctronic/",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §16)",
+      "source_locator": "Schedule A §15.D",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
       "evidence_type": "legacy-unreviewed-source-reference",
       "verified": "2026-04-21",
@@ -5380,7 +5380,7 @@
       "@id": "https://publedge.org/obligation/legion-rma-obligations-named-prescriber-enforcement-forborne.json",
       "pub:id": "legion-rma-obligations-named-prescriber-enforcement-forborne",
       "title": "Named-Prescriber Enforcement Forborne",
-      "content": "DOPL forgoes unlawful-conduct and unprofessional-conduct enforcement under §58-1-501(1)-(2) and related professional-licensing provisions against any provider who (1) acts solely as the named prescriber for AI-authorized renewals and (2) does not interact directly with a patient or other provider. Legion §16(D) adds a condition that the provider abides by the agreement and any agreement with the participant; Doctronic §15(D) states no such condition. The covered chapter provisions differ by agreement. Forbearance applies only to conduct authorized by the agreement.",
+      "content": "The Division will forgo enforcement of the provisions listed in the cited subsection against an affiliated professional entity or provider employed or contracted by the participant who complies with this agreement and any agreement with the participant solely for acting as named prescriber in reliance on the participant’s AI for prescription renewals, without direct interaction with a patient or another health care provider. This is limited forbearance.",
       "created_by": [
         "https://publedge.org/term/legion-rma-obligations.json"
       ],
@@ -5394,7 +5394,7 @@
         ]
       },
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "Schedule A §16.D",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",

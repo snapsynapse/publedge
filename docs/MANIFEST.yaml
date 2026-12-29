@@ -708,7 +708,7 @@ files:
 
   - path: scripts/eval-obligation-first-binding.js
     role: tooling
-    hash: sha256:d5ca045b3ecbd91bd1027f96a4d648a6d9bda1869ec5718d5423386bcad8ada5
+    hash: sha256:b1f42111db82b40f4c51c37c50c98d439d74d0684f21ce6cf499e8950aab037b
     note: scripts/eval-obligation-first-binding.js
 
   - path: scripts/eval-parser.js
@@ -823,7 +823,7 @@ files:
 
   - path: scripts/lib/obligation-first.js
     role: tooling
-    hash: sha256:846c296264f843dda95f6ceef75fce6b87cee0a9d538fd7f2bd83c34682f03bc
+    hash: sha256:e095ca65bea4e925eef610b7778539a6bfe8b279ffe19028599855cb2b62b971
     note: scripts/lib/obligation-first.js
 
   - path: scripts/lib/temporal-status.js

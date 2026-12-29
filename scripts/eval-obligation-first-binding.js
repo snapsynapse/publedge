@@ -301,4 +301,19 @@ for (const name of ['ElizaChat', 'Dentacor', 'Doctronic', 'Legion']) {
 checkPosition('legion-rma-obligations-rma-monthly-report-to-oaip', [/6\.H\.2\(b\) separately/, /without assigning them a monthly deadline/], []);
 checkPosition('legion-rma-obligations-ai-authorized-rx-renewal', [/ten automated refills/, /whichever comes first/], []);
 
+// The historical classification is a continuity constraint only.
+for (const [id, type, locator, required, forbidden] of [
+    ['sb149-learning-lab-and-ai-defense-ai-defense-elimination', 'Restriction', 'Enrolled SB 149 §13-2-12(2)', [/no defense/, /Consumer Protection/], [/criminal/i]],
+    ['sb226-disclosure-and-ai-defense-ai-defense-elimination', 'Restriction', 'Enrolled SB 226 §13-75-102', [/no defense/, /Consumer Protection/], [/criminal/i]],
+    ['hb452-mental-health-chatbot-stack-chatbot-safety-policy-filing', 'Requirement', '§58-60-118(2)–(7)', [/affirmative defense/, /administrative or civil/, /neither bars enforcement/, /fee is discretionary/], [/Consumer Protection/]],
+    ['dentacor-rma-obligations-dentacor-58-69-5-enforcement-forborne', 'Permission', 'Schedule A §15.D', [/forgo enforcement/, /authorized conduct/, /does not itself authorize/], []],
+    ['doctronic-rma-obligations-named-prescriber-enforcement-forborne', 'Permission', 'Schedule A §15.D', [/employed or contracted/, /without direct interaction/, /solely/], [/affiliated professional entity/]],
+    ['legion-rma-obligations-named-prescriber-enforcement-forborne', 'Permission', 'Schedule A §16.D', [/affiliated professional entity/, /employed or contracted/, /complies with/, /without direct interaction/], []]
+]) {
+    checkPosition(id, required, forbidden);
+    const row = recordsById.get('https://publedge.org/obligation/' + id + '.json');
+    if (row?.['@type'] !== 'of:' + type || row['pub:group'] !== type.toLowerCase() || row.source_locator !== locator)
+        failures.push(id + ': historical operator or instrument locator changed');
+}
+
 reportFailures('eval-obligation-first-binding', failures);

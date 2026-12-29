@@ -4205,7 +4205,7 @@
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §15C–D)",
+      "source_locator": "Schedule A §15.D",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/dentacor-rma-obligations-dentacor-hygienist-ai-concurrence-diagnosis.json": {
@@ -4880,7 +4880,7 @@
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/doctronic/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §16)",
+      "source_locator": "Schedule A §15.D",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/doctronic-rma-obligations-rma-data-security-63a-19-102.json": {
@@ -6229,7 +6229,7 @@
       ],
       "source": "https://le.utah.gov/~2025/bills/static/HB0452.html",
       "source_citation": "Utah HB 452 (2025 General Session)",
-      "source_locator": "Summary",
+      "source_locator": "§58-60-118(2)–(7)",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/hb452-mental-health-chatbot-stack-disclose-genai-on-first-session.json": {
@@ -6581,7 +6581,7 @@
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "Schedule A §16.D",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/legion-rma-obligations-rma-data-security-63a-19-102.json": {
@@ -7121,7 +7121,7 @@
       ],
       "source": "https://le.utah.gov/~2024/bills/static/SB0149.html",
       "source_citation": "Utah SB 149 (2024 General Session), Governor Signed March 13, 2024",
-      "source_locator": "Summary",
+      "source_locator": "Enrolled SB 149 §13-2-12(2)",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/sb149-learning-lab-and-ai-defense-learning-lab-agreement-participation.json": {
@@ -7331,7 +7331,7 @@
       ],
       "source": "https://le.utah.gov/~2025/bills/static/SB0226.html",
       "source_citation": "Utah SB 226 (2025 General Session)",
-      "source_locator": "Summary",
+      "source_locator": "Enrolled SB 226 §13-75-102",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/sb226-disclosure-and-ai-defense-disclose-genai-high-risk-proactive.json": {
