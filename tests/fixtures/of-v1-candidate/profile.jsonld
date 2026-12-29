@@ -1,0 +1,51 @@
+{
+  "@context": "https://obligationfirst.org/v1/context.jsonld",
+  "@type": "of:NamingProfile",
+  "profileVersion": "2.0.1",
+  "appliesTo": "obligation-first >=1.0.0 <1.0.1",
+  "adopter": "https://publedge.org/",
+  "entities": {
+    "Authority": {
+      "void:uriSpace": "https://publedge.org/authority/",
+      "void:uriRegexPattern": "^https://publedge\\.org/authority/[a-z0-9-]+\\.json$",
+      "uriTemplate": "https://publedge.org/authority/{slug}.json",
+      "crosswalks": [
+        "sameAs"
+      ]
+    },
+    "Party": {
+      "void:uriSpace": "https://publedge.org/party/",
+      "void:uriRegexPattern": "^https://publedge\\.org/party/[a-z0-9-]+\\.json$",
+      "uriTemplate": "https://publedge.org/party/{slug}.json",
+      "crosswalks": []
+    },
+    "Instrument": {
+      "void:uriSpace": "https://publedge.org/instrument/",
+      "void:uriRegexPattern": "^https://publedge\\.org/instrument/[a-z0-9-]+\\.json$",
+      "uriTemplate": "https://publedge.org/instrument/{slug}.json",
+      "crosswalks": [
+        "citation"
+      ]
+    },
+    "Term": {
+      "void:uriSpace": "https://publedge.org/term/",
+      "void:uriRegexPattern": "^https://publedge\\.org/term/[a-z0-9-]+\\.json$",
+      "uriTemplate": "https://publedge.org/term/{slug}.json",
+      "crosswalks": [
+        "section"
+      ]
+    },
+    "Obligation": {
+      "void:uriSpace": "https://publedge.org/obligation/",
+      "void:uriRegexPattern": "^https://publedge\\.org/obligation/[a-z0-9-]+\\.json$",
+      "uriTemplate": "https://publedge.org/obligation/{slug}.json",
+      "crosswalks": []
+    },
+    "Determination": {
+      "void:uriSpace": "https://publedge.org/determination/",
+      "void:uriRegexPattern": "^https://publedge\\.org/determination/[a-z0-9-]+\\.json$",
+      "uriTemplate": "https://publedge.org/determination/{slug}.json",
+      "crosswalks": []
+    }
+  }
+}
