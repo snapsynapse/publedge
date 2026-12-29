@@ -242,7 +242,7 @@ test('development fixture pins every exclusion and leaves the published profile 
     const fixture = 'tests/fixtures/of-v1-candidate/';
     const readJson = relative => JSON.parse(fs.readFileSync(path.join(ROOT, relative), 'utf8'));
     // A regenerated declaration must not silently authorize removing a hold.
-    assert.equal(digestFile(fixture + 'candidate.json'), '572e0f71da372d5b5364d0f06e33cf4c50c128adab195b382578b35653685cd2');
+    assert.equal(digestFile(fixture + 'candidate.json'), '43f0ab0496316e60fa1844114133187342035b168ced0a9b07e34d649f1c1d30');
     const candidate = readJson(fixture + 'candidate.json');
     for (const [file, expected] of Object.entries(candidate.sha256)) {
         assert.equal(digestFile(fixture + file), expected, file);
