@@ -545,7 +545,15 @@ function renderExtractedText(container) {
     </details>`;
 }
 
-function renderProvisionCard(prov, linkPrefix = '/') {
+function isDraftDisclosure(container, obligation) {
+    return container.id === 'us-ut-oaip-jia-2026-001' && obligation === 'disclose-genai-on-first-session'
+        && container.source === 'publedge-original-draft' && container.editorial_status === 'draft';
+}
+
+function renderProvisionCard(prov, container) {
+    const draft = isDraftDisclosure(container, prov.obligation);
+    const quote = draft ? container.terms?.[0]?.text : null;
+    if (draft && !quote?.trim()) throw new Error('Missing native first-session proposal text');
     const reqRows = (prov.requirements || []).map(r => `<tr><td>${escapeHTML(r.requirement || '')}</td><td>${escapeHTML(r.details || '')}</td></tr>`).join('');
     const penRows = (prov.penalties || []).map(p => `<tr><td>${escapeHTML(p.violation || '')}</td><td>${escapeHTML(p.fine || '')}</td></tr>`).join('');
     const sources = (prov.sources || []).map(s => `<li><a href="${escapeHTML(s.url)}" target="_blank" rel="noopener">${escapeHTML(s.title)}</a></li>`).join('');
@@ -557,7 +565,8 @@ function renderProvisionCard(prov, linkPrefix = '/') {
             ${prov.status ? `<span>${renderStatusBadge(prov.status)}</span>` : ''}
             ${prov.effective ? `<span><strong>Effective:</strong> ${formatDate(prov.effective)}</span>` : ''}
         </div>
-        ${prov.talking_point ? `<div class="talking-point">"${escapeHTML(prov.talking_point)}"</div>` : ''}
+        ${draft ? `<div class="talking-point"><strong>Unissued PubLedge proposal</strong><blockquote>${escapeHTML(quote)}</blockquote></div>`
+            : prov.talking_point ? `<div class="talking-point">"${escapeHTML(prov.talking_point)}"</div>` : ''}
         ${reqRows ? `<h4>Requirements</h4><table class="data-table"><thead><tr><th>Requirement</th><th>Details</th></tr></thead><tbody>${reqRows}</tbody></table>` : ''}
         ${penRows ? `<h4>Penalties</h4><table class="data-table"><thead><tr><th>Violation</th><th>Fine</th></tr></thead><tbody>${penRows}</tbody></table>` : ''}
         ${sources ? `<div class="provision-sources"><strong>Sources</strong><ul>${sources}</ul></div>` : ''}
@@ -1463,7 +1472,7 @@ ${renderCodificationBridge(container)}
         ${renderSourceDocuments(container)}
         ${renderExtractedText(container)}
         ${container.provisions.length > 0 ? `<h3>${PROVISION_COUNT_LABEL} (${container.provisions.length})</h3>
-        ${container.provisions.map(p => renderProvisionCard(p, '../../')).join('\n')}` : ''}
+        ${container.provisions.map(p => renderProvisionCard(p, container)).join('\n')}` : ''}
         ${renderPrevNext(container, data)}
         ${renderRecordChangelog(container)}
     `;
@@ -1567,6 +1576,8 @@ function generateRequiresBridge(config, containerId, primaryId, data, configCSS)
     const matching = mappingIndex.filter(m => m.regulation === containerId && m.obligations?.includes(primaryId));
     const covered = matching.length > 0;
     const pName = primary.name || humanizeId(primaryId);
+    const draftAnswer = covered && isDraftDisclosure(container, primaryId)
+        ? 'This unissued PubLedge proposal includes the term. It remains a draft.' : null;
     const provCards = container.provisions.filter(p => matching.some(m => m.source_heading === p.name));
 
     const content = `
@@ -1575,9 +1586,9 @@ function generateRequiresBridge(config, containerId, primaryId, data, configCSS)
             <h2>Does ${escapeHTML(container.title || container.name || container.id)} require ${escapeHTML(pName)}?</h2>
         </div>
         <div class="bridge-answer">
-            ${covered ? `<p class="answer-yes">Yes &mdash; ${matching.length} provision${matching.length !== 1 ? 's' : ''}</p>` : `<p class="answer-no">Not specifically addressed</p>`}
+            ${draftAnswer ? `<p>${draftAnswer}</p>` : covered ? `<p class="answer-yes">Yes &mdash; ${matching.length} provision${matching.length !== 1 ? 's' : ''}</p>` : `<p class="answer-no">Not specifically addressed</p>`}
         </div>
-        ${provCards.map(p => renderProvisionCard(p, '../../../')).join('\n')}
+        ${provCards.map(p => renderProvisionCard(p, container)).join('\n')}
         <div style="margin-top: 2rem; text-align: center;">
             <a href="${containerIndexHref(container)}" onclick="passTheme(this)" class="bridge-cta">View ${escapeHTML(config.entities?.container?.name || 'container')}</a>
             <a href="/primary/${primaryId}/" onclick="passTheme(this)" class="bridge-cta">View ${escapeHTML(config.entities?.primary?.name || 'primary')}</a>
@@ -1586,7 +1597,7 @@ function generateRequiresBridge(config, containerId, primaryId, data, configCSS)
     `;
 
     const cDisp = container.title || container.name || container.id;
-    return renderBridgeShell(config, { title: `${cDisp} — ${pName}`, depth: 3, content, canonicalPath: `requires/${containerId}/${primaryId}/`, description: `Does ${cDisp} require ${pName}? ${covered ? 'Yes' : 'No'}.`, configCSS });
+    return renderBridgeShell(config, { title: `${cDisp} — ${pName}`, depth: 3, content, canonicalPath: `requires/${containerId}/${primaryId}/`, description: draftAnswer || `Does ${cDisp} require ${pName}? ${covered ? 'Yes' : 'No'}.`, configCSS });
 }
 
 function generateCompareBridge(config, cA, cB, comparison, data, configCSS) {
