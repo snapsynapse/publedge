@@ -73,7 +73,7 @@ files:
 
   - path: .github/workflows/build.yml
     role: ci
-    hash: sha256:f4dfadfdcb1a5f159456a043a98d50989313b5663e8b2db3765882a4007936c7
+    hash: sha256:5cc2a1270182d4edc2e468e7210a2fde7852da2d9280c215c0255330912d2d26
     note: .github/workflows/build.yml
 
   - path: .github/workflows/verify.yml
