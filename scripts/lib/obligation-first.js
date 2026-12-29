@@ -378,6 +378,75 @@ function buildTermRecords(config, data) {
     });
 }
 
+// Shared definitions compare instruments. A concrete claim must retain the
+// version, actor and limits of the instrument linked by its creating Term.
+function scopedPosition(mapping, primary, container, provision) {
+    const id = primary.id;
+    const summary = firstSection(primary._body, 'Summary');
+    const position = (content, locator, title = primary.name) =>
+        ({ content, locator, title });
+    const fallback = position(summary, recordLocator(container, provision, mapping), primary.name || id);
+    const qualification = mapping.obligation_qualification;
+    if (isOriginalDraft(container) && id === 'disclose-genai-on-first-session') {
+        if (container.terms?.length !== 1 || !container.terms[0].text) throw new Error('Missing exact draft disclosure');
+        return position(container.terms[0].text, mapping.source_heading, 'Proposed first-access and resumption disclosure');
+    }
+    switch (mapping.regulation) {
+    case 'us-ut-legislature-statute-2024-sb149':
+        if (id === 'learning-lab-agreement-participation') {
+            return position('As enacted, a participant using or seeking to use AI in Utah may apply under Office rules and must demonstrate eligibility under §13-70-303. The Office may grant temporary mitigation by agreement with the participant and relevant agencies. Requirements outside express waivers or modifications remain applicable. The initial term is at most 12 months. A participant may request one 12-month extension at least 30 days before the initial 12-month period ends. The Office decides the request before expiration. Maximum total duration is 24 months.',
+                'Enrolled SB 149 §§13-70-302–303, 13-70-305', 'Regulatory mitigation agreement as enacted');
+        }
+        break;
+    case 'us-ut-legislature-statute-2025-sb226':
+        if (id === 'disclose-genai-on-request' || id === 'disclose-genai-high-risk-proactive') {
+            if (!qualification) throw new Error('Missing SB 226 locator qualification');
+            return position(qualification + ' ' + summary, 'Enrolled SB 226 §§13-75-101, 103, 104 and 106. See Chapter 77 locator qualification.');
+        }
+        break;
+    case 'us-ut-legislature-statute-2025-hb452':
+        if (id === 'disclose-genai-on-first-session') {
+            if (!qualification) throw new Error('Missing HB 452 disclosure qualification');
+            return position('A mental health chatbot supplier must cause the chatbot to clearly and conspicuously disclose to the Utah user that the chatbot is AI and not human before access, at the start of an interaction if the user has not accessed the chatbot in the previous seven days, and whenever the user asks or prompts about AI use.', 'HB 452 §5, §13-72a-203(1)–(2)', 'Mental health chatbot disclosure triggers');
+        }
+        break;
+    }
+    const participant = {
+        'us-ut-oaip-rma-2024-001': 'ElizaChat',
+        'us-ut-oaip-rma-2025-001': 'Dentacor',
+        'us-ut-oaip-rma-2025-002': 'Doctronic',
+        'us-ut-oaip-rma-2026-001': 'Legion'
+    }[mapping.regulation];
+    if (!participant) return fallback;
+    const legion = participant === 'Legion';
+    const rx = legion || participant === 'Doctronic';
+    const location = fallback.locator;
+    if (id === 'rma-monthly-report-to-oaip') {
+        const topics = {
+            ElizaChat: 'app demonstration findings, complaints, impacts and technology assessments',
+            Dentacor: 'pilot demographics, efficacy, incidents, complaints and hygienist observations without protected health information',
+            Doctronic: 'acceptance and denial counts, AI and physician agreement rates, trends and complaints',
+            Legion: 'acceptance and denial counts, AI and clinician agreement rates, user complaint information and redacted samples'
+        };
+        return position(participant + ' must report monthly to OAIP. Topics include ' + topics[participant] + '.' +
+                (legion ? ' Section 6.H.2(b) separately addresses reported user complaints and known adverse health outcomes from renewals, without assigning them a monthly deadline.' : ''), legion ? '§6.H.1–2' : location);
+    }
+    if (id === 'rma-data-security-63a-19-102') {
+        if (legion) return position('The participant must follow Proposal and Office security requirements and apply reasonable safeguards and general cybersecurity practices. The agreement does not expressly incorporate §63A-19-102.', '§6.E–F', 'Legion data security safeguards');
+        return position(participant + (rx ? ' must apply §63A-19-102 policies as if it were a governmental entity.' : ' must comply with the data security requirements in §63A-19-102.'), location);
+    }
+    if (id === 'rma-no-advertising-reference') {
+        if (legion) return position('Legion may engage in publicity consistent with the agreement’s scope and purpose. Statements implying or reasonably suggesting State or Office endorsement in advertising, media or promotional materials require prior written Office approval.', '§6.D.1', 'Approval for publicity implying endorsement');
+        return position(participant + ' may not reference participation in advertising ' + (rx ? 'or media or ' : 'or ') + 'promotional materials without written Office approval.', location);
+    }
+    if (rx && id === 'telehealth-compliance-per-proposal') {
+        const specific = legion ? 'Proposal §4 applies to subsections (2)(b), (2)(c), (4) and (2)(e). Section 17.B separately requires portable records or prompt download or sharing on request.' : 'Proposal Part 2B applies to subsections (2)(b), (2)(c) and (4), and Part 3B to (2)(e). The AI technology is exempt from the patient records requirement in (2)(f).';
+        return position('The participant’s AI must follow Utah Code §26B-4-704 subject to the agreement’s exceptions. Following the specified protocols satisfies the corresponding requirements. ' + specific + ' Subsection (5) does not apply to the AI technology.', legion ? 'Schedule A §17.A–B' : 'Schedule A §16.A');
+    }
+    if (legion && id === 'ai-authorized-rx-renewal') return position(summary + ' The Proposal limits this to eligible maintenance psychiatric medications for stable patients, subject to formulary exclusions, review and escalation requirements. No new prescriptions, dose changes or switching. Provider review is required after ten automated refills or six months, whichever comes first.', 'Schedule A §16.A and Schedule B');
+    return fallback;
+}
+
 function buildObligationRecords(config, data) {
     const { primariesById, provisionDetails, containersById } = buildLookups(data);
     const records = [];
@@ -389,6 +458,7 @@ function buildObligationRecords(config, data) {
             const detail = provisionDetails.get(mapping.id);
             const provision = detail ? detail.provision : {};
             const recordId = concreteObligationId(mapping.id, obligationId);
+            const claim = scopedPosition(mapping, primary, container, provision);
             // A concrete obligation created only by a draft or proposed term is
             // itself unissued: the term's state overrides the definition's
             // generic lifecycle so a draft-derived duty never reads as operative.
@@ -404,8 +474,8 @@ function buildObligationRecords(config, data) {
                 '@type': obligationType(primary.group),
                 '@id': obligationUri(config, recordId),
                 'pub:id': recordId,
-                title: primary.name || obligationId,
-                content: firstSection(primary._body, 'Summary'),
+                title: claim.title,
+                content: claim.content,
                 created_by: [termUri(config, mapping.id)],
                 applicability: provision.scope ? [`scope:${provision.scope}`] : undefined,
                 anchors: sourceOwnedAnchors(mapping).obligationAnchors.length ? sourceOwnedAnchors(mapping).obligationAnchors : undefined,
@@ -413,7 +483,7 @@ function buildObligationRecords(config, data) {
                 operative_status: (definitionStatusApplies ? primary.operative_status : undefined) || container?.operative_status || operativeStatus(instrumentUnresolved ? 'unresolved' : lifecycle, force),
                 enforcement_status: (definitionStatusApplies ? primary.enforcement_status : undefined) || container?.enforcement_status || enforcementStatus({ status: instrumentUnresolved ? 'unresolved' : lifecycle, type: container?.type }, force),
                 jurisdiction: typedJurisdiction(container?.jurisdiction),
-                ...provenance(config, recordSource(config, container), recordLocator(container, provision, mapping), primary.last_verified || provision.verified || container?.last_verified, instrumentCitation(container || {})),
+                ...provenance(config, recordSource(config, container), claim.locator, primary.last_verified || provision.verified || container?.last_verified, instrumentCitation(container || {})),
                 'pub:primary_id': obligationId,
                 'pub:group': primary.group || undefined,
                 'pub:status': primary.status || undefined,

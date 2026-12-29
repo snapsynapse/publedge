@@ -29,8 +29,8 @@
       "@type": "of:Requirement",
       "@id": "https://publedge.org/obligation/utah-mental-health-chatbot-disclosure-2026q2-first-session-disclose-genai-on-first-session.json",
       "pub:id": "utah-mental-health-chatbot-disclosure-2026q2-first-session-disclose-genai-on-first-session",
-      "title": "Disclose GenAI on First Session",
-      "content": "Disclose plainly that the person is interacting with generative AI and not a human. When the disclosure is due depends on the Utah provision: on a clear request in a consumer transaction (§13-77-103(1)); at the start of a high-risk interaction in a regulated occupation (§13-77-103(2)-(3)); and for a mental health chatbot, before a Utah user may access its features, at the beginning of an interaction if the user has not accessed it within the previous seven days, and any time the user asks or otherwise prompts it about whether AI is being used (§13-72a-203(2)). These anchored provisions do not require re-display at every session or after 30 minutes of inactivity; the statutory seven-day absence-of-access condition remains distinct.",
+      "title": "Proposed first-access and resumption disclosure",
+      "content": "Proposed interpretation: provider displays the standardized GenAI disclosure before first access and again on session resumption after 30 minutes of inactivity. The 30-minute re-display is a proposed term stricter than the statute's seven-day trigger, not a statutory requirement.",
       "created_by": [
         "https://publedge.org/term/utah-mental-health-chatbot-disclosure-2026q2-first-session.json"
       ],
@@ -177,8 +177,8 @@
       "@type": "of:Permission",
       "@id": "https://publedge.org/obligation/sb149-learning-lab-and-ai-defense-learning-lab-agreement-participation.json",
       "pub:id": "sb149-learning-lab-and-ai-defense-learning-lab-agreement-participation",
-      "title": "Learning Lab Agreement — Eligibility and Participation",
-      "content": "A participant, the Office and a relevant agency or eligible governmental entity may enter a regulatory mitigation agreement (RMA) or joint interpretation agreement (JIA). An RMA can allow a specified use subject to a cure period or similar remedy, reduced civil fines, or other tailored terms. Each participant remains subject to requirements outside any express waiver or modification. A JIA clarifies how a provision of state law or rule applies to the technology. The initial demonstration period may last up to twelve months. The participant may request a twelve-month extension at least thirty days before expiry, and the Office must grant or deny the request before expiry. The Office may grant up to two extensions. Counterparties include OAIP plus the relevant state agency (or the judiciary, a state-funded higher or public education institution, or a political subdivision under HB 320), and participants must satisfy five statutory eligibility prongs.",
+      "title": "Regulatory mitigation agreement as enacted",
+      "content": "As enacted, a participant using or seeking to use AI in Utah may apply under Office rules and must demonstrate eligibility under §13-70-303. The Office may grant temporary mitigation by agreement with the participant and relevant agencies. Requirements outside express waivers or modifications remain applicable. The initial term is at most 12 months. A participant may request one 12-month extension at least 30 days before the initial 12-month period ends. The Office decides the request before expiration. Maximum total duration is 24 months.",
       "created_by": [
         "https://publedge.org/term/sb149-learning-lab-and-ai-defense.json"
       ],
@@ -192,7 +192,7 @@
         ]
       },
       "source": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-      "source_locator": "Summary",
+      "source_locator": "Enrolled SB 149 §§13-70-302–303, 13-70-305",
       "source_citation": "Utah SB 149 (2024 General Session), Governor Signed March 13, 2024",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",
@@ -483,7 +483,7 @@
       "@id": "https://publedge.org/obligation/sb226-disclosure-and-ai-defense-disclose-genai-on-request.json",
       "pub:id": "sb226-disclosure-and-ai-defense-disclose-genai-on-request",
       "title": "Disclose GenAI On Consumer Request",
-      "content": "A supplier that uses generative artificial intelligence to interact with an individual in connection with a consumer transaction must disclose that the individual is interacting with generative artificial intelligence and not a human if the individual asks or otherwise prompts the supplier about whether artificial intelligence is being used. The prompt or question must be a clear and unambiguous request to determine whether the interaction is with a human or with artificial intelligence (§13-77-103(1)). The separate §13-77-104(1) safe harbor concerns enforcement actions for violating §13-77-103 only. It applies if the person's generative artificial intelligence clearly and conspicuously discloses, at the outset and throughout any interaction with an individual in connection with a consumer transaction or the provision of regulated services, that it is generative artificial intelligence, is not human, or is an artificial intelligence assistant. These are alternative safe-harbor forms, not substitutes for the conjunctive on-request content in §13-77-103(1). The safe harbor has no request prerequisite and does not eliminate other state or federal remedies (§13-77-106). These locators refer to the selected current Chapter 77 code retained on October 15, 2026. The corresponding enrolled SB 226 provisions used Chapter 75; the checked disclosure and safe-harbor requirements match across those retained versions. Current disclosure rules under §13-77-104(2), full incorporated-definition coverage and absence of later amendments remain unverified. The supplier and consumer-transaction definitions in §13-11-3 were not newly reviewed by this bridge; the separately retained HB452 definition review does not establish complete current applicability here.",
+      "content": "The instrument Summary describes retained enrolled SB 226 Chapter 75. The disclosure definitions use the corresponding selected current Chapter 77 sections reviewed October 15, 2026; the civil definition bridges to 13-77-102 and 13-2-102 only. This locator bridge does not renew dates, validate current division rules or re-review criminal/principal assertions. A supplier that uses generative artificial intelligence to interact with an individual in connection with a consumer transaction must disclose that the individual is interacting with generative artificial intelligence and not a human if the individual asks or otherwise prompts the supplier about whether artificial intelligence is being used. The prompt or question must be a clear and unambiguous request to determine whether the interaction is with a human or with artificial intelligence (§13-77-103(1)). The separate §13-77-104(1) safe harbor concerns enforcement actions for violating §13-77-103 only. It applies if the person's generative artificial intelligence clearly and conspicuously discloses, at the outset and throughout any interaction with an individual in connection with a consumer transaction or the provision of regulated services, that it is generative artificial intelligence, is not human, or is an artificial intelligence assistant. These are alternative safe-harbor forms, not substitutes for the conjunctive on-request content in §13-77-103(1). The safe harbor has no request prerequisite and does not eliminate other state or federal remedies (§13-77-106). These locators refer to the selected current Chapter 77 code retained on October 15, 2026. The corresponding enrolled SB 226 provisions used Chapter 75; the checked disclosure and safe-harbor requirements match across those retained versions. Current disclosure rules under §13-77-104(2), full incorporated-definition coverage and absence of later amendments remain unverified. The supplier and consumer-transaction definitions in §13-11-3 were not newly reviewed by this bridge; the separately retained HB452 definition review does not establish complete current applicability here.",
       "created_by": [
         "https://publedge.org/term/sb226-disclosure-and-ai-defense.json"
       ],
@@ -497,7 +497,7 @@
         ]
       },
       "source": "https://le.utah.gov/~2025/bills/static/SB0226.html",
-      "source_locator": "Summary",
+      "source_locator": "Enrolled SB 226 §§13-75-101, 103, 104 and 106. See Chapter 77 locator qualification.",
       "source_citation": "Utah SB 226 (2025 General Session)",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",
@@ -654,7 +654,7 @@
       "@id": "https://publedge.org/obligation/sb226-disclosure-and-ai-defense-disclose-genai-high-risk-proactive.json",
       "pub:id": "sb226-disclosure-and-ai-defense-disclose-genai-high-risk-proactive",
       "title": "Proactive GenAI Disclosure In High-Risk Interactions",
-      "content": "An individual providing services in a regulated occupation must prominently disclose when an individual receiving services is interacting with generative artificial intelligence in the provision of regulated services if that use constitutes a high-risk artificial intelligence interaction (§13-77-103(2)(a)). The statutory actor is the individual providing those services, without a supplier condition. A regulated occupation is regulated by the Department of Commerce and requires an individual to obtain a license or state certification to practice (§13-77-101(8)). The required disclosure is provided verbally at the start of a verbal interaction, and in writing before the start of a written interaction (§13-77-103(3)). Written interactions are not limited to electronic messaging. The individual must also comply with all requirements of the regulated occupation when providing services through GenAI (§13-77-103(2)(b)); that requirement is not confined to high-risk interactions. A high-risk artificial intelligence interaction is an interaction with GenAI involving any of the following (§13-77-101(5)): - Collection of sensitive personal information, including health, financial or biometric data - Provision of personalized recommendations, advice or information that could reasonably be relied upon to make significant personal decisions, including financial, legal, medical or mental health advice or services - Other applications as defined by division rule The listed data and advice or service categories are inclusive examples, not exhaustive lists. The separate §13-77-104(1) safe harbor also covers the provision of regulated services: it concerns enforcement actions for violating §13-77-103 only and requires the person's GenAI to clearly and conspicuously disclose at the outset and throughout the interaction that it is generative artificial intelligence, is not human, or is an artificial intelligence assistant. These are alternative safe-harbor forms; other state and federal remedies remain available (§13-77-106). These locators refer to the selected current Chapter 77 code retained on October 15, 2026. The corresponding enrolled SB 226 provisions used Chapter 75; the checked definitions, disclosure and safe-harbor requirements match across those retained versions. Current division rules defining other high-risk applications or disclosure forms and methods, full incorporated-definition coverage and absence of later amendments remain unverified.",
+      "content": "The instrument Summary describes retained enrolled SB 226 Chapter 75. The disclosure definitions use the corresponding selected current Chapter 77 sections reviewed October 15, 2026; the civil definition bridges to 13-77-102 and 13-2-102 only. This locator bridge does not renew dates, validate current division rules or re-review criminal/principal assertions. An individual providing services in a regulated occupation must prominently disclose when an individual receiving services is interacting with generative artificial intelligence in the provision of regulated services if that use constitutes a high-risk artificial intelligence interaction (§13-77-103(2)(a)). The statutory actor is the individual providing those services, without a supplier condition. A regulated occupation is regulated by the Department of Commerce and requires an individual to obtain a license or state certification to practice (§13-77-101(8)). The required disclosure is provided verbally at the start of a verbal interaction, and in writing before the start of a written interaction (§13-77-103(3)). Written interactions are not limited to electronic messaging. The individual must also comply with all requirements of the regulated occupation when providing services through GenAI (§13-77-103(2)(b)); that requirement is not confined to high-risk interactions. A high-risk artificial intelligence interaction is an interaction with GenAI involving any of the following (§13-77-101(5)): - Collection of sensitive personal information, including health, financial or biometric data - Provision of personalized recommendations, advice or information that could reasonably be relied upon to make significant personal decisions, including financial, legal, medical or mental health advice or services - Other applications as defined by division rule The listed data and advice or service categories are inclusive examples, not exhaustive lists. The separate §13-77-104(1) safe harbor also covers the provision of regulated services: it concerns enforcement actions for violating §13-77-103 only and requires the person's GenAI to clearly and conspicuously disclose at the outset and throughout the interaction that it is generative artificial intelligence, is not human, or is an artificial intelligence assistant. These are alternative safe-harbor forms; other state and federal remedies remain available (§13-77-106). These locators refer to the selected current Chapter 77 code retained on October 15, 2026. The corresponding enrolled SB 226 provisions used Chapter 75; the checked definitions, disclosure and safe-harbor requirements match across those retained versions. Current division rules defining other high-risk applications or disclosure forms and methods, full incorporated-definition coverage and absence of later amendments remain unverified.",
       "created_by": [
         "https://publedge.org/term/sb226-disclosure-and-ai-defense.json"
       ],
@@ -668,7 +668,7 @@
         ]
       },
       "source": "https://le.utah.gov/~2025/bills/static/SB0226.html",
-      "source_locator": "Summary",
+      "source_locator": "Enrolled SB 226 §§13-75-101, 103, 104 and 106. See Chapter 77 locator qualification.",
       "source_citation": "Utah SB 226 (2025 General Session)",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",
@@ -991,8 +991,8 @@
       "@type": "of:Requirement",
       "@id": "https://publedge.org/obligation/hb452-mental-health-chatbot-stack-disclose-genai-on-first-session.json",
       "pub:id": "hb452-mental-health-chatbot-stack-disclose-genai-on-first-session",
-      "title": "Disclose GenAI on First Session",
-      "content": "Disclose plainly that the person is interacting with generative AI and not a human. When the disclosure is due depends on the Utah provision: on a clear request in a consumer transaction (§13-77-103(1)); at the start of a high-risk interaction in a regulated occupation (§13-77-103(2)-(3)); and for a mental health chatbot, before a Utah user may access its features, at the beginning of an interaction if the user has not accessed it within the previous seven days, and any time the user asks or otherwise prompts it about whether AI is being used (§13-72a-203(2)). These anchored provisions do not require re-display at every session or after 30 minutes of inactivity; the statutory seven-day absence-of-access condition remains distinct.",
+      "title": "Mental health chatbot disclosure triggers",
+      "content": "A mental health chatbot supplier must cause the chatbot to clearly and conspicuously disclose to the Utah user that the chatbot is AI and not human before access, at the start of an interaction if the user has not accessed the chatbot in the previous seven days, and whenever the user asks or prompts about AI use.",
       "created_by": [
         "https://publedge.org/term/hb452-mental-health-chatbot-stack.json"
       ],
@@ -1006,7 +1006,7 @@
         ]
       },
       "source": "https://le.utah.gov/~2025/bills/static/HB0452.html",
-      "source_locator": "Summary",
+      "source_locator": "HB 452 §5, §13-72a-203(1)–(2)",
       "source_citation": "Utah HB 452 (2025 General Session)",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-18",
@@ -1588,7 +1588,7 @@
       "@id": "https://publedge.org/obligation/elizachat-rma-obligations-rma-monthly-report-to-oaip.json",
       "pub:id": "elizachat-rma-obligations-rma-monthly-report-to-oaip",
       "title": "RMA — Monthly Report To OAIP",
-      "content": "The four mapped agreements require a monthly report to OAIP. The agreement sets its contents. Dentacor reports dental pilot demographics, efficacy and incidents. Doctronic and Legion include prescription-renewal and clinical-review metrics. ElizaChat reports on its app demonstration.",
+      "content": "ElizaChat must report monthly to OAIP. Topics include app demonstration findings, complaints, impacts and technology assessments.",
       "created_by": [
         "https://publedge.org/term/elizachat-rma-obligations.json"
       ],
@@ -1821,7 +1821,7 @@
       "@id": "https://publedge.org/obligation/elizachat-rma-obligations-rma-data-security-63a-19-102.json",
       "pub:id": "elizachat-rma-obligations-rma-data-security-63a-19-102",
       "title": "RMA — Data Security Under §63A-19-102",
-      "content": "ElizaChat and Dentacor expressly incorporate Utah Code §63A-19-102. Doctronic applies its policies as if the participant were a governmental entity. Legion instead sets data-security obligations by reference to its Proposal and Office requirements, with reasonable safeguards and general cybersecurity practices under §6.F. Use the agreement governing the participant to identify the applicable baseline.",
+      "content": "ElizaChat must comply with the data security requirements in §63A-19-102.",
       "created_by": [
         "https://publedge.org/term/elizachat-rma-obligations.json"
       ],
@@ -2052,7 +2052,7 @@
       "@id": "https://publedge.org/obligation/elizachat-rma-obligations-rma-no-advertising-reference.json",
       "pub:id": "elizachat-rma-obligations-rma-no-advertising-reference",
       "title": "RMA — No Advertising Reference To Agreement",
-      "content": "ElizaChat and Dentacor restrict mentioning participation in advertising or promotional materials unless the Office approves in writing. Doctronic includes media in that restriction. Legion permits publicity consistent with the agreement’s scope and purpose, and requires prior written approval for promotional statements implying Office or State endorsement.",
+      "content": "ElizaChat may not reference participation in advertising or promotional materials without written Office approval.",
       "created_by": [
         "https://publedge.org/term/elizachat-rma-obligations.json"
       ],
@@ -2516,7 +2516,7 @@
       "@id": "https://publedge.org/obligation/dentacor-rma-obligations-rma-monthly-report-to-oaip.json",
       "pub:id": "dentacor-rma-obligations-rma-monthly-report-to-oaip",
       "title": "RMA — Monthly Report To OAIP",
-      "content": "The four mapped agreements require a monthly report to OAIP. The agreement sets its contents. Dentacor reports dental pilot demographics, efficacy and incidents. Doctronic and Legion include prescription-renewal and clinical-review metrics. ElizaChat reports on its app demonstration.",
+      "content": "Dentacor must report monthly to OAIP. Topics include pilot demographics, efficacy, incidents, complaints and hygienist observations without protected health information.",
       "created_by": [
         "https://publedge.org/term/dentacor-rma-obligations.json"
       ],
@@ -2761,7 +2761,7 @@
       "@id": "https://publedge.org/obligation/dentacor-rma-obligations-rma-data-security-63a-19-102.json",
       "pub:id": "dentacor-rma-obligations-rma-data-security-63a-19-102",
       "title": "RMA — Data Security Under §63A-19-102",
-      "content": "ElizaChat and Dentacor expressly incorporate Utah Code §63A-19-102. Doctronic applies its policies as if the participant were a governmental entity. Legion instead sets data-security obligations by reference to its Proposal and Office requirements, with reasonable safeguards and general cybersecurity practices under §6.F. Use the agreement governing the participant to identify the applicable baseline.",
+      "content": "Dentacor must comply with the data security requirements in §63A-19-102.",
       "created_by": [
         "https://publedge.org/term/dentacor-rma-obligations.json"
       ],
@@ -3004,7 +3004,7 @@
       "@id": "https://publedge.org/obligation/dentacor-rma-obligations-rma-no-advertising-reference.json",
       "pub:id": "dentacor-rma-obligations-rma-no-advertising-reference",
       "title": "RMA — No Advertising Reference To Agreement",
-      "content": "ElizaChat and Dentacor restrict mentioning participation in advertising or promotional materials unless the Office approves in writing. Doctronic includes media in that restriction. Legion permits publicity consistent with the agreement’s scope and purpose, and requires prior written approval for promotional statements implying Office or State endorsement.",
+      "content": "Dentacor may not reference participation in advertising or promotional materials without written Office approval.",
       "created_by": [
         "https://publedge.org/term/dentacor-rma-obligations.json"
       ],
@@ -3493,7 +3493,7 @@
       "@id": "https://publedge.org/obligation/doctronic-rma-obligations-rma-monthly-report-to-oaip.json",
       "pub:id": "doctronic-rma-obligations-rma-monthly-report-to-oaip",
       "title": "RMA — Monthly Report To OAIP",
-      "content": "The four mapped agreements require a monthly report to OAIP. The agreement sets its contents. Dentacor reports dental pilot demographics, efficacy and incidents. Doctronic and Legion include prescription-renewal and clinical-review metrics. ElizaChat reports on its app demonstration.",
+      "content": "Doctronic must report monthly to OAIP. Topics include acceptance and denial counts, AI and physician agreement rates, trends and complaints.",
       "created_by": [
         "https://publedge.org/term/doctronic-rma-obligations.json"
       ],
@@ -3778,7 +3778,7 @@
       "@id": "https://publedge.org/obligation/doctronic-rma-obligations-rma-data-security-63a-19-102.json",
       "pub:id": "doctronic-rma-obligations-rma-data-security-63a-19-102",
       "title": "RMA — Data Security Under §63A-19-102",
-      "content": "ElizaChat and Dentacor expressly incorporate Utah Code §63A-19-102. Doctronic applies its policies as if the participant were a governmental entity. Legion instead sets data-security obligations by reference to its Proposal and Office requirements, with reasonable safeguards and general cybersecurity practices under §6.F. Use the agreement governing the participant to identify the applicable baseline.",
+      "content": "Doctronic must apply §63A-19-102 policies as if it were a governmental entity.",
       "created_by": [
         "https://publedge.org/term/doctronic-rma-obligations.json"
       ],
@@ -4061,7 +4061,7 @@
       "@id": "https://publedge.org/obligation/doctronic-rma-obligations-rma-no-advertising-reference.json",
       "pub:id": "doctronic-rma-obligations-rma-no-advertising-reference",
       "title": "RMA — No Advertising Reference To Agreement",
-      "content": "ElizaChat and Dentacor restrict mentioning participation in advertising or promotional materials unless the Office approves in writing. Doctronic includes media in that restriction. Legion permits publicity consistent with the agreement’s scope and purpose, and requires prior written approval for promotional statements implying Office or State endorsement.",
+      "content": "Doctronic may not reference participation in advertising or media or promotional materials without written Office approval.",
       "created_by": [
         "https://publedge.org/term/doctronic-rma-obligations.json"
       ],
@@ -4495,7 +4495,7 @@
       "@id": "https://publedge.org/obligation/doctronic-rma-obligations-telehealth-compliance-per-proposal.json",
       "pub:id": "doctronic-rma-obligations-telehealth-compliance-per-proposal",
       "title": "Telehealth Compliance Anchored To Participant Proposal",
-      "content": "A participant operating AI-assisted prescription renewal must adhere to Utah's telehealth provider requirements in §26B-4-704, with specific subsections deemed satisfied by following protocols described in the participant's Proposal (Schedule B): Doctronic Parts 2B and 3B; Legion Proposal section 4. Certain subsections (e.g., the patient-records portability default) are inapplicable; others are substituted by Proposal-section conformance.",
+      "content": "The participant’s AI must follow Utah Code §26B-4-704 subject to the agreement’s exceptions. Following the specified protocols satisfies the corresponding requirements. Proposal Part 2B applies to subsections (2)(b), (2)(c) and (4), and Part 3B to (2)(e). The AI technology is exempt from the patient records requirement in (2)(f). Subsection (5) does not apply to the AI technology.",
       "created_by": [
         "https://publedge.org/term/doctronic-rma-obligations.json"
       ],
@@ -4509,7 +4509,7 @@
         ]
       },
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/doctronic/",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §16)",
+      "source_locator": "Schedule A §16.A",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
       "evidence_type": "legacy-unreviewed-source-reference",
       "verified": "2026-04-21",
@@ -4640,7 +4640,7 @@
       "@id": "https://publedge.org/obligation/legion-rma-obligations-rma-monthly-report-to-oaip.json",
       "pub:id": "legion-rma-obligations-rma-monthly-report-to-oaip",
       "title": "RMA — Monthly Report To OAIP",
-      "content": "The four mapped agreements require a monthly report to OAIP. The agreement sets its contents. Dentacor reports dental pilot demographics, efficacy and incidents. Doctronic and Legion include prescription-renewal and clinical-review metrics. ElizaChat reports on its app demonstration.",
+      "content": "Legion must report monthly to OAIP. Topics include acceptance and denial counts, AI and clinician agreement rates, user complaint information and redacted samples. Section 6.H.2(b) separately addresses reported user complaints and known adverse health outcomes from renewals, without assigning them a monthly deadline.",
       "created_by": [
         "https://publedge.org/term/legion-rma-obligations.json"
       ],
@@ -4654,7 +4654,7 @@
         ]
       },
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "§6.H.1–2",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",
@@ -4886,8 +4886,8 @@
       "@type": "of:Requirement",
       "@id": "https://publedge.org/obligation/legion-rma-obligations-rma-data-security-63a-19-102.json",
       "pub:id": "legion-rma-obligations-rma-data-security-63a-19-102",
-      "title": "RMA — Data Security Under §63A-19-102",
-      "content": "ElizaChat and Dentacor expressly incorporate Utah Code §63A-19-102. Doctronic applies its policies as if the participant were a governmental entity. Legion instead sets data-security obligations by reference to its Proposal and Office requirements, with reasonable safeguards and general cybersecurity practices under §6.F. Use the agreement governing the participant to identify the applicable baseline.",
+      "title": "Legion data security safeguards",
+      "content": "The participant must follow Proposal and Office security requirements and apply reasonable safeguards and general cybersecurity practices. The agreement does not expressly incorporate §63A-19-102.",
       "created_by": [
         "https://publedge.org/term/legion-rma-obligations.json"
       ],
@@ -4901,7 +4901,7 @@
         ]
       },
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "§6.E–F",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",
@@ -5131,8 +5131,8 @@
       "@type": "of:Restriction",
       "@id": "https://publedge.org/obligation/legion-rma-obligations-rma-no-advertising-reference.json",
       "pub:id": "legion-rma-obligations-rma-no-advertising-reference",
-      "title": "RMA — No Advertising Reference To Agreement",
-      "content": "ElizaChat and Dentacor restrict mentioning participation in advertising or promotional materials unless the Office approves in writing. Doctronic includes media in that restriction. Legion permits publicity consistent with the agreement’s scope and purpose, and requires prior written approval for promotional statements implying Office or State endorsement.",
+      "title": "Approval for publicity implying endorsement",
+      "content": "Legion may engage in publicity consistent with the agreement’s scope and purpose. Statements implying or reasonably suggesting State or Office endorsement in advertising, media or promotional materials require prior written Office approval.",
       "created_by": [
         "https://publedge.org/term/legion-rma-obligations.json"
       ],
@@ -5146,7 +5146,7 @@
         ]
       },
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "§6.D.1",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",
@@ -5259,7 +5259,7 @@
       "@id": "https://publedge.org/obligation/legion-rma-obligations-ai-authorized-rx-renewal.json",
       "pub:id": "legion-rma-obligations-ai-authorized-rx-renewal",
       "title": "AI-Authorized Prescription Renewal (Utah Pilot)",
-      "content": "During the mitigation period, a participant may use its AI technology to authorize the renewal of a verified prescription for a Utah resident and issue such prescriptions to a pharmacist licensed under Utah Code §58-17b. Mitigation applies solely to the renewal workflow described in the Proposal; it does not extend to new prescriptions, other services, or products outside the authorized scope.",
+      "content": "During the mitigation period, a participant may use its AI technology to authorize the renewal of a verified prescription for a Utah resident and issue such prescriptions to a pharmacist licensed under Utah Code §58-17b. Mitigation applies solely to the renewal workflow described in the Proposal; it does not extend to new prescriptions, other services, or products outside the authorized scope. The Proposal limits this to eligible maintenance psychiatric medications for stable patients, subject to formulary exclusions, review and escalation requirements. No new prescriptions, dose changes or switching. Provider review is required after ten automated refills or six months, whichever comes first.",
       "created_by": [
         "https://publedge.org/term/legion-rma-obligations.json"
       ],
@@ -5273,7 +5273,7 @@
         ]
       },
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "Schedule A §16.A and Schedule B",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
       "evidence_type": "legacy-unreviewed-source-reference",
       "verified": "2026-04-21",
@@ -5509,7 +5509,7 @@
       "@id": "https://publedge.org/obligation/legion-rma-obligations-telehealth-compliance-per-proposal.json",
       "pub:id": "legion-rma-obligations-telehealth-compliance-per-proposal",
       "title": "Telehealth Compliance Anchored To Participant Proposal",
-      "content": "A participant operating AI-assisted prescription renewal must adhere to Utah's telehealth provider requirements in §26B-4-704, with specific subsections deemed satisfied by following protocols described in the participant's Proposal (Schedule B): Doctronic Parts 2B and 3B; Legion Proposal section 4. Certain subsections (e.g., the patient-records portability default) are inapplicable; others are substituted by Proposal-section conformance.",
+      "content": "The participant’s AI must follow Utah Code §26B-4-704 subject to the agreement’s exceptions. Following the specified protocols satisfies the corresponding requirements. Proposal §4 applies to subsections (2)(b), (2)(c), (4) and (2)(e). Section 17.B separately requires portable records or prompt download or sharing on request. Subsection (5) does not apply to the AI technology.",
       "created_by": [
         "https://publedge.org/term/legion-rma-obligations.json"
       ],
@@ -5523,7 +5523,7 @@
         ]
       },
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "Schedule A §17.A–B",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
       "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",

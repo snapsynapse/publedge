@@ -23,7 +23,11 @@ test('SB226 generated disclosures carry exact reviewed bridge inputs without pro
         const id = `https://publedge.org/obligation/sb226-disclosure-and-ai-defense-${slug}.json`;
         const record = byId.get(id);
         assert.ok(record, id);
-        assert.equal(record.content, summary);
+        const mappingText = fs.readFileSync(path.join(ROOT, 'data/examples/mapping/index.yml'), 'utf8');
+        const entry = mappingText.split('- id: sb226-disclosure-and-ai-defense\n')[1].split('\n- id:')[0];
+        const qualification = entry.match(/^  obligation_qualification: (.+)$/m)[1];
+        assert.equal(record.content, qualification + ' ' + summary);
+        assert.match(record.source_locator, /^Enrolled SB 226 §§13-75-101/);
         assert.deepEqual(record['pub:evidence_inputs'].map(input => input.kind), ['instrument', 'mapping-entry', 'obligation-definition']);
         assert.deepEqual(record['pub:evidence_inputs'].map(input => input.admission_status), ['reviewed-changes', 'reviewed-changes', 'reviewed-changes']);
         const definition = record['pub:evidence_inputs'][2];

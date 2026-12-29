@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/doctronic-rma-obligations-rma-no-advertising-reference.json",
   "pub:id": "doctronic-rma-obligations-rma-no-advertising-reference",
   "title": "RMA — No Advertising Reference To Agreement",
-  "content": "ElizaChat and Dentacor restrict mentioning participation in advertising or promotional materials unless the Office approves in writing. Doctronic includes media in that restriction. Legion permits publicity consistent with the agreement’s scope and purpose, and requires prior written approval for promotional statements implying Office or State endorsement.",
+  "content": "Doctronic may not reference participation in advertising or media or promotional materials without written Office approval.",
   "created_by": [
     "https://publedge.org/term/doctronic-rma-obligations.json"
   ],

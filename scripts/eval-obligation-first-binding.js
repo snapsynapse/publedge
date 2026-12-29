@@ -268,4 +268,37 @@ if (['supersedes', 'describesSameEntityAs', 'notes'].some(field => Object.hasOwn
     failures.push('instruments without explicit source relations or notes must not acquire them');
 }
 
+// Positive and negative controls for definitions reused across different instruments.
+function checkPosition(id, required, forbidden) {
+    const row = recordsById.get('https://publedge.org/obligation/' + id + '.json');
+    if (!row || !row.source_locator || required.some(pattern => !pattern.test(row.content)) ||
+        forbidden.some(pattern => pattern.test(row.content))) failures.push(id + ': wrong instrument scope');
+}
+checkPosition('sb149-learning-lab-and-ai-defense-learning-lab-agreement-participation',
+    [/24 months/, /one 12-month extension/, /relevant agencies/, /demonstrate eligibility/, /Office may grant/], [/36 months/, /joint interpretation/i]);
+checkPosition('hb320-joint-interpretation-agreements-learning-lab-agreement-participation',
+    [/joint interpretation/i, /two extensions/], [/one 12-month extension/]);
+checkPosition('hb452-mental-health-chatbot-stack-disclose-genai-on-first-session',
+    [/before access/, /seven days/, /asks or prompts/, /conspicuously/], [/30 minutes/, /consumer transaction/]);
+checkPosition('utah-mental-health-chatbot-disclosure-2026q2-first-session-disclose-genai-on-first-session',
+    [/Proposed interpretation/, /30 minutes/, /not a statutory requirement/], [/regulated occupation/]);
+for (const topic of ['disclose-genai-on-request', 'disclose-genai-high-risk-proactive']) {
+    checkPosition('sb226-disclosure-and-ai-defense-' + topic, [/Chapter 75/, /Chapter 77/, /October 15/], [/30 minutes/]);
+}
+for (const name of ['ElizaChat', 'Dentacor', 'Doctronic', 'Legion']) {
+    const prefix = name.toLowerCase() + '-rma-obligations-';
+    const others = ['ElizaChat', 'Dentacor', 'Doctronic', 'Legion'].filter(v => v !== name).map(v => new RegExp(v));
+    checkPosition(prefix + 'rma-monthly-report-to-oaip', [new RegExp(name), /monthly/], others);
+    checkPosition(prefix + 'rma-data-security-63a-19-102',
+        name === 'Legion' ? [/Proposal/, /does not expressly incorporate/] : [/§63A-19-102/], others);
+    checkPosition(prefix + 'rma-no-advertising-reference',
+        name === 'Legion' ? [/endorsement/, /prior written/] : [/without written/], others);
+    if (name === 'Legion' || name === 'Doctronic') {
+        checkPosition(prefix + 'telehealth-compliance-per-proposal',
+            name === 'Legion' ? [/§4/, /portable records/] : [/Part 2B/, /Part 3B/], others);
+    }
+}
+checkPosition('legion-rma-obligations-rma-monthly-report-to-oaip', [/6\.H\.2\(b\) separately/, /without assigning them a monthly deadline/], []);
+checkPosition('legion-rma-obligations-ai-authorized-rx-renewal', [/ten automated refills/, /whichever comes first/], []);
+
 reportFailures('eval-obligation-first-binding', failures);

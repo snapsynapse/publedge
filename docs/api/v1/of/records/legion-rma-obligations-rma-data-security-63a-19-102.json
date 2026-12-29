@@ -25,8 +25,8 @@
   "@type": "of:Requirement",
   "@id": "https://publedge.org/obligation/legion-rma-obligations-rma-data-security-63a-19-102.json",
   "pub:id": "legion-rma-obligations-rma-data-security-63a-19-102",
-  "title": "RMA — Data Security Under §63A-19-102",
-  "content": "ElizaChat and Dentacor expressly incorporate Utah Code §63A-19-102. Doctronic applies its policies as if the participant were a governmental entity. Legion instead sets data-security obligations by reference to its Proposal and Office requirements, with reasonable safeguards and general cybersecurity practices under §6.F. Use the agreement governing the participant to identify the applicable baseline.",
+  "title": "Legion data security safeguards",
+  "content": "The participant must follow Proposal and Office security requirements and apply reasonable safeguards and general cybersecurity practices. The agreement does not expressly incorporate §63A-19-102.",
   "created_by": [
     "https://publedge.org/term/legion-rma-obligations.json"
   ],
@@ -40,7 +40,7 @@
     ]
   },
   "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
-  "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+  "source_locator": "§6.E–F",
   "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
   "evidence_type": "reviewed-source-reference",
   "verified": "2026-04-21",

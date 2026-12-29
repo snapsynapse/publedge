@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/legion-rma-obligations-rma-monthly-report-to-oaip.json",
   "pub:id": "legion-rma-obligations-rma-monthly-report-to-oaip",
   "title": "RMA — Monthly Report To OAIP",
-  "content": "The four mapped agreements require a monthly report to OAIP. The agreement sets its contents. Dentacor reports dental pilot demographics, efficacy and incidents. Doctronic and Legion include prescription-renewal and clinical-review metrics. ElizaChat reports on its app demonstration.",
+  "content": "Legion must report monthly to OAIP. Topics include acceptance and denial counts, AI and clinician agreement rates, user complaint information and redacted samples. Section 6.H.2(b) separately addresses reported user complaints and known adverse health outcomes from renewals, without assigning them a monthly deadline.",
   "created_by": [
     "https://publedge.org/term/legion-rma-obligations.json"
   ],
@@ -40,7 +40,7 @@
     ]
   },
   "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
-  "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+  "source_locator": "§6.H.1–2",
   "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
   "evidence_type": "reviewed-source-reference",
   "verified": "2026-04-21",

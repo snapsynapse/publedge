@@ -5432,7 +5432,7 @@
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/doctronic/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §16)",
+      "source_locator": "Schedule A §16.A",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/elizachat-rma-obligations-elizachat-phased-rollout.json": {
@@ -6337,7 +6337,7 @@
       ],
       "source": "https://le.utah.gov/~2025/bills/static/HB0452.html",
       "source_citation": "Utah HB 452 (2025 General Session)",
-      "source_locator": "Summary",
+      "source_locator": "HB 452 §5, §13-72a-203(1)–(2)",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/irs-plr-202506001-incentive-fee-irs-incentive-fee-not-net-profits-share.json": {
@@ -6505,7 +6505,7 @@
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "Schedule A §16.A and Schedule B",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/legion-rma-obligations-named-prescriber-enforcement-forborne.json": {
@@ -6657,7 +6657,7 @@
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "§6.E–F",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/legion-rma-obligations-rma-end-of-term-report.json": {
@@ -6869,7 +6869,7 @@
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "§6.H.1–2",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/legion-rma-obligations-rma-no-advertising-reference.json": {
@@ -6945,7 +6945,7 @@
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "§6.D.1",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/legion-rma-obligations-telehealth-compliance-per-proposal.json": {
@@ -7019,7 +7019,7 @@
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
-      "source_locator": "Obligations summary (Section 6 and Schedule A §17)",
+      "source_locator": "Schedule A §17.A–B",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/sb149-learning-lab-and-ai-defense-ai-defense-elimination.json": {
@@ -7217,7 +7217,7 @@
       ],
       "source": "https://le.utah.gov/~2024/bills/static/SB0149.html",
       "source_citation": "Utah SB 149 (2024 General Session), Governor Signed March 13, 2024",
-      "source_locator": "Summary",
+      "source_locator": "Enrolled SB 149 §§13-70-302–303, 13-70-305",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/sb226-disclosure-and-ai-defense-ai-defense-elimination.json": {
@@ -7450,7 +7450,7 @@
       ],
       "source": "https://le.utah.gov/~2025/bills/static/SB0226.html",
       "source_citation": "Utah SB 226 (2025 General Session)",
-      "source_locator": "Summary",
+      "source_locator": "Enrolled SB 226 §§13-75-101, 103, 104 and 106. See Chapter 77 locator qualification.",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/sb226-disclosure-and-ai-defense-disclose-genai-on-request.json": {
@@ -7569,7 +7569,7 @@
       ],
       "source": "https://le.utah.gov/~2025/bills/static/SB0226.html",
       "source_citation": "Utah SB 226 (2025 General Session)",
-      "source_locator": "Summary",
+      "source_locator": "Enrolled SB 226 §§13-75-101, 103, 104 and 106. See Chapter 77 locator qualification.",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/sb24-205-never-operative-obligations-high-risk-ai-consumer-notice-correction-and-appeal.json": {
