@@ -103,3 +103,25 @@ test('a forged future effective date cannot turn an original draft into an opera
     assert.deepEqual(upcomingItems([promoted], { today: '2026-10-14', siteUrl: 'https://publedge.org', href: () => '/draft/' }), []);
     assert.ok(!read('docs/calendar.ics').includes(`UID:${ID}-`));
 });
+
+test('both first-session cards quote the unissued proposal at the exported locator', () => {
+    const native = parseFrontmatter(read(FILE)).frontmatter.terms[0].text;
+    const term = json('docs/term/utah-mental-health-chatbot-disclosure-2026q2-first-session.json');
+    assert.equal(record().record.terms[0].text, native);
+    assert.equal(term.text, native);
+    assert.equal(term.lifecycle_status, 'draft');
+    assert.equal(term.source, 'https://publedge.org/us/utah/oaip/jia/2026-001/');
+    assert.equal(term.source_locator, 'First-Session Disclosure (§13-72a-203)');
+    assert.deepEqual(term.anchors, ['https://everyailaw.com/term/utah-sb149-chatbot-disclosure.json']);
+    const bridge = read(`docs/requires/${ID}/disclose-genai-on-first-session/index.html`);
+    assert.doesNotMatch(bridge, /class="answer-yes"|\? Yes\./);
+    assert.match(bridge, /This unissued PubLedge proposal includes the term/);
+    for (const html of [read('docs/us/utah/oaip/jia/2026-001/index.html'), bridge]) {
+        const card = html.split('id="first-session-disclosure-13-72a-203"')[1]?.split('<h4>')[0];
+        assert.ok(card?.includes(term.source_locator));
+        const quote = card.match(/<strong>Unissued PubLedge proposal<\/strong>\s*<blockquote>([^<]*)<\/blockquote>/);
+        assert.ok(quote);
+        assert.equal(quote[1].replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&'), native);
+        assert.doesNotMatch(card, /A mental-health chatbot must tell/);
+    }
+});

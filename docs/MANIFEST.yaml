@@ -598,7 +598,7 @@ files:
 
   - path: scripts/build.js
     role: tooling
-    hash: sha256:4dad90440aca97f4710fd58af43c595847628c3c68a7a7cac75ef0de1ce4c3f8
+    hash: sha256:167341c090902375d40c715b212424aeebf7ddd6a2a9e6f2e7a7648765c0976e
     note: scripts/build.js
 
   - path: scripts/check-production-search.mjs
