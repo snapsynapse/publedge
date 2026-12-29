@@ -1,0 +1,32 @@
+{
+  "level": 2,
+  "profile": "docs/.well-known/obligation-first-naming-profile.jsonld",
+  "profileManifest": "docs/.well-known/obligation-first-naming-profile-manifest.txt",
+  "baseline": "tests/fixtures/of-identifier-continuity.json",
+  "apiDir": "docs/api/v1/of",
+  "kinds": [
+    "authorities",
+    "parties",
+    "instruments",
+    "terms",
+    "obligations",
+    "determinations"
+  ],
+  "companions": {
+    "root": "docs",
+    "dirs": {
+      "authorities": "authority",
+      "parties": "party",
+      "instruments": "instrument",
+      "terms": "term",
+      "obligations": "obligation",
+      "determinations": "determination"
+    }
+  },
+  "deprecated": {
+    "notApplicable": "Deprecated records included inline."
+  },
+  "tombstones": {
+    "notApplicable": "No retired identifiers in the index."
+  }
+}

@@ -2736,6 +2736,7 @@ function build() {
         '',
         `- [JSON API](${siteUrl}api/v1/index.json): Programmatic access to all data`,
         `- [Record schema](${siteUrl}schema/json/record.schema.json): record.json shape, including authority_response annotations`,
+        `- [Obligation-First naming profile](${siteUrl}.well-known/obligation-first-naming-profile.jsonld)`,
         `- [agents.json](${siteUrl}agents.json): Agent discovery metadata`,
         `- [MCP discovery](${siteUrl}.well-known/mcp.json): Installable stdio server configuration`,
         `- [Sitemap](${siteUrl}sitemap.xml): All pages`,
@@ -2800,6 +2801,7 @@ function build() {
             authorities: authorities.map(a => ({ id: a.id, name: a.name || humanizeId(a.id), url: `${siteUrl}authority/${a.id}/` }))
         },
         discovery: {
+            naming_profile: `${siteUrl}.well-known/obligation-first-naming-profile.jsonld`,
             llms_txt: `${siteUrl}llms.txt`,
             sitemap: `${siteUrl}sitemap.xml`,
             rss: `${siteUrl}feed.xml`,

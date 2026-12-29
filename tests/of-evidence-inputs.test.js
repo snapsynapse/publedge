@@ -176,3 +176,57 @@ test('all Legion projections preserve the instrument limits and exclude unrelate
         assert.ok(!projectedLimits.includes(draftLimit), record['@id']);
     }
 });
+
+test('projection and evidence fields use explicit, scoped adopter predicates', () => {
+    const vocab = 'https://publedge.org/vocab/';
+    const fields = {
+        admission_status: 'pub:inputAdmissionStatus',
+        canonical_sha256: 'pub:canonicalSha256',
+        canonical_unit: 'pub:canonicalUnit',
+        native_file_sha256: 'pub:nativeFileSha256',
+        native_path: 'pub:nativePath',
+        retained_primary_sha256: 'pub:retainedPrimarySha256',
+        review_packet_sha256: 'pub:reviewPacketSha256',
+        unresolved: 'pub:unresolved',
+        unresolved_review_state: 'pub:unresolvedReviewState'
+    };
+    assert.ok(records.length);
+    for (const record of records) {
+        const [, context] = record['@context'];
+        assert.equal(context.pub, vocab);
+        assert.equal(context.admission_status, 'pub:admissionStatus');
+        assert.equal(context.projection_basis, 'pub:projectionBasis');
+        assert.equal(context.source_review_conflicts, 'pub:sourceReviewConflicts');
+        const scope = context['pub:evidence_inputs'];
+        assert.equal(scope['@id'], vocab + 'evidence_inputs');
+        assert.deepEqual(scope['@context'], fields);
+        for (const input of record['pub:evidence_inputs']) {
+            for (const key of Object.keys(input)) {
+                if (key === 'kind') continue; // Shared of:kind
+                assert.ok(Object.hasOwn(fields, key), `Unmapped evidence field ${key}`);
+            }
+        }
+    }
+});
+
+test('both static discovery files link to the generated naming profile', () => {
+    const path = '/.well-known/obligation-first-naming-profile.jsonld';
+    const profile = JSON.parse(fs.readFileSync(ROOT + '/docs' + path));
+    const url = new URL(path, profile.adopter).href;
+    assert.equal(require('../docs/agents.json').discovery.naming_profile, url);
+    assert.ok(fs.readFileSync(ROOT + '/docs/llms.txt', 'utf8').includes('](' + url + ')'));
+});
+
+test('withdrawn draft issuance remains reserved without a successor', t => {
+    const { reviewedRemoval, writeObligationFirstRecords } = require('../scripts/lib/obligation-first');
+    const id = 'https://publedge.org/determination/us-ut-oaip-jia-2026-001-issuance.json';
+    assert.equal(reviewedRemoval.id, id);
+    assert.equal(reviewedRemoval.replacement_status, 'none');
+    assert.equal(reviewedRemoval.replaced_by, undefined);
+    assert.equal(byId.has(id), false);
+    const dir = fs.mkdtempSync(path.join(require('node:os').tmpdir(), 'pub-withdrawal-'));
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    assert.throws(() => writeObligationFirstRecords({}, { determinations: [{ '@id': id }] }, dir, '2026-12-21'),
+        /Reserved withdrawn issuance/);
+    assert.deepEqual(fs.readdirSync(dir), []);
+});

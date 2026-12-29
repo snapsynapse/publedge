@@ -10,7 +10,28 @@ function siteBase(config) {
 }
 
 function recordContext(config) {
-    return [OF_CONTEXT, { pub: `${siteBase(config)}/vocab/` }];
+    const vocab = `${siteBase(config)}/vocab/`;
+    return [OF_CONTEXT, {
+        pub: vocab,
+        admission_status: 'pub:admissionStatus',
+        projection_basis: 'pub:projectionBasis',
+        source_review_conflicts: 'pub:sourceReviewConflicts',
+        'pub:evidence_inputs': {
+            '@id': vocab + 'evidence_inputs',
+            '@context': {
+                // An individual input can have a different status from the projection.
+                admission_status: 'pub:inputAdmissionStatus',
+                canonical_sha256: 'pub:canonicalSha256',
+                canonical_unit: 'pub:canonicalUnit',
+                native_file_sha256: 'pub:nativeFileSha256',
+                native_path: 'pub:nativePath',
+                retained_primary_sha256: 'pub:retainedPrimarySha256',
+                review_packet_sha256: 'pub:reviewPacketSha256',
+                unresolved: 'pub:unresolved',
+                unresolved_review_state: 'pub:unresolvedReviewState'
+            }
+        }
+    }];
 }
 
 function ofUri(config, kind, id) { return `${siteBase(config)}/${kind}/${id}.json`; }
@@ -440,7 +461,23 @@ function writeJson(file, value) {
     fs.writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
 }
 
+// Supplement to the v0.2.1 baseline. The withdrawal predates that snapshot.
+const reviewedRemoval = Object.freeze({
+    id: 'https://publedge.org/determination/us-ut-oaip-jia-2026-001-issuance.json',
+    former_type: 'of:Determination',
+    reviewed: '2026-12-21',
+    reviewer: 'Sam Rogers',
+    reason: 'Unsupported issuance withdrawn for a proposed draft. The Instrument is not a successor.',
+    replacement_status: 'none',
+    evidence: ['v0.1.3', 'e605387d11073867d0d5d7ffcadb61c0036945c3', '5c3baff9ee73e984e03754d22b0f8e889a3092b3']
+});
+
 function writeObligationFirstRecords(config, recordsByKind, docsDir, generated) {
+    for (const rows of Object.values(recordsByKind)) {
+        if (rows.some(row => row['@id'] === reviewedRemoval.id)) {
+            throw new Error('Reserved withdrawn issuance identifier: ' + reviewedRemoval.id);
+        }
+    }
     if (!generated) throw new Error('writeObligationFirstRecords requires a deterministic generated timestamp');
     const apiDir = path.join(docsDir, 'api', 'v1', 'of');
     const recordsDir = path.join(apiDir, 'records');
@@ -470,6 +507,7 @@ function writeObligationFirstRecords(config, recordsByKind, docsDir, generated) 
 }
 
 module.exports = {
+    reviewedRemoval,
     OF_CONTEXT,
     buildObligationFirstRecords,
     writeObligationFirstRecords,
