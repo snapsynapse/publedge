@@ -234,3 +234,47 @@ test('withdrawn draft issuance remains reserved without a successor', t => {
         /Reserved withdrawn issuance/);
     assert.deepEqual(fs.readdirSync(dir), []);
 });
+
+test('development fixture pins every exclusion and leaves the published profile unchanged', () => {
+    const fixture = 'tests/fixtures/of-v1-candidate/';
+    const readJson = relative => JSON.parse(fs.readFileSync(path.join(ROOT, relative), 'utf8'));
+    // A regenerated declaration must not silently authorize removing a hold.
+    assert.equal(digestFile(fixture + 'candidate.json'), '572e0f71da372d5b5364d0f06e33cf4c50c128adab195b382578b35653685cd2');
+    const candidate = readJson(fixture + 'candidate.json');
+    for (const [file, expected] of Object.entries(candidate.sha256)) {
+        assert.equal(digestFile(fixture + file), expected, file);
+    }
+    const live = 'docs/.well-known/obligation-first-naming-profile';
+    assert.equal(digestFile(live + '.jsonld'), '09aadca5a04584b746e13242dc405b2b079b8454c4f21090c84848155d7c9de7');
+    assert.equal(digestFile(live + '-manifest.txt'), '4682c26830444d3cfd61cad9254274b2888c0e27e0759f9cbf34ab7e6ed8cbf3');
+    assert.deepEqual(readJson(fixture + 'profile.jsonld'), {
+        ...readJson(live + '.jsonld'),
+        profileVersion: '2.0.1',
+        appliesTo: 'obligation-first >=1.0.0 <1.0.1'
+    });
+
+    const holds = readJson(fixture + 'exclusions.json');
+    assert.equal(holds.length, candidate.exclusions);
+    assert.equal(new Set(holds.map(h => h.subject + '#' + h.predicate)).size, holds.length);
+    assert.equal(holds.filter(h => h.reason === 'operator-evidence' && h.predicate === '@type').length, 6);
+    assert.equal(holds.filter(h => h.reason === 'legacy-source').length, 7);
+
+    const api = 'docs/api/v1/of/';
+    const bundles = Object.entries(readJson(api + 'index.json').files)
+        .flatMap(([kind, name]) => readJson(api + name)[kind]);
+    const bundled = new Map(bundles.map(record => [record['@id'], record]));
+    assert.equal(records.length, candidate.records);
+    assert.equal(byId.size, candidate.records);
+    assert.equal(bundles.length, candidate.records);
+    assert.deepEqual(new Set(bundled.keys()), new Set(byId.keys()));
+    for (const { subject, predicate, object } of holds) {
+        const record = byId.get(subject);
+        assert.ok(record, subject);
+        assert.deepEqual(bundled.get(subject), record, subject);
+        assert.deepEqual(readJson('docs' + new URL(subject).pathname), record, subject);
+        const actual = predicate === 'content'
+            ? { sha256: crypto.createHash('sha256').update(record.content, 'utf8').digest('hex') }
+            : record[predicate];
+        assert.deepEqual(actual, object, subject + ' ' + predicate);
+    }
+});

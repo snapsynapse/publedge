@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "status": "development-only",
+  "owner": "publedge",
+  "sourceRevision": "d48553de5e962723b996ed96a383254fe7231e81",
+  "records": 130,
+  "target": "1.0.0",
+  "migration": "none",
+  "exclusions": 13,
+  "sha256": {
+    "exclusions.json": "96082a36fd1189d5dcf9071a681a3b55bca285ec6c5d1053f99a8cf00425ce54",
+    "profile.jsonld": "3be0eddb956fc33401743e6db5a45f12ecfc1b1bc2e7b4de6776582562ac607e",
+    "profile-manifest.txt": "cfb02c58727fd743ec61b62ae59ae1002bee83f33b80b67dc875f795b89f84a9"
+  }
+}
