@@ -714,7 +714,7 @@ function writeRecordSchema() {
                     'type': { 'type': ['string', 'null'], 'enum': ['rma', 'jia', 'statute', 'advisory-opinion', 'interpretive-letter', 'private-letter-ruling', 'no-action-letter'] },
                     'source': { 'type': 'string', 'enum': ['authority-issued', 'demonstration-remap', 'publedge-original-draft', 'authoritative-reference'] },
                     'jurisdiction': { 'type': ['string', 'null'], 'description': 'ISO-like jurisdiction (e.g. us-ut, us).' },
-                    'authority': { 'type': ['string', 'null'], 'description': 'Authority slug (e.g. utah-oaip, cfpb, irs-chief-counsel).' },
+                    'authority': { 'type': ['string', 'null'], 'description': 'Authority slug (e.g. utah-oaip, cfpb, cftc-dsio).' },
                     'url': { 'type': ['string', 'null'], 'format': 'uri' },
                     'issued_by': { 'type': ['object', 'string', 'array', 'null'] },
                     'author_or_proponent': {'type': ['string', 'null']},

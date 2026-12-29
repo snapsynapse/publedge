@@ -98,7 +98,7 @@
     {
       "kind": "mapping-entry",
       "native_path": "data/examples/mapping/index.yml",
-      "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
+      "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
       "canonical_unit": "entry:sb26-189-admt-act-obligations",
       "canonical_sha256": "8208176ce48fdbdfcd77357ea089231259a600b6827dd8a0fcd6ed41047afd4d",
       "admission_status": "legacy-unreviewed",

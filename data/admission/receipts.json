@@ -1359,69 +1359,351 @@
       }
     },
     "data/examples/mapping/index.yml": {
-      "record_sha256": "ec3d0db4d202cb206bb00a2fc331495d23b271aebe6f7e21f3b2f0d1f49c2409",
-      "baseline_sha256": "fce8c48f27a0ada6652c17d89c34978bf12afdbac2bd55156e6068ba8db3672e",
+      "record_sha256": "547b2bf6649c53e0a60cc0d2f5a4682c496880acfea8fa9087c0463e9684999f",
+      "baseline_sha256": "ec3d0db4d202cb206bb00a2fc331495d23b271aebe6f7e21f3b2f0d1f49c2409",
       "whole_record": {
-        "before_sha256": "fce8c48f27a0ada6652c17d89c34978bf12afdbac2bd55156e6068ba8db3672e",
-        "after_sha256": "ec3d0db4d202cb206bb00a2fc331495d23b271aebe6f7e21f3b2f0d1f49c2409"
+        "before_sha256": "ec3d0db4d202cb206bb00a2fc331495d23b271aebe6f7e21f3b2f0d1f49c2409",
+        "after_sha256": "547b2bf6649c53e0a60cc0d2f5a4682c496880acfea8fa9087c0463e9684999f"
       },
       "supersedes": {
-        "packet_sha256": "ac717b5c28163989b4dad6d143c806033e4ad9c75fbc34543e687edd1bd66402",
-        "reason": "Clarify the Legion entry against §§6.D.1, 6.E and 6.F and identify its applicable unresolved scope.",
+        "packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496",
+        "reason": "Remove three retired demonstration mappings and preserve the prior mapping reviews.",
         "receipt": {
-          "record_sha256": "fce8c48f27a0ada6652c17d89c34978bf12afdbac2bd55156e6068ba8db3672e",
-          "baseline_sha256": "977a379ef014ee13f0bfd00845e848b6a3a41319206cd45a5c557b4f52c1e040",
+          "record_sha256": "ec3d0db4d202cb206bb00a2fc331495d23b271aebe6f7e21f3b2f0d1f49c2409",
+          "baseline_sha256": "fce8c48f27a0ada6652c17d89c34978bf12afdbac2bd55156e6068ba8db3672e",
           "whole_record": {
-            "before_sha256": "977a379ef014ee13f0bfd00845e848b6a3a41319206cd45a5c557b4f52c1e040",
-            "after_sha256": "fce8c48f27a0ada6652c17d89c34978bf12afdbac2bd55156e6068ba8db3672e"
+            "before_sha256": "fce8c48f27a0ada6652c17d89c34978bf12afdbac2bd55156e6068ba8db3672e",
+            "after_sha256": "ec3d0db4d202cb206bb00a2fc331495d23b271aebe6f7e21f3b2f0d1f49c2409"
           },
           "supersedes": {
-            "packet_sha256": "8947f49e11be8a994c80345f967c5fcc0894df95dd319014829eb54c055f0a11",
-            "reason": "Review the changed native unit(s) against the retained issuing authority evidence. The entire predecessor remains immutable.",
+            "packet_sha256": "ac717b5c28163989b4dad6d143c806033e4ad9c75fbc34543e687edd1bd66402",
+            "reason": "Clarify the Legion entry against §§6.D.1, 6.E and 6.F and identify its applicable unresolved scope.",
             "receipt": {
-              "record_sha256": "977a379ef014ee13f0bfd00845e848b6a3a41319206cd45a5c557b4f52c1e040",
-              "baseline_sha256": "87afabfcd6e7ec8c237b9541f7d4be9f821d90ef92b5c1478918bb63e9b9e4db",
+              "record_sha256": "fce8c48f27a0ada6652c17d89c34978bf12afdbac2bd55156e6068ba8db3672e",
+              "baseline_sha256": "977a379ef014ee13f0bfd00845e848b6a3a41319206cd45a5c557b4f52c1e040",
               "whole_record": {
-                "before_sha256": "87afabfcd6e7ec8c237b9541f7d4be9f821d90ef92b5c1478918bb63e9b9e4db",
-                "after_sha256": "977a379ef014ee13f0bfd00845e848b6a3a41319206cd45a5c557b4f52c1e040"
+                "before_sha256": "977a379ef014ee13f0bfd00845e848b6a3a41319206cd45a5c557b4f52c1e040",
+                "after_sha256": "fce8c48f27a0ada6652c17d89c34978bf12afdbac2bd55156e6068ba8db3672e"
               },
               "supersedes": {
-                "packet_sha256": "abe64f791842d7838367d8deac792b50951bd32262cdd5f3fcc645e6c6261b47",
-                "reason": "Selected-source enrolled-to-current Utah codification bridge. Preserve the exact prior accepted receipt and every historical unresolved entry; this successor does not borrow human approval.",
+                "packet_sha256": "8947f49e11be8a994c80345f967c5fcc0894df95dd319014829eb54c055f0a11",
+                "reason": "Review the changed native unit(s) against the retained issuing authority evidence. The entire predecessor remains immutable.",
                 "receipt": {
-                  "record_sha256": "87afabfcd6e7ec8c237b9541f7d4be9f821d90ef92b5c1478918bb63e9b9e4db",
-                  "baseline_sha256": "3d367f840893643b2543ebe89b76a0669298b4003d0ed808ac253813c190385c",
+                  "record_sha256": "977a379ef014ee13f0bfd00845e848b6a3a41319206cd45a5c557b4f52c1e040",
+                  "baseline_sha256": "87afabfcd6e7ec8c237b9541f7d4be9f821d90ef92b5c1478918bb63e9b9e4db",
                   "whole_record": {
-                    "before_sha256": "3d367f840893643b2543ebe89b76a0669298b4003d0ed808ac253813c190385c",
-                    "after_sha256": "87afabfcd6e7ec8c237b9541f7d4be9f821d90ef92b5c1478918bb63e9b9e4db"
+                    "before_sha256": "87afabfcd6e7ec8c237b9541f7d4be9f821d90ef92b5c1478918bb63e9b9e4db",
+                    "after_sha256": "977a379ef014ee13f0bfd00845e848b6a3a41319206cd45a5c557b4f52c1e040"
                   },
                   "supersedes": {
-                    "packet_sha256": "85eb4b8d00b8965fb04bca01487c0a599fa1b9b6351bc56518fd2ed0c56be3d4",
-                    "reason": "Correct only the newly changed HB452 units; embed exact earlier receipt and carry all prior unresolved items. Earlier human attestation does not accept newly changed wording.",
+                    "packet_sha256": "abe64f791842d7838367d8deac792b50951bd32262cdd5f3fcc645e6c6261b47",
+                    "reason": "Selected-source enrolled-to-current Utah codification bridge. Preserve the exact prior accepted receipt and every historical unresolved entry; this successor does not borrow human approval.",
                     "receipt": {
-                      "record_sha256": "3d367f840893643b2543ebe89b76a0669298b4003d0ed808ac253813c190385c",
-                      "baseline_sha256": "d072c09fd6fdb6d05da6ca7d1e784baac7b59c1e040e9f5b44b2fa7c7c5b3c62",
+                      "record_sha256": "87afabfcd6e7ec8c237b9541f7d4be9f821d90ef92b5c1478918bb63e9b9e4db",
+                      "baseline_sha256": "3d367f840893643b2543ebe89b76a0669298b4003d0ed808ac253813c190385c",
                       "whole_record": {
-                        "before_sha256": "d072c09fd6fdb6d05da6ca7d1e784baac7b59c1e040e9f5b44b2fa7c7c5b3c62",
-                        "after_sha256": "3d367f840893643b2543ebe89b76a0669298b4003d0ed808ac253813c190385c"
+                        "before_sha256": "3d367f840893643b2543ebe89b76a0669298b4003d0ed808ac253813c190385c",
+                        "after_sha256": "87afabfcd6e7ec8c237b9541f7d4be9f821d90ef92b5c1478918bb63e9b9e4db"
+                      },
+                      "supersedes": {
+                        "packet_sha256": "85eb4b8d00b8965fb04bca01487c0a599fa1b9b6351bc56518fd2ed0c56be3d4",
+                        "reason": "Correct only the newly changed HB452 units; embed exact earlier receipt and carry all prior unresolved items. Earlier human attestation does not accept newly changed wording.",
+                        "receipt": {
+                          "record_sha256": "3d367f840893643b2543ebe89b76a0669298b4003d0ed808ac253813c190385c",
+                          "baseline_sha256": "d072c09fd6fdb6d05da6ca7d1e784baac7b59c1e040e9f5b44b2fa7c7c5b3c62",
+                          "whole_record": {
+                            "before_sha256": "d072c09fd6fdb6d05da6ca7d1e784baac7b59c1e040e9f5b44b2fa7c7c5b3c62",
+                            "after_sha256": "3d367f840893643b2543ebe89b76a0669298b4003d0ed808ac253813c190385c"
+                          },
+                          "review": {
+                            "actor_type": "agent",
+                            "actor": "Claude source-consistency correction review",
+                            "reviewed_at": "2026-09-24T02:20:00Z",
+                            "decision": "source-consistency-reviewed",
+                            "scope": "Add obligation_qualification notes to the sb149-learning-lab-and-ai-defense and hb452-mental-health-chatbot-stack entries: the learning-lab obligation reflects the post-HB 320 regime, and the first-session obligation is related to, not equivalent to, HB 452 13-72a-203. Earlier first-session JIA entry review carried forward unchanged. Agent source-consistency correction only; does not renew last_verified, Verified rows, legal status or legal currentness.",
+                            "packet_sha256": "85eb4b8d00b8965fb04bca01487c0a599fa1b9b6351bc56518fd2ed0c56be3d4"
+                          },
+                          "unresolved": [
+                            "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
+                            "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
+                            "The EveryAILaw target identities and cross-owner existence remain federation assertions; this receipt does not make EveryAILaw an issuing authority or certify current law.",
+                            "The sb149-learning-lab-and-ai-defense and hb452-mental-health-chatbot-stack mappings are kept and qualified, not removed; whether to remap them is a human decision.",
+                            "The disclose-genai-on-first-session obligation id and name still say 'first session'; its text was corrected in a separate receipt."
+                          ],
+                          "evidence": {
+                            "hb452": {
+                              "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
+                              "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
+                              "original": {
+                                "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
+                                "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
+                              },
+                              "acquisition": "retained_snapshot",
+                              "official_url": "https://le.utah.gov/~2025/bills/static/HB0452.html",
+                              "document_id": "Utah HB 452 (2025)",
+                              "document_title": "Artificial Intelligence Amendments, Enrolled Copy",
+                              "issuing_body": "Utah Legislature",
+                              "document_type": "enacted legislation",
+                              "version": "2025 enrolled HB 452",
+                              "locator": "Section 5 enacting Utah Code §13-72a-203(1)-(2), lines 174-184",
+                              "excerpt": "13-72a-203 . Disclosure requirements.",
+                              "identity_excerpts": [
+                                "H.B. 452                                                                                Enrolled Copy"
+                              ]
+                            },
+                            "sb149_rma_only": {
+                              "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
+                              "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
+                              "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
+                              "original": {
+                                "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
+                                "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
+                              },
+                              "acquisition": "retained_snapshot",
+                              "document_id": "Utah SB 149 (2024)",
+                              "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
+                              "issuing_body": "Utah State Legislature",
+                              "document_type": "enacted legislation",
+                              "version": "2024 General Session enrolled copy",
+                              "locator": "Section 7, Utah Code 13-70-302(2), p16 lines 509-510",
+                              "excerpt": "entering into a regulatory mitigation agreement with the office and relevant agencies.",
+                              "identity_excerpts": [
+                                "ARTIFICIAL INTELLIGENCE AMENDMENTS"
+                              ]
+                            },
+                            "sb149_single_extension": {
+                              "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
+                              "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
+                              "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
+                              "original": {
+                                "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
+                                "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
+                              },
+                              "acquisition": "retained_snapshot",
+                              "document_id": "Utah SB 149 (2024)",
+                              "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
+                              "issuing_body": "Utah State Legislature",
+                              "document_type": "enacted legislation",
+                              "version": "2024 General Session enrolled copy",
+                              "locator": "Section 10, Utah Code 13-70-305(2), p18 line 574",
+                              "excerpt": "A participant may request a single 12-month extension for participation in the learning",
+                              "identity_excerpts": [
+                                "ARTIFICIAL INTELLIGENCE AMENDMENTS"
+                              ]
+                            },
+                            "hb320_two_extensions": {
+                              "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf",
+                              "snapshot_path": "data/admission/sources/utah-hb320/HB0320-enrolled.txt",
+                              "snapshot_sha256": "5887b8a936ee0f8c13ceafc678cf0467464b7609841870c0cf3f613f0b5b8310",
+                              "original": {
+                                "path": "data/admission/sources/utah-hb320/HB0320-enrolled.pdf",
+                                "sha256": "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
+                              },
+                              "acquisition": "retained_snapshot",
+                              "document_id": "Utah HB 320 (2026)",
+                              "document_title": "Enrolled Copy H.B. 320 Office of Artificial Intelligence Policy Amendments",
+                              "issuing_body": "Utah State Legislature",
+                              "document_type": "enacted legislation",
+                              "version": "2026 General Session enrolled copy",
+                              "locator": "Section 6, Utah Code 13-72-403(4), p8 lines 244-245",
+                              "excerpt": "The office may grant up to two extensions for any regulatory mitigation or joint",
+                              "identity_excerpts": [
+                                "Office of Artificial Intelligence Policy Amendments"
+                              ]
+                            },
+                            "hb320_governmental_entity": {
+                              "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf",
+                              "snapshot_path": "data/admission/sources/utah-hb320/HB0320-enrolled.txt",
+                              "snapshot_sha256": "5887b8a936ee0f8c13ceafc678cf0467464b7609841870c0cf3f613f0b5b8310",
+                              "original": {
+                                "path": "data/admission/sources/utah-hb320/HB0320-enrolled.pdf",
+                                "sha256": "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
+                              },
+                              "acquisition": "retained_snapshot",
+                              "document_id": "Utah HB 320 (2026)",
+                              "document_title": "Enrolled Copy H.B. 320 Office of Artificial Intelligence Policy Amendments",
+                              "issuing_body": "Utah State Legislature",
+                              "document_type": "enacted legislation",
+                              "version": "2026 General Session enrolled copy",
+                              "locator": "Section 1, Utah Code 13-72-101(10), p2 lines 54-57",
+                              "excerpt": "(b) a state-funded institution of higher education or public education; or",
+                              "identity_excerpts": [
+                                "Office of Artificial Intelligence Policy Amendments"
+                              ]
+                            },
+                            "hb452_disclosure_timing": {
+                              "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
+                              "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
+                              "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
+                              "original": {
+                                "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
+                                "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
+                              },
+                              "acquisition": "retained_snapshot",
+                              "document_id": "Utah HB 452 (2025)",
+                              "document_title": "Enrolled Copy H.B. 452 Artificial Intelligence Amendments",
+                              "issuing_body": "Utah State Legislature",
+                              "document_type": "enacted legislation",
+                              "version": "2025 General Session enrolled copy",
+                              "locator": "Section 5, Utah Code 13-72a-203(2), p6 lines 179-184",
+                              "excerpt": "(2) The disclosure described in Subsection (1) shall be made:\n180         (a) before the Utah user may access the features of the mental health chatbot;",
+                              "identity_excerpts": [
+                                "Artificial Intelligence Amendments"
+                              ]
+                            },
+                            "hb452_seven_days": {
+                              "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
+                              "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
+                              "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
+                              "original": {
+                                "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
+                                "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
+                              },
+                              "acquisition": "retained_snapshot",
+                              "document_id": "Utah HB 452 (2025)",
+                              "document_title": "Enrolled Copy H.B. 452 Artificial Intelligence Amendments",
+                              "issuing_body": "Utah State Legislature",
+                              "document_type": "enacted legislation",
+                              "version": "2025 General Session enrolled copy",
+                              "locator": "Section 5, Utah Code 13-72a-203(2)(b), p6 lines 181-182",
+                              "excerpt": "accessed the mental health chatbot within the previous seven days; and",
+                              "identity_excerpts": [
+                                "Artificial Intelligence Amendments"
+                              ]
+                            },
+                            "sb226_on_request": {
+                              "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf",
+                              "snapshot_path": "data/admission/sources/utah-sb226/SB0226-enrolled.txt",
+                              "snapshot_sha256": "088cb7315787b8f1a2c999ab3cdf9527b10eae034d032c7912ad6530441f08d7",
+                              "original": {
+                                "path": "data/admission/sources/utah-sb226/SB0226-enrolled.pdf",
+                                "sha256": "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8"
+                              },
+                              "acquisition": "retained_snapshot",
+                              "document_id": "Utah SB 226 (2025)",
+                              "document_title": "Enrolled Copy S.B. 226 Artificial Intelligence Consumer Protection Amendments",
+                              "issuing_body": "Utah State Legislature",
+                              "document_type": "enacted legislation",
+                              "version": "2025 General Session enrolled copy",
+                              "locator": "Section 3, Utah Code 13-75-103(1)(b), p4 lines 103-105",
+                              "excerpt": "(b) The individual's prompt or question under Subsection (1)(a) must be a clear and",
+                              "identity_excerpts": [
+                                "Artificial Intelligence Consumer Protection Amendments"
+                              ]
+                            }
+                          },
+                          "units": {
+                            "entry:utah-mental-health-chatbot-disclosure-2026q2-first-session": {
+                              "before_sha256": "648b558040eb87d14bc739ecb64b90be1566ec84a69efe99c92f5f8bdb289cd3",
+                              "after_sha256": "c307d8182e42993daa76516e2a364800ab0cccdea4fa8febf65c53f4371cb5d6",
+                              "candidate_content": {
+                                "id": "utah-mental-health-chatbot-disclosure-2026q2-first-session",
+                                "regulation": "us-ut-oaip-jia-2026-001",
+                                "authority": "utah-oaip",
+                                "source_file": "data/examples/instruments/us-ut-oaip-jia-2026-001.md",
+                                "source_heading": "First-Session Disclosure (§13-72a-203)",
+                                "term_anchors": [
+                                  "https://everyailaw.com/term/utah-sb149-chatbot-disclosure.json"
+                                ],
+                                "obligation_anchors": [
+                                  "https://everyailaw.com/obligation-category/transparency.json"
+                                ],
+                                "anchor_relation": "related-not-equivalent",
+                                "anchor_source_url": "https://le.utah.gov/~2025/bills/static/HB0452.html",
+                                "anchor_source_locator": "HB 452 §5, Utah Code §13-72a-203(1)-(2)",
+                                "anchor_qualification": "The draft JIA's 30-minute re-display term is not the statutory seven-day interaction rule; the anchor records related disclosure subject matter, not equivalence or statutory force for the draft.",
+                                "obligations": [
+                                  "disclose-genai-on-first-session"
+                                ]
+                              },
+                              "reason": "Make the existing related statutory term and transparency-category targets explicit reviewed mapping data instead of selecting them from a hardcoded record ID heuristic.",
+                              "qualifications": {
+                                "scope": "Exact existing EveryAILaw term and obligation-category IRIs for related Utah mental-health-chatbot disclosure subject matter.",
+                                "exceptions": "The anchor is related-not-equivalent: the PubLedge JIA remains a draft and its 30-minute term is not Utah Code §13-72a-203's seven-day condition.",
+                                "time": "HB 452 enrolled in 2025; no freshness, current-law, JIA issuance, or present applicability determination is made."
+                              },
+                              "evidence": [
+                                "hb452"
+                              ]
+                            },
+                            "entry:sb149-learning-lab-and-ai-defense": {
+                              "before_sha256": "61f84dffd6d2394a4b68aa79f58c20c3ab31813efd1677bf8e94da2c8b88a21a",
+                              "after_sha256": "56836cab160c49426e9224ae78e504cdbfa8c30d175cba082b10d0b98f1a2b21",
+                              "candidate_content": {
+                                "id": "sb149-learning-lab-and-ai-defense",
+                                "regulation": "us-ut-legislature-statute-2024-sb149",
+                                "authority": "utah-legislature",
+                                "source_file": "data/examples/instruments/us-ut-legislature-statute-2024-sb149.md",
+                                "source_heading": "Summary",
+                                "obligation_qualification": "The learning-lab-agreement-participation text describes the regime as amended by HB 320 (2026), including joint interpretation agreements, a 36-month maximum, and governmental-entity counterparties; SB 149 as enacted provided regulatory mitigation agreements only, a 24-month maximum (12 months plus a single 12-month extension), and agency counterparties.",
+                                "obligations": [
+                                  "learning-lab-agreement-participation",
+                                  "ai-defense-elimination"
+                                ]
+                              },
+                              "reason": "Qualify that the mapped learning-lab obligation describes the HB 320 regime, not SB 149 as enacted (RMAs only, 24-month maximum, agency counterparties).",
+                              "qualifications": {
+                                "scope": "Mapping qualification only; obligations list unchanged.",
+                                "exceptions": "Mapping retained pending human decision.",
+                                "time": "SB 149 effective 2024-05-01; HB 320 effective 2026-05-06."
+                              },
+                              "evidence": [
+                                "sb149_rma_only",
+                                "sb149_single_extension",
+                                "hb320_two_extensions",
+                                "hb320_governmental_entity"
+                              ]
+                            },
+                            "entry:hb452-mental-health-chatbot-stack": {
+                              "before_sha256": "0efa1a9d629192ea94613364015b159f0297afd09676a5633788f81b626ed675",
+                              "after_sha256": "66bc4b8a16d6100604ecc6c10e8fd489aed581208679ce6a3c847cb44b7b3d7c",
+                              "candidate_content": {
+                                "id": "hb452-mental-health-chatbot-stack",
+                                "regulation": "us-ut-legislature-statute-2025-hb452",
+                                "authority": "utah-legislature",
+                                "source_file": "data/examples/instruments/us-ut-legislature-statute-2025-hb452.md",
+                                "source_heading": "Summary",
+                                "obligation_qualification": "The disclose-genai-on-first-session mapping is related, not equivalent. HB 452 section 13-72a-203(2) requires disclosure before access, at the start of an interaction after seven days without access, and whenever the user asks or prompts; the obligation's per-session and 30-minute re-display terms are not statutory, and section 13-75-103(1) is the separate SB 226 on-request rule.",
+                                "obligations": [
+                                  "disclose-genai-on-first-session",
+                                  "chatbot-data-no-third-party-sharing",
+                                  "chatbot-safety-policy-filing"
+                                ]
+                              },
+                              "reason": "Qualify the first-session obligation mapping against HB 452 13-72a-203(2) timing and note 13-75-103(1) is the SB 226 on-request rule.",
+                              "qualifications": {
+                                "scope": "Mapping qualification only; obligations list unchanged.",
+                                "exceptions": "Mapping retained as related-not-equivalent pending human decision.",
+                                "time": "HB 452 effective 2025-05-07; SB 226 effective 2025-05-07."
+                              },
+                              "evidence": [
+                                "hb452_disclosure_timing",
+                                "hb452_seven_days",
+                                "sb226_on_request"
+                              ]
+                            }
+                          }
+                        }
                       },
                       "review": {
                         "actor_type": "agent",
-                        "actor": "Claude source-consistency correction review",
-                        "reviewed_at": "2026-09-24T02:20:00Z",
+                        "actor": "Codex HB452 source-consistency review",
+                        "reviewed_at": "2026-10-15T05:30:42.468Z",
                         "decision": "source-consistency-reviewed",
-                        "scope": "Add obligation_qualification notes to the sb149-learning-lab-and-ai-defense and hb452-mental-health-chatbot-stack entries: the learning-lab obligation reflects the post-HB 320 regime, and the first-session obligation is related to, not equivalent to, HB 452 13-72a-203. Earlier first-session JIA entry review carried forward unchanged. Agent source-consistency correction only; does not renew last_verified, Verified rows, legal status or legal currentness.",
-                        "packet_sha256": "85eb4b8d00b8965fb04bca01487c0a599fa1b9b6351bc56518fd2ed0c56be3d4"
+                        "scope": "HB452-only selected source-consistency corrections. Preserve all native metadata, stable IDs, dates, source versions and earlier unresolved items. Independently review final candidate separately; no human approval, last_verified renewal, whole-act equivalence, current-law certification, conditional-defense or amendment-edge disposition.",
+                        "packet_sha256": "abe64f791842d7838367d8deac792b50951bd32262cdd5f3fcc645e6c6261b47"
                       },
                       "unresolved": [
                         "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
                         "Utah HB 452 section 13-72a-203 uses a seven-day interaction condition rather than the draft JIA 30-minute resumption condition.",
                         "The EveryAILaw target identities and cross-owner existence remain federation assertions; this receipt does not make EveryAILaw an issuing authority or certify current law.",
                         "The sb149-learning-lab-and-ai-defense and hb452-mental-health-chatbot-stack mappings are kept and qualified, not removed; whether to remap them is a human decision.",
-                        "The disclose-genai-on-first-session obligation id and name still say 'first session'; its text was corrected in a separate receipt."
+                        "The disclose-genai-on-first-session obligation id and name still say 'first session'; its text was corrected in a separate receipt.",
+                        "This is selected-clause source consistency, not a complete current-law/applicability or agency-interpretation certification. No human verification date renewed.",
+                        "SB226 current-codification locator/identity gap remains outside this HB452-only tranche; no new acceptance of its unchanged general-disclosure clauses."
                       ],
                       "evidence": {
-                        "hb452": {
+                        "enrolled": {
                           "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
                           "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
                           "original": {
@@ -1429,247 +1711,72 @@
                             "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
                           },
                           "acquisition": "retained_snapshot",
-                          "official_url": "https://le.utah.gov/~2025/bills/static/HB0452.html",
+                          "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
                           "document_id": "Utah HB 452 (2025)",
-                          "document_title": "Artificial Intelligence Amendments, Enrolled Copy",
-                          "issuing_body": "Utah Legislature",
+                          "document_title": "Artificial Intelligence Amendments, Enrolled Copy H.B. 452",
+                          "issuing_body": "Utah State Legislature",
                           "document_type": "enacted legislation",
-                          "version": "2025 enrolled HB 452",
-                          "locator": "Section 5 enacting Utah Code §13-72a-203(1)-(2), lines 174-184",
+                          "version": "2025 General Session enrolled copy",
+                          "locator": "Sections 2, 3 and 5, printed lines 108-120,132-153,174-184; PDF pages4-6 visually reviewed",
                           "excerpt": "13-72a-203 . Disclosure requirements.",
                           "identity_excerpts": [
-                            "H.B. 452                                                                                Enrolled Copy"
-                          ]
-                        },
-                        "sb149_rma_only": {
-                          "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
-                          "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
-                          "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
-                          "original": {
-                            "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
-                            "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
-                          },
-                          "acquisition": "retained_snapshot",
-                          "document_id": "Utah SB 149 (2024)",
-                          "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
-                          "issuing_body": "Utah State Legislature",
-                          "document_type": "enacted legislation",
-                          "version": "2024 General Session enrolled copy",
-                          "locator": "Section 7, Utah Code 13-70-302(2), p16 lines 509-510",
-                          "excerpt": "entering into a regulatory mitigation agreement with the office and relevant agencies.",
-                          "identity_excerpts": [
-                            "ARTIFICIAL INTELLIGENCE AMENDMENTS"
-                          ]
-                        },
-                        "sb149_single_extension": {
-                          "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
-                          "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
-                          "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
-                          "original": {
-                            "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
-                            "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
-                          },
-                          "acquisition": "retained_snapshot",
-                          "document_id": "Utah SB 149 (2024)",
-                          "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
-                          "issuing_body": "Utah State Legislature",
-                          "document_type": "enacted legislation",
-                          "version": "2024 General Session enrolled copy",
-                          "locator": "Section 10, Utah Code 13-70-305(2), p18 line 574",
-                          "excerpt": "A participant may request a single 12-month extension for participation in the learning",
-                          "identity_excerpts": [
-                            "ARTIFICIAL INTELLIGENCE AMENDMENTS"
-                          ]
-                        },
-                        "hb320_two_extensions": {
-                          "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf",
-                          "snapshot_path": "data/admission/sources/utah-hb320/HB0320-enrolled.txt",
-                          "snapshot_sha256": "5887b8a936ee0f8c13ceafc678cf0467464b7609841870c0cf3f613f0b5b8310",
-                          "original": {
-                            "path": "data/admission/sources/utah-hb320/HB0320-enrolled.pdf",
-                            "sha256": "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
-                          },
-                          "acquisition": "retained_snapshot",
-                          "document_id": "Utah HB 320 (2026)",
-                          "document_title": "Enrolled Copy H.B. 320 Office of Artificial Intelligence Policy Amendments",
-                          "issuing_body": "Utah State Legislature",
-                          "document_type": "enacted legislation",
-                          "version": "2026 General Session enrolled copy",
-                          "locator": "Section 6, Utah Code 13-72-403(4), p8 lines 244-245",
-                          "excerpt": "The office may grant up to two extensions for any regulatory mitigation or joint",
-                          "identity_excerpts": [
-                            "Office of Artificial Intelligence Policy Amendments"
-                          ]
-                        },
-                        "hb320_governmental_entity": {
-                          "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf",
-                          "snapshot_path": "data/admission/sources/utah-hb320/HB0320-enrolled.txt",
-                          "snapshot_sha256": "5887b8a936ee0f8c13ceafc678cf0467464b7609841870c0cf3f613f0b5b8310",
-                          "original": {
-                            "path": "data/admission/sources/utah-hb320/HB0320-enrolled.pdf",
-                            "sha256": "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
-                          },
-                          "acquisition": "retained_snapshot",
-                          "document_id": "Utah HB 320 (2026)",
-                          "document_title": "Enrolled Copy H.B. 320 Office of Artificial Intelligence Policy Amendments",
-                          "issuing_body": "Utah State Legislature",
-                          "document_type": "enacted legislation",
-                          "version": "2026 General Session enrolled copy",
-                          "locator": "Section 1, Utah Code 13-72-101(10), p2 lines 54-57",
-                          "excerpt": "(b) a state-funded institution of higher education or public education; or",
-                          "identity_excerpts": [
-                            "Office of Artificial Intelligence Policy Amendments"
-                          ]
-                        },
-                        "hb452_disclosure_timing": {
-                          "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
-                          "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
-                          "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
-                          "original": {
-                            "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
-                            "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
-                          },
-                          "acquisition": "retained_snapshot",
-                          "document_id": "Utah HB 452 (2025)",
-                          "document_title": "Enrolled Copy H.B. 452 Artificial Intelligence Amendments",
-                          "issuing_body": "Utah State Legislature",
-                          "document_type": "enacted legislation",
-                          "version": "2025 General Session enrolled copy",
-                          "locator": "Section 5, Utah Code 13-72a-203(2), p6 lines 179-184",
-                          "excerpt": "(2) The disclosure described in Subsection (1) shall be made:\n180         (a) before the Utah user may access the features of the mental health chatbot;",
-                          "identity_excerpts": [
                             "Artificial Intelligence Amendments"
                           ]
                         },
-                        "hb452_seven_days": {
-                          "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
-                          "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
-                          "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
+                        "disclosure": {
+                          "snapshot_path": "data/admission/sources/utah-hb452/2026-10-15/13-72a-203.txt",
+                          "snapshot_sha256": "4ecb8c42afb56009372bf000a4935d92f88cfcec6ef30e835c7c8d44b55ea87d",
                           "original": {
-                            "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
-                            "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
+                            "path": "data/admission/sources/utah-hb452/2026-10-15/13-72a-203.html",
+                            "sha256": "7a2457cbfbabdd3ec1a9286ba2c9a393298ce2b06c79960753374241c9e3c3b4"
                           },
-                          "acquisition": "retained_snapshot",
-                          "document_id": "Utah HB 452 (2025)",
-                          "document_title": "Enrolled Copy H.B. 452 Artificial Intelligence Amendments",
+                          "acquisition": "primary_retrieval",
+                          "official_url": "https://le.utah.gov/xcode/Title13/Chapter72A/C13-72a-S203_2025050720250507.html",
+                          "document_id": "Utah Code 13-72a-203",
+                          "document_title": "Utah Code 13-72a-203 Disclosure requirements",
                           "issuing_body": "Utah State Legislature",
-                          "document_type": "enacted legislation",
-                          "version": "2025 General Session enrolled copy",
-                          "locator": "Section 5, Utah Code 13-72a-203(2)(b), p6 lines 181-182",
-                          "excerpt": "accessed the mental health chatbot within the previous seven days; and",
+                          "document_type": "enacted statute",
+                          "version": "Publisher current version effective 2025-05-07",
+                          "locator": "Subsections (1)-(2)(a)-(c), disclosure content and triggers",
+                          "excerpt": "any time a Utah user asks or otherwise prompts the mental health chatbot about whether artificial intelligence is being used.",
                           "identity_excerpts": [
-                            "Artificial Intelligence Amendments"
-                          ]
-                        },
-                        "sb226_on_request": {
-                          "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf",
-                          "snapshot_path": "data/admission/sources/utah-sb226/SB0226-enrolled.txt",
-                          "snapshot_sha256": "088cb7315787b8f1a2c999ab3cdf9527b10eae034d032c7912ad6530441f08d7",
-                          "original": {
-                            "path": "data/admission/sources/utah-sb226/SB0226-enrolled.pdf",
-                            "sha256": "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8"
-                          },
-                          "acquisition": "retained_snapshot",
-                          "document_id": "Utah SB 226 (2025)",
-                          "document_title": "Enrolled Copy S.B. 226 Artificial Intelligence Consumer Protection Amendments",
-                          "issuing_body": "Utah State Legislature",
-                          "document_type": "enacted legislation",
-                          "version": "2025 General Session enrolled copy",
-                          "locator": "Section 3, Utah Code 13-75-103(1)(b), p4 lines 103-105",
-                          "excerpt": "(b) The individual's prompt or question under Subsection (1)(a) must be a clear and",
-                          "identity_excerpts": [
-                            "Artificial Intelligence Consumer Protection Amendments"
-                          ]
+                            "13-72a-203.",
+                            "Disclosure requirements."
+                          ],
+                          "retrieval": {
+                            "http_status": 200,
+                            "retrieved_at": "2026-10-15T05:27:39.662Z",
+                            "final_url": "https://le.utah.gov/xcode/Title13/Chapter72A/C13-72a-S203_2025050720250507.html",
+                            "content_type": "text/html"
+                          }
                         }
                       },
                       "units": {
-                        "entry:utah-mental-health-chatbot-disclosure-2026q2-first-session": {
-                          "before_sha256": "648b558040eb87d14bc739ecb64b90be1566ec84a69efe99c92f5f8bdb289cd3",
-                          "after_sha256": "c307d8182e42993daa76516e2a364800ab0cccdea4fa8febf65c53f4371cb5d6",
-                          "candidate_content": {
-                            "id": "utah-mental-health-chatbot-disclosure-2026q2-first-session",
-                            "regulation": "us-ut-oaip-jia-2026-001",
-                            "authority": "utah-oaip",
-                            "source_file": "data/examples/instruments/us-ut-oaip-jia-2026-001.md",
-                            "source_heading": "First-Session Disclosure (§13-72a-203)",
-                            "term_anchors": [
-                              "https://everyailaw.com/term/utah-sb149-chatbot-disclosure.json"
-                            ],
-                            "obligation_anchors": [
-                              "https://everyailaw.com/obligation-category/transparency.json"
-                            ],
-                            "anchor_relation": "related-not-equivalent",
-                            "anchor_source_url": "https://le.utah.gov/~2025/bills/static/HB0452.html",
-                            "anchor_source_locator": "HB 452 §5, Utah Code §13-72a-203(1)-(2)",
-                            "anchor_qualification": "The draft JIA's 30-minute re-display term is not the statutory seven-day interaction rule; the anchor records related disclosure subject matter, not equivalence or statutory force for the draft.",
-                            "obligations": [
-                              "disclose-genai-on-first-session"
-                            ]
-                          },
-                          "reason": "Make the existing related statutory term and transparency-category targets explicit reviewed mapping data instead of selecting them from a hardcoded record ID heuristic.",
-                          "qualifications": {
-                            "scope": "Exact existing EveryAILaw term and obligation-category IRIs for related Utah mental-health-chatbot disclosure subject matter.",
-                            "exceptions": "The anchor is related-not-equivalent: the PubLedge JIA remains a draft and its 30-minute term is not Utah Code §13-72a-203's seven-day condition.",
-                            "time": "HB 452 enrolled in 2025; no freshness, current-law, JIA issuance, or present applicability determination is made."
-                          },
-                          "evidence": [
-                            "hb452"
-                          ]
-                        },
-                        "entry:sb149-learning-lab-and-ai-defense": {
-                          "before_sha256": "61f84dffd6d2394a4b68aa79f58c20c3ab31813efd1677bf8e94da2c8b88a21a",
-                          "after_sha256": "56836cab160c49426e9224ae78e504cdbfa8c30d175cba082b10d0b98f1a2b21",
-                          "candidate_content": {
-                            "id": "sb149-learning-lab-and-ai-defense",
-                            "regulation": "us-ut-legislature-statute-2024-sb149",
-                            "authority": "utah-legislature",
-                            "source_file": "data/examples/instruments/us-ut-legislature-statute-2024-sb149.md",
-                            "source_heading": "Summary",
-                            "obligation_qualification": "The learning-lab-agreement-participation text describes the regime as amended by HB 320 (2026), including joint interpretation agreements, a 36-month maximum, and governmental-entity counterparties; SB 149 as enacted provided regulatory mitigation agreements only, a 24-month maximum (12 months plus a single 12-month extension), and agency counterparties.",
-                            "obligations": [
-                              "learning-lab-agreement-participation",
-                              "ai-defense-elimination"
-                            ]
-                          },
-                          "reason": "Qualify that the mapped learning-lab obligation describes the HB 320 regime, not SB 149 as enacted (RMAs only, 24-month maximum, agency counterparties).",
-                          "qualifications": {
-                            "scope": "Mapping qualification only; obligations list unchanged.",
-                            "exceptions": "Mapping retained pending human decision.",
-                            "time": "SB 149 effective 2024-05-01; HB 320 effective 2026-05-06."
-                          },
-                          "evidence": [
-                            "sb149_rma_only",
-                            "sb149_single_extension",
-                            "hb320_two_extensions",
-                            "hb320_governmental_entity"
-                          ]
-                        },
                         "entry:hb452-mental-health-chatbot-stack": {
-                          "before_sha256": "0efa1a9d629192ea94613364015b159f0297afd09676a5633788f81b626ed675",
-                          "after_sha256": "66bc4b8a16d6100604ecc6c10e8fd489aed581208679ce6a3c847cb44b7b3d7c",
+                          "before_sha256": "66bc4b8a16d6100604ecc6c10e8fd489aed581208679ce6a3c847cb44b7b3d7c",
+                          "after_sha256": "f80fca441179c3ab9b59e973ab2855fe5d7fd796a96907f26033ba75bc23e9c5",
                           "candidate_content": {
                             "id": "hb452-mental-health-chatbot-stack",
                             "regulation": "us-ut-legislature-statute-2025-hb452",
                             "authority": "utah-legislature",
                             "source_file": "data/examples/instruments/us-ut-legislature-statute-2025-hb452.md",
                             "source_heading": "Summary",
-                            "obligation_qualification": "The disclose-genai-on-first-session mapping is related, not equivalent. HB 452 section 13-72a-203(2) requires disclosure before access, at the start of an interaction after seven days without access, and whenever the user asks or prompts; the obligation's per-session and 30-minute re-display terms are not statutory, and section 13-75-103(1) is the separate SB 226 on-request rule.",
+                            "obligation_qualification": "The disclose-genai-on-first-session mapping is related, not equivalent. HB 452 section 13-72a-203(2) requires disclosure before access, at the start of an interaction after seven days without access, and whenever the user asks or prompts; the 30-minute re-display condition belongs to the unissued JIA proposal, not the corrected shared obligation or the statute. Section 13-75-103(1) is the separate SB 226 on-request rule; this mapping does not establish equivalence among their scopes.",
                             "obligations": [
                               "disclose-genai-on-first-session",
                               "chatbot-data-no-third-party-sharing",
                               "chatbot-safety-policy-filing"
                             ]
                           },
-                          "reason": "Qualify the first-session obligation mapping against HB 452 13-72a-203(2) timing and note 13-75-103(1) is the SB 226 on-request rule.",
+                          "reason": "Remove the stale attribution of proposed 30-minute/per-session terms to the already-corrected shared obligation; preserve the related-not-equivalent mapping and every other entry.",
                           "qualifications": {
-                            "scope": "Mapping qualification only; obligations list unchanged.",
-                            "exceptions": "Mapping retained as related-not-equivalent pending human decision.",
-                            "time": "HB 452 effective 2025-05-07; SB 226 effective 2025-05-07."
+                            "scope": "Only the displayed changed unit; HB452 mental health chatbot protections apply to statutory suppliers and Utah users. Shared obligation and mapping IDs are preserved.",
+                            "exceptions": "Exceptions concern individually identifiable health information under section201, not general permission for all user input. Proposed JIA terms remain unissued. Earlier unresolved items remain in lineage; no role-equivalence or safety-defense decision.",
+                            "time": "2025 enrolled HB452 compared with publisher-selected codified sections201/203 effective2025-05-07, definitions101 effective2026-05-06 and incorporated supplier definition effective2025-05-07, observed2026-10-15UTC. No legal verification-date or currentness renewal."
                           },
                           "evidence": [
-                            "hb452_disclosure_timing",
-                            "hb452_seven_days",
-                            "sb226_on_request"
+                            "enrolled",
+                            "disclosure"
                           ]
                         }
                       }
@@ -1677,11 +1784,11 @@
                   },
                   "review": {
                     "actor_type": "agent",
-                    "actor": "Codex HB452 source-consistency review",
-                    "reviewed_at": "2026-10-15T05:30:42.468Z",
+                    "actor": "Codex (Utah codification bridge source-consistency review)",
+                    "reviewed_at": "2026-10-15T06:37:30.929Z",
                     "decision": "source-consistency-reviewed",
-                    "scope": "HB452-only selected source-consistency corrections. Preserve all native metadata, stable IDs, dates, source versions and earlier unresolved items. Independently review final candidate separately; no human approval, last_verified renewal, whole-act equivalence, current-law certification, conditional-defense or amendment-edge disposition.",
-                    "packet_sha256": "abe64f791842d7838367d8deac792b50951bd32262cdd5f3fcc645e6c6261b47"
+                    "scope": "Changed displayed units only: bridge retained enrolled Chapter75 to publisher-selected Chapter77, Division13-2-102 and Office13-72-201 references. Scope/date/version limitations explicit. Agent source-consistency review, not human acceptance, whole-law currentness or criminal/principal review.",
+                    "packet_sha256": "8947f49e11be8a994c80345f967c5fcc0894df95dd319014829eb54c055f0a11"
                   },
                   "unresolved": [
                     "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
@@ -1690,83 +1797,300 @@
                     "The sb149-learning-lab-and-ai-defense and hb452-mental-health-chatbot-stack mappings are kept and qualified, not removed; whether to remap them is a human decision.",
                     "The disclose-genai-on-first-session obligation id and name still say 'first session'; its text was corrected in a separate receipt.",
                     "This is selected-clause source consistency, not a complete current-law/applicability or agency-interpretation certification. No human verification date renewed.",
-                    "SB226 current-codification locator/identity gap remains outside this HB452-only tranche; no new acceptance of its unchanged general-disclosure clauses."
+                    "SB226 current-codification locator/identity gap remains outside this HB452-only tranche; no new acceptance of its unchanged general-disclosure clauses.",
+                    "Prior unresolved strings are retained verbatim as dated historical review evidence. This packet addresses only selected Chapter77 and Division13-2-102 locator coverage; it does not establish the full renumbering history, current division rules, complete incorporated-definition or later-amendment coverage, bill status/votes, annual reports, criminal/principal/foreseeability/third-party assertions, or human legal acceptance."
                   ],
                   "evidence": {
-                    "enrolled": {
-                      "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
-                      "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
+                    "code": {
+                      "official_url": "https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.pdf",
+                      "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/chapter77.txt",
+                      "snapshot_sha256": "90cbca8fe0dbde70774b71ee087e1d0160fdd9ad3fb0e28c9879b798e4ba9c53",
                       "original": {
-                        "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
-                        "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
-                      },
-                      "acquisition": "retained_snapshot",
-                      "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
-                      "document_id": "Utah HB 452 (2025)",
-                      "document_title": "Artificial Intelligence Amendments, Enrolled Copy H.B. 452",
-                      "issuing_body": "Utah State Legislature",
-                      "document_type": "enacted legislation",
-                      "version": "2025 General Session enrolled copy",
-                      "locator": "Sections 2, 3 and 5, printed lines 108-120,132-153,174-184; PDF pages4-6 visually reviewed",
-                      "excerpt": "13-72a-203 . Disclosure requirements.",
-                      "identity_excerpts": [
-                        "Artificial Intelligence Amendments"
-                      ]
-                    },
-                    "disclosure": {
-                      "snapshot_path": "data/admission/sources/utah-hb452/2026-10-15/13-72a-203.txt",
-                      "snapshot_sha256": "4ecb8c42afb56009372bf000a4935d92f88cfcec6ef30e835c7c8d44b55ea87d",
-                      "original": {
-                        "path": "data/admission/sources/utah-hb452/2026-10-15/13-72a-203.html",
-                        "sha256": "7a2457cbfbabdd3ec1a9286ba2c9a393298ce2b06c79960753374241c9e3c3b4"
+                        "path": "data/admission/sources/utah-sb226/2026-10-15/chapter77.pdf",
+                        "sha256": "4c97f7617a282ea8083c87ea04ffe547128640bd6129d4dc7f7526f7287496ef"
                       },
                       "acquisition": "primary_retrieval",
-                      "official_url": "https://le.utah.gov/xcode/Title13/Chapter72A/C13-72a-S203_2025050720250507.html",
-                      "document_id": "Utah Code 13-72a-203",
-                      "document_title": "Utah Code 13-72a-203 Disclosure requirements",
+                      "document_id": "Utah Code 13-77",
+                      "document_title": "Utah Code Title 13 Chapter 77, Generative Artificial Intelligence Consumer Disclosures and Enforcement",
                       "issuing_body": "Utah State Legislature",
-                      "document_type": "enacted statute",
-                      "version": "Publisher current version effective 2025-05-07",
-                      "locator": "Subsections (1)-(2)(a)-(c), disclosure content and triggers",
-                      "excerpt": "any time a Utah user asks or otherwise prompts the mental health chatbot about whether artificial intelligence is being used.",
+                      "document_type": "official codification",
+                      "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
+                      "locator": "Pages1-3, sections101-104; subsection numbers preserved",
+                      "excerpt": "13-77-101 Definitions.\nAs used in this chapter:\n   (1) \"Artificial intelligence technology\" means the same as that term is defined in Section 13-72-101.\n   (2) \"Consumer transaction\" means the same as that term is defined in Section 13-11-3.\n   (3) \"Division\" means the Division of Consumer Protection created in Section 13-2-102.\n   (4) \"Generative artificial intelligence\" means an artificial intelligence technology system that:\n     (a) is trained on data;\n     (b) is designed to simulate human conversation with a consumer through one or more of the\n          following:\n       (i) text;\n       (ii) audio; or\n       (iii) visual communication; and\n     (c) generates non-scripted outputs similar to outputs created by a human, with limited or no\n          human oversight.\n   (5) \"High-risk artificial intelligence interaction\" means an interaction with generative artificial\n       intelligence that involves:\n     (a) the collection of sensitive personal information, including:\n       (i) health data;\n       (ii) financial data; or\n       (iii) biometric data;\n     (b) the provision of personalized recommendations, advice, or information that could reasonably\n          be relied upon to make significant personal decisions, including the provision of:\n       (i) financial advice or services;\n       (ii) legal advice or services;\n       (iii) medical advice or services; or\n       (iv) mental health advice or services; or\n     (c) other applications as defined by division rule.\n   (6) \"License\" means a state-granted authorization for an individual to engage in a specified\n       occupation:\n     (a) based on the individual meeting personal qualifications established under state law; and\n     (b) that is required before the individual may lawfully engage in the occupation for compensation.\n   (7) \"Office\" means the Office of Artificial Intelligence Policy created in Section 13-72-201.\n   (8) \"Regulated occupation\" means an occupation that:\n     (a) is regulated by the Department of Commerce; and\n     (b) requires an individual to obtain a license or state certification to practice the occupation.\n   (9) \"State certification\" means a state-granted authorization that:\n     (a) permits an individual to use the term \"state certified\" as part of a designated title related to a\n          specified occupation:\n       (i) based on the individual meeting personal qualifications established under state law; and\n\n\n\n\n                                                   Page 1\n\fUtah Code\n\n\n        (ii) where state law prohibits a noncertified individual from using the term \"state certified\" as part\n             of a designated title; and\n      (b) does not prohibit a noncertified individual from engaging in the occupation for compensation.\n    (10) \"Supplier\" means the same as that term is defined in Section 13-11-3.\n\n    Amended by Chapter 95, 2026 General Session\n\n     13-77-102 Liability for violation of consumer protection law.\nIt is not a defense to the violation of any statute administered and enforced by the division under\n     Section 13-2-102 that generative artificial intelligence:\n     (1) made the violative statement;\n     (2) undertook the violative act; or\n     (3) was used in furtherance of the violation.\n\n    Amended by Chapter 95, 2026 General Session\n\n    13-77-103 Required disclosures.\n    (1)\n      (a) A supplier that uses generative artificial intelligence to interact with an individual in connection\n          with a consumer transaction shall disclose to the individual that the individual is interacting\n          with generative artificial intelligence and not a human, if the individual asks or otherwise\n          prompts the supplier about whether artificial intelligence is being used.\n      (b) The individual's prompt or question under Subsection (1)(a) must be a clear and\n          unambiguous request to determine whether the interaction is with a human or with artificial\n          intelligence.\n    (2) An individual providing services in a regulated occupation shall:\n      (a) prominently disclose when an individual receiving services is interacting with generative\n          artificial intelligence in the provision of regulated services if the use of generative artificial\n          intelligence constitutes a high-risk artificial intelligence interaction; and\n      (b) comply with all requirements of the regulated occupation when providing services through\n          generative artificial intelligence.\n    (3) A disclosure required under Subsection (2) shall be provided:\n      (a) verbally at the start of a verbal interaction; and\n      (b) in writing before the start of a written interaction.\n\n    Enacted by Chapter 465, 2025 General Session\n\n    13-77-104 Safe harbor.\n    (1) A person is not subject to an enforcement action for violating Section 13-77-103 if the person's\n        generative artificial intelligence clearly and conspicuously discloses:\n      (a) at the outset of any interaction with an individual in connection with:\n        (i) a consumer transaction; or\n        (ii) the provision of regulated services; and\n      (b) throughout the interaction that it:\n        (i) is generative artificial intelligence;\n        (ii) is not human; or\n        (iii) is an artificial intelligence assistant.\n\n\n\n                                                    Page 2\n\fUtah Code\n\n\n    (2) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the division in\n        consultation with the office, may make rules specifying forms and methods of disclosure that:\n      (a) satisfy the requirements of Subsection (1); or\n      (b) do not satisfy the requirements of Subsection (1).\n\n    Enacted by Chapter 465, 2025 General Session\n\n    13-77-105 Enforcement.\n    (1) A violation of this chapter constitutes a violation of Subsection 13-11-4(1).\n    (2) The division shall administer and enforce this chapter in accordance with Chapter 2, Division of\n        Consumer Protection.\n    (3) The attorney general shall:\n      (a) give legal advice to the division regarding the division's responsibilities under this chapter;\n           and\n      (b) act as counsel for the division in the exercise of the division's responsibilities under this\n           chapter.\n    (4) In addition to the division's enforcement powers under Chapter 2, Division of Consumer\n        Protection:\n      (a) the division director may impose an administrative fine of up to $2,500 for each violation of\n           this chapter; and\n      (b) the division may bring an action in court to enforce this chapter.\n    (5) In an action brought by the division to enforce this chapter, the court may:\n      (a) declare that an act or practice violates this chapter;\n      (b) issue an injunction for a violation of this chapter;\n      (c) order disgorgement of money received in violation of this chapter;\n      (d) order payment of disgorged money to an individual injured by a violation of this chapter;\n      (e) impose a fine of up to $2,500 for each violation of this chapter; or\n      (f) award other reasonable and necessary relief.\n    (6) If a court of competent jurisdiction grants judgment or injunctive relief to the division, the court\n        shall award the division:\n      (a) reasonable attorney fees;\n      (b) court costs; and\n      (c) investigative fees.\n    (7)\n      (a) A person who violates an administrative or court order issued for a violation of this chapter is\n           subject to a civil penalty of up to $5,000 for each violation.\n      (b) The attorney general may impose a civil penalty authorized under this section in any civil\n           action brought on behalf of the division.\n\n    Enacted by Chapter 465, 2025 General Session\n\n   13-77-106 Scope.\nThis chapter does not displace any other remedy or right authorized under:\n   (1) the laws of this state; or\n   (2) federal law.\n\n    Enacted by Chapter 465, 2025 General Session",
                       "identity_excerpts": [
-                        "13-72a-203.",
-                        "Disclosure requirements."
+                        "Chapter 77"
                       ],
                       "retrieval": {
                         "http_status": 200,
-                        "retrieved_at": "2026-10-15T05:27:39.662Z",
-                        "final_url": "https://le.utah.gov/xcode/Title13/Chapter72A/C13-72a-S203_2025050720250507.html",
+                        "retrieved_at": "2026-10-15T06:25:16.559Z",
+                        "final_url": "https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.pdf",
+                        "content_type": "application/pdf"
+                      }
+                    },
+                    "remedies": {
+                      "official_url": "https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.pdf",
+                      "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/chapter77.txt",
+                      "snapshot_sha256": "90cbca8fe0dbde70774b71ee087e1d0160fdd9ad3fb0e28c9879b798e4ba9c53",
+                      "original": {
+                        "path": "data/admission/sources/utah-sb226/2026-10-15/chapter77.pdf",
+                        "sha256": "4c97f7617a282ea8083c87ea04ffe547128640bd6129d4dc7f7526f7287496ef"
+                      },
+                      "acquisition": "primary_retrieval",
+                      "document_id": "Utah Code 13-77-106",
+                      "document_title": "Utah Code Title 13 Chapter 77, Scope",
+                      "issuing_body": "Utah State Legislature",
+                      "document_type": "official codification",
+                      "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
+                      "locator": "Page3 section106",
+                      "excerpt": "13-77-106 Scope.\nThis chapter does not displace any other remedy or right authorized under:\n   (1) the laws of this state; or\n   (2) federal law.\n\n    Enacted by Chapter 465, 2025 General Session\n\n\n\n                                                    Page 3\n\fUtah Code\n\n\n\n\n            Page 4",
+                      "identity_excerpts": [
+                        "Chapter 77"
+                      ],
+                      "retrieval": {
+                        "http_status": 200,
+                        "retrieved_at": "2026-10-15T06:25:16.559Z",
+                        "final_url": "https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.pdf",
+                        "content_type": "application/pdf"
+                      }
+                    },
+                    "index": {
+                      "official_url": "https://le.utah.gov/xcode/Title13/Chapter77/13-77.html",
+                      "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/chapter77-index.html",
+                      "snapshot_sha256": "4f6d8e514b00c40ebe8036b5bbe1881e62d61a4bb9caf75ff94b17d9aea0ebc2",
+                      "original": {
+                        "path": "data/admission/sources/utah-sb226/2026-10-15/chapter77-index.html",
+                        "sha256": "4f6d8e514b00c40ebe8036b5bbe1881e62d61a4bb9caf75ff94b17d9aea0ebc2"
+                      },
+                      "acquisition": "primary_retrieval",
+                      "document_id": "Utah Code Chapter77 current selector",
+                      "document_title": "Utah Code Chapter 13-77 current selector",
+                      "issuing_body": "Utah State Legislature",
+                      "document_type": "official codification",
+                      "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
+                      "locator": "versionArr and versionDefault",
+                      "excerpt": "['C13-77_2025050820250508.html','Current Version','C13-77_2025050820250508']",
+                      "identity_excerpts": [
+                        "<title>Utah Code Chapter 13-77</title>"
+                      ],
+                      "retrieval": {
+                        "http_status": 200,
+                        "retrieved_at": "2026-10-15T06:25:15.881Z",
+                        "final_url": "https://le.utah.gov/xcode/Title13/Chapter77/13-77.html",
                         "content_type": "text/html"
                       }
+                    },
+                    "division": {
+                      "official_url": "https://le.utah.gov/xcode/Title13/Chapter2/C13-2-S102_2026050620260701.html",
+                      "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/13-2-102-body.txt",
+                      "snapshot_sha256": "5214588f02a897f4068dc24d1d54130b9b9150c080448e727ff0443e31eff0d8",
+                      "original": {
+                        "path": "data/admission/sources/utah-sb226/2026-10-15/13-2-102-body.html",
+                        "sha256": "f7c786495cb6f6cfbf9c81fd21a3d78db4e4670616a5fc997b8e128073bff21f"
+                      },
+                      "acquisition": "primary_retrieval",
+                      "document_id": "Utah Code 13-2-102",
+                      "document_title": "Utah Code 13-2-102 Consumer protection division established Functions",
+                      "issuing_body": "Utah State Legislature",
+                      "document_type": "official codification",
+                      "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
+                      "locator": "Selected body effective7/1/2026; future renumbering marker retained",
+                      "excerpt": "Effective 7/1/2026)\n(Renumbered 1/1/2027)\nEffective 7/1/2026\nRenumbered 1/1/2027\n13-2-102.\nConsumer protection division established -- Functions.\n(1)\nThere is established within the Department of Commerce the Division of Consumer Protection.\n(2)\nThe division shall administer and enforce the following:",
+                      "identity_excerpts": [
+                        "Consumer protection division established -- Functions."
+                      ],
+                      "retrieval": {
+                        "http_status": 200,
+                        "retrieved_at": "2026-10-15T06:26:22.338Z",
+                        "final_url": "https://le.utah.gov/xcode/Title13/Chapter2/C13-2-S102_2026050620260701.html",
+                        "content_type": "text/html"
+                      }
+                    },
+                    "division_selector": {
+                      "official_url": "https://le.utah.gov/xcode/Title13/Chapter2/13-2-S102.html",
+                      "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/13-2-102-selector.html",
+                      "snapshot_sha256": "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c",
+                      "original": {
+                        "path": "data/admission/sources/utah-sb226/2026-10-15/13-2-102-selector.html",
+                        "sha256": "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c"
+                      },
+                      "acquisition": "primary_retrieval",
+                      "document_id": "Utah Code 13-2-102 selector",
+                      "document_title": "Utah Code Section 13-2-102 current and future selector",
+                      "issuing_body": "Utah State Legislature",
+                      "document_type": "official codification",
+                      "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
+                      "locator": "Current versus future versionArr entries",
+                      "excerpt": "var versionArr = [\r\n['C13-2-S102_2026050620260701.html','Current Version','C13-2-S102_2026050620260701']\r\n,['C13-2-S102_2026050620270101.html','Effective 1/1/2027','C13-2-S102_2026050620270101']\r\n];",
+                      "identity_excerpts": [
+                        "<title>Utah Code Section 13-2-102</title>"
+                      ],
+                      "retrieval": {
+                        "http_status": 200,
+                        "retrieved_at": "2026-10-15T06:25:16.398Z",
+                        "final_url": "https://le.utah.gov/xcode/Title13/Chapter2/13-2-S102.html",
+                        "content_type": "text/html"
+                      }
+                    },
+                    "sb38_renumber": {
+                      "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0038.pdf",
+                      "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/SB0038-enrolled.txt",
+                      "snapshot_sha256": "7671e7dc1ba03a18114920673f2b10d983aa42393f9ed7b83addafc0b346a8da",
+                      "original": {
+                        "path": "data/admission/sources/utah-sb226/2026-10-15/SB0038-enrolled.pdf",
+                        "sha256": "70325aa75611668e0129195d46b5200df0452330ca3339d06fa16c19e5d955c5"
+                      },
+                      "acquisition": "primary_retrieval",
+                      "document_id": "Utah SB38 2026 enrolled",
+                      "document_title": "Enrolled Copy SB38 Consumer Protection Modifications",
+                      "issuing_body": "Utah State Legislature",
+                      "document_type": "official codification",
+                      "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
+                      "locator": "Section3 printed465-468; selected renumbering text only",
+                      "excerpt": "465             Section 3. Section 13-2-102, which is renumbered from Section 13-2-1 is renumbered\n466     and amended to read:\n467             [13-2-1] 13-2-102 (Effective 05/06/26) (Superseded 07/01/26). Consumer\n468     protection division established -- Functions.\n                                                        - 14 -\n\f      Enrolled Copy                                                                                  S.B. 38",
+                      "identity_excerpts": [
+                        "Consumer Protection Modifications"
+                      ],
+                      "retrieval": {
+                        "http_status": 200,
+                        "retrieved_at": "2026-10-15T06:25:17.105Z",
+                        "final_url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0038.pdf",
+                        "content_type": "application/pdf"
+                      }
+                    },
+                    "sb38_references": {
+                      "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0038.pdf",
+                      "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/SB0038-enrolled.txt",
+                      "snapshot_sha256": "7671e7dc1ba03a18114920673f2b10d983aa42393f9ed7b83addafc0b346a8da",
+                      "original": {
+                        "path": "data/admission/sources/utah-sb226/2026-10-15/SB0038-enrolled.pdf",
+                        "sha256": "70325aa75611668e0129195d46b5200df0452330ca3339d06fa16c19e5d955c5"
+                      },
+                      "acquisition": "primary_retrieval",
+                      "document_id": "Utah SB38 2026 enrolled",
+                      "document_title": "Enrolled Copy SB38 Consumer Protection Modifications",
+                      "issuing_body": "Utah State Legislature",
+                      "document_type": "official codification",
+                      "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
+                      "locator": "Sections163-164 printed7202-7262; not whole-bill review",
+                      "excerpt": "7202          Section 163. Section 13-77-101 is amended to read:\n7203          13-77-101 (Effective 05/06/26). Definitions.\n7204       As used in this chapter:\n7205    (1) \"Artificial intelligence technology\" means the same as that term is defined in Section\n7206        13-72-101.\n7207    (2) \"Consumer transaction\" means the same as that term is defined in Section 13-11-3.\n7208    (3) \"Division\" means the Division of Consumer Protection created in Section [13-2-1]\n7209        13-2-102.\n7210    (4) \"Generative artificial intelligence\" means an artificial intelligence technology system\n7211        that:\n7212        (a) is trained on data;\n7213        (b) is designed to simulate human conversation with a consumer through one or more of\n7214            the following:\n7215            (i) text;\n7216            (ii) audio; or\n7217            (iii) visual communication; and\n7218        (c) generates non-scripted outputs similar to outputs created by a human, with limited or\n7219            no human oversight.\n7220    (5) \"High-risk artificial intelligence interaction\" means an interaction with generative\n7221        artificial intelligence that involves:\n7222        (a) the collection of sensitive personal information, including:\n7223            (i) health data;\n7224            (ii) financial data; or\n7225            (iii) biometric data;\n7226        (b) the provision of personalized recommendations, advice, or information that could\n7227            reasonably be relied upon to make significant personal decisions, including the\n7228            provision of:\n7229            (i) financial advice or services;\n7230            (ii) legal advice or services;\n7231            (iii) medical advice or services; or\n\n                                                       - 213 -\n\f       S.B. 38                                                                                  Enrolled Copy\n\n\n7232              (iv) mental health advice or services; or\n7233         (c) other applications as defined by division rule.\n7234     (6) \"License\" means a state-granted authorization for an individual to engage in a specified\n7235         occupation:\n7236         (a) based on the individual meeting personal qualifications established under state law;\n7237              and\n7238         (b) that is required before the individual may lawfully engage in the occupation for\n7239              compensation.\n7240     (7) \"Office\" means the Office of Artificial Intelligence Policy created in Section [13-74-201]\n7241         13-72-201.\n7242     (8) \"Regulated occupation\" means an occupation that:\n7243         (a) is regulated by the Department of Commerce; and\n7244         (b) requires an individual to obtain a license or state certification to practice the\n7245              occupation.\n7246     (9) \"State certification\" means a state-granted authorization that:\n7247         (a) permits an individual to use the term \"state certified\" as part of a designated title\n7248              related to a specified occupation:\n7249              (i) based on the individual meeting personal qualifications established under state\n7250                    law; and\n7251              (ii) where state law prohibits a noncertified individual from using the term \"state\n7252                    certified\" as part of a designated title; and\n7253         (b) does not prohibit a noncertified individual from engaging in the occupation for\n7254              compensation.\n7255     (10) \"Supplier\" means the same as that term is defined in Section 13-11-3.\n7256             Section 164. Section 13-77-102 is amended to read:\n7257             13-77-102 (Effective 05/06/26). Liability for violation of consumer protection law.\n7258        It is not a defense to the violation of any statute administered and enforced by the division\n7259     under Section [13-2-1] 13-2-102 that generative artificial intelligence:\n7260     (1) made the violative statement;\n7261     (2) undertook the violative act; or\n7262     (3) was used in furtherance of the violation.",
+                      "identity_excerpts": [
+                        "Consumer Protection Modifications"
+                      ],
+                      "retrieval": {
+                        "http_status": 200,
+                        "retrieved_at": "2026-10-15T06:25:17.105Z",
+                        "final_url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0038.pdf",
+                        "content_type": "application/pdf"
+                      }
+                    },
+                    "enrolled_request": {
+                      "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf",
+                      "snapshot_path": "data/admission/sources/utah-sb226/SB0226-enrolled.txt",
+                      "snapshot_sha256": "088cb7315787b8f1a2c999ab3cdf9527b10eae034d032c7912ad6530441f08d7",
+                      "original": {
+                        "path": "data/admission/sources/utah-sb226/SB0226-enrolled.pdf",
+                        "sha256": "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8"
+                      },
+                      "acquisition": "retained_snapshot",
+                      "document_id": "Utah SB 226 (2025)",
+                      "document_title": "Enrolled Copy S.B. 226 Artificial Intelligence Consumer Protection Amendments",
+                      "issuing_body": "Utah State Legislature",
+                      "document_type": "enacted legislation",
+                      "version": "2025 General Session enrolled copy",
+                      "locator": "Section 3, Utah Code 13-75-103(1), printed lines 98-105",
+                      "excerpt": "98     (1)(a) A supplier that uses generative artificial intelligence to interact with an individual\n 99         in connection with a consumer transaction shall disclose to the individual that the\n100         individual is interacting with generative artificial intelligence and not a human, if the\n101         individual asks or otherwise prompts the supplier about whether artificial intelligence\n102         is being used.\n103         (b) The individual's prompt or question under Subsection (1)(a) must be a clear and\n104                unambiguous request to determine whether the interaction is with a human or with\n105                artificial intelligence.",
+                      "identity_excerpts": [
+                        "Artificial Intelligence Consumer Protection Amendments"
+                      ]
+                    },
+                    "enrolled_civil": {
+                      "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf",
+                      "snapshot_path": "data/admission/sources/utah-sb226/SB0226-enrolled.txt",
+                      "snapshot_sha256": "088cb7315787b8f1a2c999ab3cdf9527b10eae034d032c7912ad6530441f08d7",
+                      "original": {
+                        "path": "data/admission/sources/utah-sb226/SB0226-enrolled.pdf",
+                        "sha256": "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8"
+                      },
+                      "acquisition": "retained_snapshot",
+                      "document_id": "Utah SB 226 (2025)",
+                      "document_title": "Enrolled Copy S.B. 226 Artificial Intelligence Consumer Protection Amendments",
+                      "issuing_body": "Utah State Legislature",
+                      "document_type": "enacted legislation",
+                      "version": "2025 General Session enrolled copy",
+                      "locator": "Section 2, Utah Code 13-75-102, printed lines 90-95",
+                      "excerpt": "90          13-75-102 (Effective 05/07/25). Liability for violation of consumer protection law.\n91       It is not a defense to the violation of any statute administered and enforced by the\n92    division under Section 13-2-1 that generative artificial intelligence:\n93    (1) made the violative statement;\n94    (2) undertook the violative act; or\n95    (3) was used in furtherance of the violation.",
+                      "identity_excerpts": [
+                        "Artificial Intelligence Consumer Protection Amendments"
+                      ]
                     }
                   },
                   "units": {
+                    "entry:sb226-disclosure-and-ai-defense": {
+                      "before_sha256": "4a99aeb263d40980aeb761d4572a047a19b10322e712878efd9d8c5f3bdda649",
+                      "after_sha256": "b67ced14eea2f25de35bfb2632e67869db161b125b455ebb2f282892e8a0f109",
+                      "candidate_content": {
+                        "id": "sb226-disclosure-and-ai-defense",
+                        "regulation": "us-ut-legislature-statute-2025-sb226",
+                        "authority": "utah-legislature",
+                        "source_file": "data/examples/instruments/us-ut-legislature-statute-2025-sb226.md",
+                        "source_heading": "Summary",
+                        "obligation_qualification": "The instrument Summary describes retained enrolled SB 226 Chapter 75. The disclosure definitions use the corresponding selected current Chapter 77 sections reviewed October 15, 2026; the civil definition bridges to 13-77-102 and 13-2-102 only. This locator bridge does not renew dates, validate current division rules or re-review criminal/principal assertions.",
+                        "obligations": [
+                          "disclose-genai-on-request",
+                          "disclose-genai-high-risk-proactive",
+                          "ai-defense-elimination"
+                        ]
+                      },
+                      "reason": "Bridge current citations while identifying historical enrolled numbering and preserving all unrelated predicates; source comparison and limits are recorded in ops/evidence/utah-codification-bridge-2026-10-15.md.",
+                      "qualifications": {
+                        "scope": "Selected corresponding current-code sections only; unchanged historical claims keep prior review authority.",
+                        "exceptions": "No current-rule completeness, criminal-law acceptance, new enforcement/operative conclusion or human verification renewal; HB452/proposal scopes remain distinct.",
+                        "time": "Sources acquired2026-10-15; sections101-102 selectors effective2026-05-06; Division body effective2026-07-01, not future2027-01-01; historical originals and dates preserved."
+                      },
+                      "evidence": [
+                        "code",
+                        "remedies",
+                        "index",
+                        "division",
+                        "division_selector",
+                        "sb38_renumber",
+                        "sb38_references",
+                        "enrolled_request",
+                        "enrolled_civil"
+                      ]
+                    },
                     "entry:hb452-mental-health-chatbot-stack": {
-                      "before_sha256": "66bc4b8a16d6100604ecc6c10e8fd489aed581208679ce6a3c847cb44b7b3d7c",
-                      "after_sha256": "f80fca441179c3ab9b59e973ab2855fe5d7fd796a96907f26033ba75bc23e9c5",
+                      "before_sha256": "f80fca441179c3ab9b59e973ab2855fe5d7fd796a96907f26033ba75bc23e9c5",
+                      "after_sha256": "d07ec388553139cf8d52342b5d0d2327d55eaadfc88b1caea45feb7b2eb2eb03",
                       "candidate_content": {
                         "id": "hb452-mental-health-chatbot-stack",
                         "regulation": "us-ut-legislature-statute-2025-hb452",
                         "authority": "utah-legislature",
                         "source_file": "data/examples/instruments/us-ut-legislature-statute-2025-hb452.md",
                         "source_heading": "Summary",
-                        "obligation_qualification": "The disclose-genai-on-first-session mapping is related, not equivalent. HB 452 section 13-72a-203(2) requires disclosure before access, at the start of an interaction after seven days without access, and whenever the user asks or prompts; the 30-minute re-display condition belongs to the unissued JIA proposal, not the corrected shared obligation or the statute. Section 13-75-103(1) is the separate SB 226 on-request rule; this mapping does not establish equivalence among their scopes.",
+                        "obligation_qualification": "The disclose-genai-on-first-session mapping is related, not equivalent. HB 452 section 13-72a-203(2) requires disclosure before access, at the start of an interaction after seven days without access, and whenever the user asks or prompts; the 30-minute re-display condition belongs to the unissued JIA proposal, not the corrected shared obligation or the statute. Section 13-77-103(1) is the separate SB 226 on-request rule (13-75-103(1) in the retained enrolled bill); this mapping does not establish equivalence among their scopes.",
                         "obligations": [
                           "disclose-genai-on-first-session",
                           "chatbot-data-no-third-party-sharing",
                           "chatbot-safety-policy-filing"
                         ]
                       },
-                      "reason": "Remove the stale attribution of proposed 30-minute/per-session terms to the already-corrected shared obligation; preserve the related-not-equivalent mapping and every other entry.",
+                      "reason": "Bridge current citations while identifying historical enrolled numbering and preserving all unrelated predicates; source comparison and limits are recorded in ops/evidence/utah-codification-bridge-2026-10-15.md.",
                       "qualifications": {
-                        "scope": "Only the displayed changed unit; HB452 mental health chatbot protections apply to statutory suppliers and Utah users. Shared obligation and mapping IDs are preserved.",
-                        "exceptions": "Exceptions concern individually identifiable health information under section201, not general permission for all user input. Proposed JIA terms remain unissued. Earlier unresolved items remain in lineage; no role-equivalence or safety-defense decision.",
-                        "time": "2025 enrolled HB452 compared with publisher-selected codified sections201/203 effective2025-05-07, definitions101 effective2026-05-06 and incorporated supplier definition effective2025-05-07, observed2026-10-15UTC. No legal verification-date or currentness renewal."
+                        "scope": "Selected corresponding current-code sections only; unchanged historical claims keep prior review authority.",
+                        "exceptions": "No current-rule completeness, criminal-law acceptance, new enforcement/operative conclusion or human verification renewal; HB452/proposal scopes remain distinct.",
+                        "time": "Sources acquired2026-10-15; sections101-102 selectors effective2026-05-06; Division body effective2026-07-01, not future2027-01-01; historical originals and dates preserved."
                       },
                       "evidence": [
-                        "enrolled",
-                        "disclosure"
+                        "code",
+                        "remedies",
+                        "index",
+                        "division",
+                        "division_selector",
+                        "sb38_renumber",
+                        "sb38_references",
+                        "enrolled_request",
+                        "enrolled_civil"
                       ]
                     }
                   }
@@ -1774,11 +2098,11 @@
               },
               "review": {
                 "actor_type": "agent",
-                "actor": "Codex (Utah codification bridge source-consistency review)",
-                "reviewed_at": "2026-10-15T06:37:30.929Z",
+                "actor": "Codex, PubLedge November 24 agent source-consistency review",
+                "reviewed_at": "2026-11-24T20:27:58.459Z",
                 "decision": "source-consistency-reviewed",
-                "scope": "Changed displayed units only: bridge retained enrolled Chapter75 to publisher-selected Chapter77, Division13-2-102 and Office13-72-201 references. Scope/date/version limitations explicit. Agent source-consistency review, not human acceptance, whole-law currentness or criminal/principal review.",
-                "packet_sha256": "8947f49e11be8a994c80345f967c5fcc0894df95dd319014829eb54c055f0a11"
+                "scope": "Changed units only. No change to last_verified or human approval; prior receipt scope, observations and limits remain in the embedded chain.",
+                "packet_sha256": "ac717b5c28163989b4dad6d143c806033e4ad9c75fbc34543e687edd1bd66402"
               },
               "unresolved": [
                 "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
@@ -1791,296 +2115,99 @@
                 "Prior unresolved strings are retained verbatim as dated historical review evidence. This packet addresses only selected Chapter77 and Division13-2-102 locator coverage; it does not establish the full renumbering history, current division rules, complete incorporated-definition or later-amendment coverage, bill status/votes, annual reports, criminal/principal/foreseeability/third-party assertions, or human legal acceptance."
               ],
               "evidence": {
-                "code": {
-                  "official_url": "https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.pdf",
-                  "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/chapter77.txt",
-                  "snapshot_sha256": "90cbca8fe0dbde70774b71ee087e1d0160fdd9ad3fb0e28c9879b798e4ba9c53",
+                "legion-pdf-8a3ff4f3c132": {
+                  "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+                  "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
                   "original": {
-                    "path": "data/admission/sources/utah-sb226/2026-10-15/chapter77.pdf",
-                    "sha256": "4c97f7617a282ea8083c87ea04ffe547128640bd6129d4dc7f7526f7287496ef"
+                    "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+                    "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
                   },
-                  "acquisition": "primary_retrieval",
-                  "document_id": "Utah Code 13-77",
-                  "document_title": "Utah Code Title 13 Chapter 77, Generative Artificial Intelligence Consumer Disclosures and Enforcement",
-                  "issuing_body": "Utah State Legislature",
-                  "document_type": "official codification",
-                  "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
-                  "locator": "Pages1-3, sections101-104; subsection numbers preserved",
-                  "excerpt": "13-77-101 Definitions.\nAs used in this chapter:\n   (1) \"Artificial intelligence technology\" means the same as that term is defined in Section 13-72-101.\n   (2) \"Consumer transaction\" means the same as that term is defined in Section 13-11-3.\n   (3) \"Division\" means the Division of Consumer Protection created in Section 13-2-102.\n   (4) \"Generative artificial intelligence\" means an artificial intelligence technology system that:\n     (a) is trained on data;\n     (b) is designed to simulate human conversation with a consumer through one or more of the\n          following:\n       (i) text;\n       (ii) audio; or\n       (iii) visual communication; and\n     (c) generates non-scripted outputs similar to outputs created by a human, with limited or no\n          human oversight.\n   (5) \"High-risk artificial intelligence interaction\" means an interaction with generative artificial\n       intelligence that involves:\n     (a) the collection of sensitive personal information, including:\n       (i) health data;\n       (ii) financial data; or\n       (iii) biometric data;\n     (b) the provision of personalized recommendations, advice, or information that could reasonably\n          be relied upon to make significant personal decisions, including the provision of:\n       (i) financial advice or services;\n       (ii) legal advice or services;\n       (iii) medical advice or services; or\n       (iv) mental health advice or services; or\n     (c) other applications as defined by division rule.\n   (6) \"License\" means a state-granted authorization for an individual to engage in a specified\n       occupation:\n     (a) based on the individual meeting personal qualifications established under state law; and\n     (b) that is required before the individual may lawfully engage in the occupation for compensation.\n   (7) \"Office\" means the Office of Artificial Intelligence Policy created in Section 13-72-201.\n   (8) \"Regulated occupation\" means an occupation that:\n     (a) is regulated by the Department of Commerce; and\n     (b) requires an individual to obtain a license or state certification to practice the occupation.\n   (9) \"State certification\" means a state-granted authorization that:\n     (a) permits an individual to use the term \"state certified\" as part of a designated title related to a\n          specified occupation:\n       (i) based on the individual meeting personal qualifications established under state law; and\n\n\n\n\n                                                   Page 1\n\fUtah Code\n\n\n        (ii) where state law prohibits a noncertified individual from using the term \"state certified\" as part\n             of a designated title; and\n      (b) does not prohibit a noncertified individual from engaging in the occupation for compensation.\n    (10) \"Supplier\" means the same as that term is defined in Section 13-11-3.\n\n    Amended by Chapter 95, 2026 General Session\n\n     13-77-102 Liability for violation of consumer protection law.\nIt is not a defense to the violation of any statute administered and enforced by the division under\n     Section 13-2-102 that generative artificial intelligence:\n     (1) made the violative statement;\n     (2) undertook the violative act; or\n     (3) was used in furtherance of the violation.\n\n    Amended by Chapter 95, 2026 General Session\n\n    13-77-103 Required disclosures.\n    (1)\n      (a) A supplier that uses generative artificial intelligence to interact with an individual in connection\n          with a consumer transaction shall disclose to the individual that the individual is interacting\n          with generative artificial intelligence and not a human, if the individual asks or otherwise\n          prompts the supplier about whether artificial intelligence is being used.\n      (b) The individual's prompt or question under Subsection (1)(a) must be a clear and\n          unambiguous request to determine whether the interaction is with a human or with artificial\n          intelligence.\n    (2) An individual providing services in a regulated occupation shall:\n      (a) prominently disclose when an individual receiving services is interacting with generative\n          artificial intelligence in the provision of regulated services if the use of generative artificial\n          intelligence constitutes a high-risk artificial intelligence interaction; and\n      (b) comply with all requirements of the regulated occupation when providing services through\n          generative artificial intelligence.\n    (3) A disclosure required under Subsection (2) shall be provided:\n      (a) verbally at the start of a verbal interaction; and\n      (b) in writing before the start of a written interaction.\n\n    Enacted by Chapter 465, 2025 General Session\n\n    13-77-104 Safe harbor.\n    (1) A person is not subject to an enforcement action for violating Section 13-77-103 if the person's\n        generative artificial intelligence clearly and conspicuously discloses:\n      (a) at the outset of any interaction with an individual in connection with:\n        (i) a consumer transaction; or\n        (ii) the provision of regulated services; and\n      (b) throughout the interaction that it:\n        (i) is generative artificial intelligence;\n        (ii) is not human; or\n        (iii) is an artificial intelligence assistant.\n\n\n\n                                                    Page 2\n\fUtah Code\n\n\n    (2) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the division in\n        consultation with the office, may make rules specifying forms and methods of disclosure that:\n      (a) satisfy the requirements of Subsection (1); or\n      (b) do not satisfy the requirements of Subsection (1).\n\n    Enacted by Chapter 465, 2025 General Session\n\n    13-77-105 Enforcement.\n    (1) A violation of this chapter constitutes a violation of Subsection 13-11-4(1).\n    (2) The division shall administer and enforce this chapter in accordance with Chapter 2, Division of\n        Consumer Protection.\n    (3) The attorney general shall:\n      (a) give legal advice to the division regarding the division's responsibilities under this chapter;\n           and\n      (b) act as counsel for the division in the exercise of the division's responsibilities under this\n           chapter.\n    (4) In addition to the division's enforcement powers under Chapter 2, Division of Consumer\n        Protection:\n      (a) the division director may impose an administrative fine of up to $2,500 for each violation of\n           this chapter; and\n      (b) the division may bring an action in court to enforce this chapter.\n    (5) In an action brought by the division to enforce this chapter, the court may:\n      (a) declare that an act or practice violates this chapter;\n      (b) issue an injunction for a violation of this chapter;\n      (c) order disgorgement of money received in violation of this chapter;\n      (d) order payment of disgorged money to an individual injured by a violation of this chapter;\n      (e) impose a fine of up to $2,500 for each violation of this chapter; or\n      (f) award other reasonable and necessary relief.\n    (6) If a court of competent jurisdiction grants judgment or injunctive relief to the division, the court\n        shall award the division:\n      (a) reasonable attorney fees;\n      (b) court costs; and\n      (c) investigative fees.\n    (7)\n      (a) A person who violates an administrative or court order issued for a violation of this chapter is\n           subject to a civil penalty of up to $5,000 for each violation.\n      (b) The attorney general may impose a civil penalty authorized under this section in any civil\n           action brought on behalf of the division.\n\n    Enacted by Chapter 465, 2025 General Session\n\n   13-77-106 Scope.\nThis chapter does not displace any other remedy or right authorized under:\n   (1) the laws of this state; or\n   (2) federal law.\n\n    Enacted by Chapter 465, 2025 General Session",
-                  "identity_excerpts": [
-                    "Chapter 77"
-                  ],
-                  "retrieval": {
-                    "http_status": 200,
-                    "retrieved_at": "2026-10-15T06:25:16.559Z",
-                    "final_url": "https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.pdf",
-                    "content_type": "application/pdf"
-                  }
-                },
-                "remedies": {
-                  "official_url": "https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.pdf",
-                  "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/chapter77.txt",
-                  "snapshot_sha256": "90cbca8fe0dbde70774b71ee087e1d0160fdd9ad3fb0e28c9879b798e4ba9c53",
-                  "original": {
-                    "path": "data/admission/sources/utah-sb226/2026-10-15/chapter77.pdf",
-                    "sha256": "4c97f7617a282ea8083c87ea04ffe547128640bd6129d4dc7f7526f7287496ef"
-                  },
-                  "acquisition": "primary_retrieval",
-                  "document_id": "Utah Code 13-77-106",
-                  "document_title": "Utah Code Title 13 Chapter 77, Scope",
-                  "issuing_body": "Utah State Legislature",
-                  "document_type": "official codification",
-                  "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
-                  "locator": "Page3 section106",
-                  "excerpt": "13-77-106 Scope.\nThis chapter does not displace any other remedy or right authorized under:\n   (1) the laws of this state; or\n   (2) federal law.\n\n    Enacted by Chapter 465, 2025 General Session\n\n\n\n                                                    Page 3\n\fUtah Code\n\n\n\n\n            Page 4",
-                  "identity_excerpts": [
-                    "Chapter 77"
-                  ],
-                  "retrieval": {
-                    "http_status": 200,
-                    "retrieved_at": "2026-10-15T06:25:16.559Z",
-                    "final_url": "https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.pdf",
-                    "content_type": "application/pdf"
-                  }
-                },
-                "index": {
-                  "official_url": "https://le.utah.gov/xcode/Title13/Chapter77/13-77.html",
-                  "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/chapter77-index.html",
-                  "snapshot_sha256": "4f6d8e514b00c40ebe8036b5bbe1881e62d61a4bb9caf75ff94b17d9aea0ebc2",
-                  "original": {
-                    "path": "data/admission/sources/utah-sb226/2026-10-15/chapter77-index.html",
-                    "sha256": "4f6d8e514b00c40ebe8036b5bbe1881e62d61a4bb9caf75ff94b17d9aea0ebc2"
-                  },
-                  "acquisition": "primary_retrieval",
-                  "document_id": "Utah Code Chapter77 current selector",
-                  "document_title": "Utah Code Chapter 13-77 current selector",
-                  "issuing_body": "Utah State Legislature",
-                  "document_type": "official codification",
-                  "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
-                  "locator": "versionArr and versionDefault",
-                  "excerpt": "['C13-77_2025050820250508.html','Current Version','C13-77_2025050820250508']",
-                  "identity_excerpts": [
-                    "<title>Utah Code Chapter 13-77</title>"
-                  ],
-                  "retrieval": {
-                    "http_status": 200,
-                    "retrieved_at": "2026-10-15T06:25:15.881Z",
-                    "final_url": "https://le.utah.gov/xcode/Title13/Chapter77/13-77.html",
-                    "content_type": "text/html"
-                  }
-                },
-                "division": {
-                  "official_url": "https://le.utah.gov/xcode/Title13/Chapter2/C13-2-S102_2026050620260701.html",
-                  "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/13-2-102-body.txt",
-                  "snapshot_sha256": "5214588f02a897f4068dc24d1d54130b9b9150c080448e727ff0443e31eff0d8",
-                  "original": {
-                    "path": "data/admission/sources/utah-sb226/2026-10-15/13-2-102-body.html",
-                    "sha256": "f7c786495cb6f6cfbf9c81fd21a3d78db4e4670616a5fc997b8e128073bff21f"
-                  },
-                  "acquisition": "primary_retrieval",
-                  "document_id": "Utah Code 13-2-102",
-                  "document_title": "Utah Code 13-2-102 Consumer protection division established Functions",
-                  "issuing_body": "Utah State Legislature",
-                  "document_type": "official codification",
-                  "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
-                  "locator": "Selected body effective7/1/2026; future renumbering marker retained",
-                  "excerpt": "Effective 7/1/2026)\n(Renumbered 1/1/2027)\nEffective 7/1/2026\nRenumbered 1/1/2027\n13-2-102.\nConsumer protection division established -- Functions.\n(1)\nThere is established within the Department of Commerce the Division of Consumer Protection.\n(2)\nThe division shall administer and enforce the following:",
-                  "identity_excerpts": [
-                    "Consumer protection division established -- Functions."
-                  ],
-                  "retrieval": {
-                    "http_status": 200,
-                    "retrieved_at": "2026-10-15T06:26:22.338Z",
-                    "final_url": "https://le.utah.gov/xcode/Title13/Chapter2/C13-2-S102_2026050620260701.html",
-                    "content_type": "text/html"
-                  }
-                },
-                "division_selector": {
-                  "official_url": "https://le.utah.gov/xcode/Title13/Chapter2/13-2-S102.html",
-                  "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/13-2-102-selector.html",
-                  "snapshot_sha256": "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c",
-                  "original": {
-                    "path": "data/admission/sources/utah-sb226/2026-10-15/13-2-102-selector.html",
-                    "sha256": "89f73bb5d33379dfb9b189555ed9a455823635af3e21324e685555ad3a78dd0c"
-                  },
-                  "acquisition": "primary_retrieval",
-                  "document_id": "Utah Code 13-2-102 selector",
-                  "document_title": "Utah Code Section 13-2-102 current and future selector",
-                  "issuing_body": "Utah State Legislature",
-                  "document_type": "official codification",
-                  "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
-                  "locator": "Current versus future versionArr entries",
-                  "excerpt": "var versionArr = [\r\n['C13-2-S102_2026050620260701.html','Current Version','C13-2-S102_2026050620260701']\r\n,['C13-2-S102_2026050620270101.html','Effective 1/1/2027','C13-2-S102_2026050620270101']\r\n];",
-                  "identity_excerpts": [
-                    "<title>Utah Code Section 13-2-102</title>"
-                  ],
-                  "retrieval": {
-                    "http_status": 200,
-                    "retrieved_at": "2026-10-15T06:25:16.398Z",
-                    "final_url": "https://le.utah.gov/xcode/Title13/Chapter2/13-2-S102.html",
-                    "content_type": "text/html"
-                  }
-                },
-                "sb38_renumber": {
-                  "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0038.pdf",
-                  "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/SB0038-enrolled.txt",
-                  "snapshot_sha256": "7671e7dc1ba03a18114920673f2b10d983aa42393f9ed7b83addafc0b346a8da",
-                  "original": {
-                    "path": "data/admission/sources/utah-sb226/2026-10-15/SB0038-enrolled.pdf",
-                    "sha256": "70325aa75611668e0129195d46b5200df0452330ca3339d06fa16c19e5d955c5"
-                  },
-                  "acquisition": "primary_retrieval",
-                  "document_id": "Utah SB38 2026 enrolled",
-                  "document_title": "Enrolled Copy SB38 Consumer Protection Modifications",
-                  "issuing_body": "Utah State Legislature",
-                  "document_type": "official codification",
-                  "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
-                  "locator": "Section3 printed465-468; selected renumbering text only",
-                  "excerpt": "465             Section 3. Section 13-2-102, which is renumbered from Section 13-2-1 is renumbered\n466     and amended to read:\n467             [13-2-1] 13-2-102 (Effective 05/06/26) (Superseded 07/01/26). Consumer\n468     protection division established -- Functions.\n                                                        - 14 -\n\f      Enrolled Copy                                                                                  S.B. 38",
-                  "identity_excerpts": [
-                    "Consumer Protection Modifications"
-                  ],
-                  "retrieval": {
-                    "http_status": 200,
-                    "retrieved_at": "2026-10-15T06:25:17.105Z",
-                    "final_url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0038.pdf",
-                    "content_type": "application/pdf"
-                  }
-                },
-                "sb38_references": {
-                  "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0038.pdf",
-                  "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/SB0038-enrolled.txt",
-                  "snapshot_sha256": "7671e7dc1ba03a18114920673f2b10d983aa42393f9ed7b83addafc0b346a8da",
-                  "original": {
-                    "path": "data/admission/sources/utah-sb226/2026-10-15/SB0038-enrolled.pdf",
-                    "sha256": "70325aa75611668e0129195d46b5200df0452330ca3339d06fa16c19e5d955c5"
-                  },
-                  "acquisition": "primary_retrieval",
-                  "document_id": "Utah SB38 2026 enrolled",
-                  "document_title": "Enrolled Copy SB38 Consumer Protection Modifications",
-                  "issuing_body": "Utah State Legislature",
-                  "document_type": "official codification",
-                  "version": "Publisher-selected current version observed 2026-10-15; scope and version limits retained",
-                  "locator": "Sections163-164 printed7202-7262; not whole-bill review",
-                  "excerpt": "7202          Section 163. Section 13-77-101 is amended to read:\n7203          13-77-101 (Effective 05/06/26). Definitions.\n7204       As used in this chapter:\n7205    (1) \"Artificial intelligence technology\" means the same as that term is defined in Section\n7206        13-72-101.\n7207    (2) \"Consumer transaction\" means the same as that term is defined in Section 13-11-3.\n7208    (3) \"Division\" means the Division of Consumer Protection created in Section [13-2-1]\n7209        13-2-102.\n7210    (4) \"Generative artificial intelligence\" means an artificial intelligence technology system\n7211        that:\n7212        (a) is trained on data;\n7213        (b) is designed to simulate human conversation with a consumer through one or more of\n7214            the following:\n7215            (i) text;\n7216            (ii) audio; or\n7217            (iii) visual communication; and\n7218        (c) generates non-scripted outputs similar to outputs created by a human, with limited or\n7219            no human oversight.\n7220    (5) \"High-risk artificial intelligence interaction\" means an interaction with generative\n7221        artificial intelligence that involves:\n7222        (a) the collection of sensitive personal information, including:\n7223            (i) health data;\n7224            (ii) financial data; or\n7225            (iii) biometric data;\n7226        (b) the provision of personalized recommendations, advice, or information that could\n7227            reasonably be relied upon to make significant personal decisions, including the\n7228            provision of:\n7229            (i) financial advice or services;\n7230            (ii) legal advice or services;\n7231            (iii) medical advice or services; or\n\n                                                       - 213 -\n\f       S.B. 38                                                                                  Enrolled Copy\n\n\n7232              (iv) mental health advice or services; or\n7233         (c) other applications as defined by division rule.\n7234     (6) \"License\" means a state-granted authorization for an individual to engage in a specified\n7235         occupation:\n7236         (a) based on the individual meeting personal qualifications established under state law;\n7237              and\n7238         (b) that is required before the individual may lawfully engage in the occupation for\n7239              compensation.\n7240     (7) \"Office\" means the Office of Artificial Intelligence Policy created in Section [13-74-201]\n7241         13-72-201.\n7242     (8) \"Regulated occupation\" means an occupation that:\n7243         (a) is regulated by the Department of Commerce; and\n7244         (b) requires an individual to obtain a license or state certification to practice the\n7245              occupation.\n7246     (9) \"State certification\" means a state-granted authorization that:\n7247         (a) permits an individual to use the term \"state certified\" as part of a designated title\n7248              related to a specified occupation:\n7249              (i) based on the individual meeting personal qualifications established under state\n7250                    law; and\n7251              (ii) where state law prohibits a noncertified individual from using the term \"state\n7252                    certified\" as part of a designated title; and\n7253         (b) does not prohibit a noncertified individual from engaging in the occupation for\n7254              compensation.\n7255     (10) \"Supplier\" means the same as that term is defined in Section 13-11-3.\n7256             Section 164. Section 13-77-102 is amended to read:\n7257             13-77-102 (Effective 05/06/26). Liability for violation of consumer protection law.\n7258        It is not a defense to the violation of any statute administered and enforced by the division\n7259     under Section [13-2-1] 13-2-102 that generative artificial intelligence:\n7260     (1) made the violative statement;\n7261     (2) undertook the violative act; or\n7262     (3) was used in furtherance of the violation.",
-                  "identity_excerpts": [
-                    "Consumer Protection Modifications"
-                  ],
-                  "retrieval": {
-                    "http_status": 200,
-                    "retrieved_at": "2026-10-15T06:25:17.105Z",
-                    "final_url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0038.pdf",
-                    "content_type": "application/pdf"
-                  }
-                },
-                "enrolled_request": {
-                  "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf",
-                  "snapshot_path": "data/admission/sources/utah-sb226/SB0226-enrolled.txt",
-                  "snapshot_sha256": "088cb7315787b8f1a2c999ab3cdf9527b10eae034d032c7912ad6530441f08d7",
-                  "original": {
-                    "path": "data/admission/sources/utah-sb226/SB0226-enrolled.pdf",
-                    "sha256": "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8"
-                  },
+                  "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+                  "document_title": "Legion Health regulatory mitigation agreement",
+                  "document_id": "Legion Health regulatory mitigation agreement",
+                  "issuing_body": "Utah Office of Artificial Intelligence Policy",
+                  "document_type": "signed agreement",
+                  "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
                   "acquisition": "retained_snapshot",
-                  "document_id": "Utah SB 226 (2025)",
-                  "document_title": "Enrolled Copy S.B. 226 Artificial Intelligence Consumer Protection Amendments",
-                  "issuing_body": "Utah State Legislature",
-                  "document_type": "enacted legislation",
-                  "version": "2025 General Session enrolled copy",
-                  "locator": "Section 3, Utah Code 13-75-103(1), printed lines 98-105",
-                  "excerpt": "98     (1)(a) A supplier that uses generative artificial intelligence to interact with an individual\n 99         in connection with a consumer transaction shall disclose to the individual that the\n100         individual is interacting with generative artificial intelligence and not a human, if the\n101         individual asks or otherwise prompts the supplier about whether artificial intelligence\n102         is being used.\n103         (b) The individual's prompt or question under Subsection (1)(a) must be a clear and\n104                unambiguous request to determine whether the interaction is with a human or with\n105                artificial intelligence.",
                   "identity_excerpts": [
-                    "Artificial Intelligence Consumer Protection Amendments"
-                  ]
+                    "LEGION HEALTH"
+                  ],
+                  "locator": "6.E.1–2",
+                  "excerpt": "1. Participant shall comply with all privacy and safe data usage requirements as set forth\nin the Proposal and as stipulated by the Office. Participant shall not use any information,\ntechnology, or advantage gained from this Agreement in a manner that is illegal,\nunethical, or contrary to public interest, including, selling user data or information, or\nusing user data or information for advertising.\n=== page 04\n2. For the avoidance of doubt, no data protection or privacy law or regulation, whether by\nstatute or common law, is waived or modified by the terms of this agreement."
                 },
-                "enrolled_civil": {
-                  "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf",
-                  "snapshot_path": "data/admission/sources/utah-sb226/SB0226-enrolled.txt",
-                  "snapshot_sha256": "088cb7315787b8f1a2c999ab3cdf9527b10eae034d032c7912ad6530441f08d7",
+                "legion-pdf-c6ec823e9c3e": {
+                  "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+                  "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
                   "original": {
-                    "path": "data/admission/sources/utah-sb226/SB0226-enrolled.pdf",
-                    "sha256": "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8"
+                    "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+                    "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
                   },
+                  "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+                  "document_title": "Legion Health regulatory mitigation agreement",
+                  "document_id": "Legion Health regulatory mitigation agreement",
+                  "issuing_body": "Utah Office of Artificial Intelligence Policy",
+                  "document_type": "signed agreement",
+                  "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
                   "acquisition": "retained_snapshot",
-                  "document_id": "Utah SB 226 (2025)",
-                  "document_title": "Enrolled Copy S.B. 226 Artificial Intelligence Consumer Protection Amendments",
-                  "issuing_body": "Utah State Legislature",
-                  "document_type": "enacted legislation",
-                  "version": "2025 General Session enrolled copy",
-                  "locator": "Section 2, Utah Code 13-75-102, printed lines 90-95",
-                  "excerpt": "90          13-75-102 (Effective 05/07/25). Liability for violation of consumer protection law.\n91       It is not a defense to the violation of any statute administered and enforced by the\n92    division under Section 13-2-1 that generative artificial intelligence:\n93    (1) made the violative statement;\n94    (2) undertook the violative act; or\n95    (3) was used in furtherance of the violation.",
                   "identity_excerpts": [
-                    "Artificial Intelligence Consumer Protection Amendments"
-                  ]
+                    "LEGION HEALTH"
+                  ],
+                  "locator": "6.F",
+                  "excerpt": "Participant shall implement reasonable protections against data leaks to minimize the risk of\nbreach of confidential information in accordance with the data security and privacy protection\nprotocols described in Participant’s Proposal and with general cybersecurity best practices. These\nprotections include:\n\n1. Keeping data system testing environments separate from production environments;"
+                },
+                "legion-pdf-69b27fdc50b3": {
+                  "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+                  "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+                  "original": {
+                    "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+                    "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+                  },
+                  "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+                  "document_title": "Legion Health regulatory mitigation agreement",
+                  "document_id": "Legion Health regulatory mitigation agreement",
+                  "issuing_body": "Utah Office of Artificial Intelligence Policy",
+                  "document_type": "signed agreement",
+                  "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
+                  "acquisition": "retained_snapshot",
+                  "identity_excerpts": [
+                    "LEGION HEALTH"
+                  ],
+                  "locator": "6.D.1",
+                  "excerpt": "1. Participant may make public statements or engage in related publicity consistent with\nscope and purpose of this Agreement, except that Participant shall not include any\nstatement in advertising, media or promotional materials that implies or could reasonably\nbe construed as the Office or State of Utah’s endorsement of Participant or Participant’s\ntechnology, unless the Office provides prior written approval."
                 }
               },
               "units": {
-                "entry:sb226-disclosure-and-ai-defense": {
-                  "before_sha256": "4a99aeb263d40980aeb761d4572a047a19b10322e712878efd9d8c5f3bdda649",
-                  "after_sha256": "b67ced14eea2f25de35bfb2632e67869db161b125b455ebb2f282892e8a0f109",
+                "entry:legion-rma-obligations": {
+                  "before_sha256": "8d53ca4c492a4efbde8299ec0998d2b0966db016cf54e627ddca6fae7aa8e88b",
+                  "after_sha256": "267dddca66a02aa93b13a50d56d9a58625960025eeea92911e9b38aa37f1af22",
                   "candidate_content": {
-                    "id": "sb226-disclosure-and-ai-defense",
-                    "regulation": "us-ut-legislature-statute-2025-sb226",
-                    "authority": "utah-legislature",
-                    "source_file": "data/examples/instruments/us-ut-legislature-statute-2025-sb226.md",
-                    "source_heading": "Summary",
-                    "obligation_qualification": "The instrument Summary describes retained enrolled SB 226 Chapter 75. The disclosure definitions use the corresponding selected current Chapter 77 sections reviewed October 15, 2026; the civil definition bridges to 13-77-102 and 13-2-102 only. This locator bridge does not renew dates, validate current division rules or re-review criminal/principal assertions.",
+                    "id": "legion-rma-obligations",
+                    "regulation": "us-ut-oaip-rma-2026-001",
+                    "authority": "utah-oaip",
+                    "source_file": "data/examples/instruments/us-ut-oaip-rma-2026-001.md",
+                    "source_heading": "Obligations summary (Section 6 and Schedule A §17)",
+                    "obligation_qualification": "Legion section 6.E–F supplies Proposal- and Office-specific data-security requirements and general cybersecurity safeguards. The shared data-security identifier does not establish express incorporation of Utah Code section 63A-19-102 in this agreement. Legion section 6.D.1 permits scope-consistent publicity and limits implied endorsement unless approved in writing.",
                     "obligations": [
-                      "disclose-genai-on-request",
-                      "disclose-genai-high-risk-proactive",
-                      "ai-defense-elimination"
+                      "rma-monthly-report-to-oaip",
+                      "rma-end-of-term-report",
+                      "rma-data-security-63a-19-102",
+                      "rma-hold-harmless-state",
+                      "rma-no-advertising-reference",
+                      "ai-authorized-rx-renewal",
+                      "named-prescriber-enforcement-forborne",
+                      "telehealth-compliance-per-proposal"
                     ]
                   },
-                  "reason": "Bridge current citations while identifying historical enrolled numbering and preserving all unrelated predicates; source comparison and limits are recorded in ops/evidence/utah-codification-bridge-2026-10-15.md.",
+                  "reason": "Qualify the shared Legion privacy and commercial-publicity concepts to its actual agreement.",
                   "qualifications": {
-                    "scope": "Selected corresponding current-code sections only; unchanged historical claims keep prior review authority.",
-                    "exceptions": "No current-rule completeness, criminal-law acceptance, new enforcement/operative conclusion or human verification renewal; HB452/proposal scopes remain distinct.",
-                    "time": "Sources acquired2026-10-15; sections101-102 selectors effective2026-05-06; Division body effective2026-07-01, not future2027-01-01; historical originals and dates preserved."
+                    "scope": "Legion original terms §§6.D.1,6.E and 6.F compared.",
+                    "exceptions": "No written commencement date or status finding.",
+                    "time": "2026-11-24, selected source consistency. No human verification, waiver, extension, compliance or official status determination inferred."
                   },
                   "evidence": [
-                    "code",
-                    "remedies",
-                    "index",
-                    "division",
-                    "division_selector",
-                    "sb38_renumber",
-                    "sb38_references",
-                    "enrolled_request",
-                    "enrolled_civil"
-                  ]
-                },
-                "entry:hb452-mental-health-chatbot-stack": {
-                  "before_sha256": "f80fca441179c3ab9b59e973ab2855fe5d7fd796a96907f26033ba75bc23e9c5",
-                  "after_sha256": "d07ec388553139cf8d52342b5d0d2327d55eaadfc88b1caea45feb7b2eb2eb03",
-                  "candidate_content": {
-                    "id": "hb452-mental-health-chatbot-stack",
-                    "regulation": "us-ut-legislature-statute-2025-hb452",
-                    "authority": "utah-legislature",
-                    "source_file": "data/examples/instruments/us-ut-legislature-statute-2025-hb452.md",
-                    "source_heading": "Summary",
-                    "obligation_qualification": "The disclose-genai-on-first-session mapping is related, not equivalent. HB 452 section 13-72a-203(2) requires disclosure before access, at the start of an interaction after seven days without access, and whenever the user asks or prompts; the 30-minute re-display condition belongs to the unissued JIA proposal, not the corrected shared obligation or the statute. Section 13-77-103(1) is the separate SB 226 on-request rule (13-75-103(1) in the retained enrolled bill); this mapping does not establish equivalence among their scopes.",
-                    "obligations": [
-                      "disclose-genai-on-first-session",
-                      "chatbot-data-no-third-party-sharing",
-                      "chatbot-safety-policy-filing"
-                    ]
-                  },
-                  "reason": "Bridge current citations while identifying historical enrolled numbering and preserving all unrelated predicates; source comparison and limits are recorded in ops/evidence/utah-codification-bridge-2026-10-15.md.",
-                  "qualifications": {
-                    "scope": "Selected corresponding current-code sections only; unchanged historical claims keep prior review authority.",
-                    "exceptions": "No current-rule completeness, criminal-law acceptance, new enforcement/operative conclusion or human verification renewal; HB452/proposal scopes remain distinct.",
-                    "time": "Sources acquired2026-10-15; sections101-102 selectors effective2026-05-06; Division body effective2026-07-01, not future2027-01-01; historical originals and dates preserved."
-                  },
-                  "evidence": [
-                    "code",
-                    "remedies",
-                    "index",
-                    "division",
-                    "division_selector",
-                    "sb38_renumber",
-                    "sb38_references",
-                    "enrolled_request",
-                    "enrolled_civil"
+                    "legion-pdf-8a3ff4f3c132",
+                    "legion-pdf-c6ec823e9c3e",
+                    "legion-pdf-69b27fdc50b3"
                   ]
                 }
               }
@@ -2088,11 +2215,11 @@
           },
           "review": {
             "actor_type": "agent",
-            "actor": "Codex, PubLedge November 24 agent source-consistency review",
-            "reviewed_at": "2026-11-24T20:27:58.459Z",
+            "actor": "Codex, PubLedge source receipt reconciliation",
+            "reviewed_at": "2026-11-26T17:30:29.577Z",
             "decision": "source-consistency-reviewed",
-            "scope": "Changed units only. No change to last_verified or human approval; prior receipt scope, observations and limits remain in the embedded chain.",
-            "packet_sha256": "ac717b5c28163989b4dad6d143c806033e4ad9c75fbc34543e687edd1bd66402"
+            "scope": "Legion mapping qualification only. No change to human dates, confirmation of commencement or legal-effect determination.",
+            "packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496"
           },
           "unresolved": [
             "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
@@ -2168,15 +2295,15 @@
           },
           "units": {
             "entry:legion-rma-obligations": {
-              "before_sha256": "8d53ca4c492a4efbde8299ec0998d2b0966db016cf54e627ddca6fae7aa8e88b",
-              "after_sha256": "267dddca66a02aa93b13a50d56d9a58625960025eeea92911e9b38aa37f1af22",
+              "before_sha256": "267dddca66a02aa93b13a50d56d9a58625960025eeea92911e9b38aa37f1af22",
+              "after_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
               "candidate_content": {
                 "id": "legion-rma-obligations",
                 "regulation": "us-ut-oaip-rma-2026-001",
                 "authority": "utah-oaip",
                 "source_file": "data/examples/instruments/us-ut-oaip-rma-2026-001.md",
                 "source_heading": "Obligations summary (Section 6 and Schedule A §17)",
-                "obligation_qualification": "Legion section 6.E–F supplies Proposal- and Office-specific data-security requirements and general cybersecurity safeguards. The shared data-security identifier does not establish express incorporation of Utah Code section 63A-19-102 in this agreement. Legion section 6.D.1 permits scope-consistent publicity and limits implied endorsement unless approved in writing.",
+                "obligation_qualification": "Legion §§6.E–F set Proposal, Office, and cybersecurity safeguards without expressly incorporating Utah Code §63A-19-102. Section 6.D.1 permits scope-consistent publicity and requires prior written Office approval for statements implying State or Office endorsement.",
                 "obligations": [
                   "rma-monthly-report-to-oaip",
                   "rma-end-of-term-report",
@@ -2188,16 +2315,19 @@
                   "telehealth-compliance-per-proposal"
                 ]
               },
-              "reason": "Qualify the shared Legion privacy and commercial-publicity concepts to its actual agreement.",
+              "reason": "Clarify which security and publicity terms the shared concepts describe for Legion; scope the commencement caveat to this mapping.",
               "qualifications": {
                 "scope": "Legion original terms §§6.D.1,6.E and 6.F compared.",
                 "exceptions": "No written commencement date or status finding.",
-                "time": "2026-11-24, selected source consistency. No human verification, waiver, extension, compliance or official status determination inferred."
+                "time": "Retained November 24 evidence compared on November 26; no new current-status or human verification claim."
               },
               "evidence": [
                 "legion-pdf-8a3ff4f3c132",
                 "legion-pdf-c6ec823e9c3e",
                 "legion-pdf-69b27fdc50b3"
+              ],
+              "unresolved": [
+                "No written commencement date or status finding."
               ]
             }
           }
@@ -2205,11 +2335,11 @@
       },
       "review": {
         "actor_type": "agent",
-        "actor": "Codex, PubLedge source receipt reconciliation",
-        "reviewed_at": "2026-11-26T17:30:29.577Z",
+        "actor": "Codex",
+        "reviewed_at": "2026-12-29T22:20:17.724Z",
         "decision": "source-consistency-reviewed",
-        "scope": "Legion mapping qualification only. No change to human dates, confirmation of commencement or legal-effect determination.",
-        "packet_sha256": "cc34404c9036e5987c599f22264bab9fa6c16a2b9f33883e0b898333adbfc496"
+        "scope": "Retire only the three example mappings listed in the owner decision. No legal finding, review renewal or successor.",
+        "packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055"
       },
       "unresolved": [
         "The PubLedge JIA and its 30-minute re-display term remain an unpublished draft and are not statutory terms.",
@@ -2222,102 +2352,71 @@
         "Prior unresolved strings are retained verbatim as dated historical review evidence. This packet addresses only selected Chapter77 and Division13-2-102 locator coverage; it does not establish the full renumbering history, current division rules, complete incorporated-definition or later-amendment coverage, bill status/votes, annual reports, criminal/principal/foreseeability/third-party assertions, or human legal acceptance."
       ],
       "evidence": {
-        "legion-pdf-8a3ff4f3c132": {
-          "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
-          "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+        "retirement": {
+          "snapshot_path": "data/admission/sources/publedge-catalog/retirements-2026-12-29.json",
+          "snapshot_sha256": "e3415407c3f366552c940b50289085f3e9432562f8bb91e71207f8506b709eeb",
           "original": {
-            "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
-            "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+            "path": "data/admission/sources/publedge-catalog/retirements-2026-12-29.json",
+            "sha256": "e3415407c3f366552c940b50289085f3e9432562f8bb91e71207f8506b709eeb"
           },
-          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
-          "document_title": "Legion Health regulatory mitigation agreement",
-          "document_id": "Legion Health regulatory mitigation agreement",
-          "issuing_body": "Utah Office of Artificial Intelligence Policy",
-          "document_type": "signed agreement",
-          "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
           "acquisition": "retained_snapshot",
+          "official_url": "https://github.com/snapsynapse/publedge/blob/main/data/admission/sources/publedge-catalog/retirements-2026-12-29.json",
+          "document_id": "publedge-retirement-2026-12-29",
+          "document_title": "PubLedge example retirement inventory",
+          "issuing_body": "PubLedge",
+          "document_type": "catalog decision",
+          "version": "2026-12-29",
+          "locator": "reason and former identifiers",
+          "excerpt": "Three demonstration examples retired from the catalog by owner decision. No replacement. This is an editorial change only.",
           "identity_excerpts": [
-            "LEGION HEALTH"
-          ],
-          "locator": "6.E.1–2",
-          "excerpt": "1. Participant shall comply with all privacy and safe data usage requirements as set forth\nin the Proposal and as stipulated by the Office. Participant shall not use any information,\ntechnology, or advantage gained from this Agreement in a manner that is illegal,\nunethical, or contrary to public interest, including, selling user data or information, or\nusing user data or information for advertising.\n=== page 04\n2. For the avoidance of doubt, no data protection or privacy law or regulation, whether by\nstatute or common law, is waived or modified by the terms of this agreement."
-        },
-        "legion-pdf-c6ec823e9c3e": {
-          "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
-          "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
-          "original": {
-            "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
-            "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
-          },
-          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
-          "document_title": "Legion Health regulatory mitigation agreement",
-          "document_id": "Legion Health regulatory mitigation agreement",
-          "issuing_body": "Utah Office of Artificial Intelligence Policy",
-          "document_type": "signed agreement",
-          "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
-          "acquisition": "retained_snapshot",
-          "identity_excerpts": [
-            "LEGION HEALTH"
-          ],
-          "locator": "6.F",
-          "excerpt": "Participant shall implement reasonable protections against data leaks to minimize the risk of\nbreach of confidential information in accordance with the data security and privacy protection\nprotocols described in Participant’s Proposal and with general cybersecurity best practices. These\nprotections include:\n\n1. Keeping data system testing environments separate from production environments;"
-        },
-        "legion-pdf-69b27fdc50b3": {
-          "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
-          "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
-          "original": {
-            "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
-            "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
-          },
-          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
-          "document_title": "Legion Health regulatory mitigation agreement",
-          "document_id": "Legion Health regulatory mitigation agreement",
-          "issuing_body": "Utah Office of Artificial Intelligence Policy",
-          "document_type": "signed agreement",
-          "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
-          "acquisition": "retained_snapshot",
-          "identity_excerpts": [
-            "LEGION HEALTH"
-          ],
-          "locator": "6.D.1",
-          "excerpt": "1. Participant may make public statements or engage in related publicity consistent with\nscope and purpose of this Agreement, except that Participant shall not include any\nstatement in advertising, media or promotional materials that implies or could reasonably\nbe construed as the Office or State of Utah’s endorsement of Participant or Participant’s\ntechnology, unless the Office provides prior written approval."
+            "ec3d9dcaae957ccbf86bed02ad3cfec094837cdf",
+            "https://publedge.org/term/irs-plr-202506001-incentive-fee.json",
+            "https://publedge.org/term/irs-tege-2026-001-501c3-adverse.json",
+            "https://publedge.org/term/sec-corpfin-nal-2025-001-rule-506c.json"
+          ]
         }
       },
       "units": {
-        "entry:legion-rma-obligations": {
-          "before_sha256": "267dddca66a02aa93b13a50d56d9a58625960025eeea92911e9b38aa37f1af22",
-          "after_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
-          "candidate_content": {
-            "id": "legion-rma-obligations",
-            "regulation": "us-ut-oaip-rma-2026-001",
-            "authority": "utah-oaip",
-            "source_file": "data/examples/instruments/us-ut-oaip-rma-2026-001.md",
-            "source_heading": "Obligations summary (Section 6 and Schedule A §17)",
-            "obligation_qualification": "Legion §§6.E–F set Proposal, Office, and cybersecurity safeguards without expressly incorporating Utah Code §63A-19-102. Section 6.D.1 permits scope-consistent publicity and requires prior written Office approval for statements implying State or Office endorsement.",
-            "obligations": [
-              "rma-monthly-report-to-oaip",
-              "rma-end-of-term-report",
-              "rma-data-security-63a-19-102",
-              "rma-hold-harmless-state",
-              "rma-no-advertising-reference",
-              "ai-authorized-rx-renewal",
-              "named-prescriber-enforcement-forborne",
-              "telehealth-compliance-per-proposal"
-            ]
-          },
-          "reason": "Clarify which security and publicity terms the shared concepts describe for Legion; scope the commencement caveat to this mapping.",
+        "entry:irs-plr-202506001-incentive-fee": {
+          "before_sha256": "c2145852b85e818957983272334c5f4d57d23b7aecb92fa4ab317cb205d88489",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "Retire mapping with its demonstration instrument.",
           "qualifications": {
-            "scope": "Legion original terms §§6.D.1,6.E and 6.F compared.",
-            "exceptions": "No written commencement date or status finding.",
-            "time": "Retained November 24 evidence compared on November 26; no new current-status or human verification claim."
+            "scope": "Only entry:irs-plr-202506001-incentive-fee",
+            "exceptions": "No successor or change to other mapping entries.",
+            "time": "Editorial retirement on 2026-12-29. No legal date asserted."
           },
           "evidence": [
-            "legion-pdf-8a3ff4f3c132",
-            "legion-pdf-c6ec823e9c3e",
-            "legion-pdf-69b27fdc50b3"
-          ],
-          "unresolved": [
-            "No written commencement date or status finding."
+            "retirement"
+          ]
+        },
+        "entry:irs-tege-2026-001-501c3-adverse": {
+          "before_sha256": "baba5d8ce4007aca04c51194d650f7639c767679b1e300d0f35b9ce0f8cb88bc",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "Retire mapping with its demonstration instrument.",
+          "qualifications": {
+            "scope": "Only entry:irs-tege-2026-001-501c3-adverse",
+            "exceptions": "No successor or change to other mapping entries.",
+            "time": "Editorial retirement on 2026-12-29. No legal date asserted."
+          },
+          "evidence": [
+            "retirement"
+          ]
+        },
+        "entry:sec-corpfin-nal-2025-001-rule-506c": {
+          "before_sha256": "9c7546b5135751e232852b0e9fcdf18e02973c38dd7c819d999b897a259e32e4",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "Retire mapping with its demonstration instrument.",
+          "qualifications": {
+            "scope": "Only entry:sec-corpfin-nal-2025-001-rule-506c",
+            "exceptions": "No successor or change to other mapping entries.",
+            "time": "Editorial retirement on 2026-12-29. No legal date asserted."
+          },
+          "evidence": [
+            "retirement"
           ]
         }
       }

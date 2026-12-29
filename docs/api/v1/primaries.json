@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated": "2026-11-25T00:00:00.000Z",
-    "count": 35
+    "generated": "2026-12-29T00:00:00.000Z",
+    "count": 32
   },
   "items": [
     {
@@ -166,20 +166,6 @@
       "lifecycle_status": "superseded"
     },
     {
-      "id": "irs-501c3-dual-test-failure",
-      "name": "§501(c)(3) Exemption Denied — Organizational And Operational Test Failure",
-      "group": "restriction",
-      "status": "draft",
-      "lifecycle_status": "operative"
-    },
-    {
-      "id": "irs-incentive-fee-not-net-profits-share",
-      "name": "Incentive-Fee Management Contract Not A Share Of Net Profits",
-      "group": "permission",
-      "status": "draft",
-      "lifecycle_status": "operative"
-    },
-    {
       "id": "learning-lab-agreement-participation",
       "name": "Learning Lab Agreement — Eligibility and Participation",
       "group": "permission",
@@ -232,13 +218,6 @@
       "id": "rma-no-advertising-reference",
       "name": "RMA — No Advertising Reference To Agreement",
       "group": "restriction",
-      "status": "draft",
-      "lifecycle_status": "operative"
-    },
-    {
-      "id": "sec-reg-d-506c-verification-safe-harbor",
-      "name": "Rule 506(c) Verification Via High-Minimum + Representation",
-      "group": "permission",
       "status": "draft",
       "lifecycle_status": "operative"
     },

@@ -144,7 +144,7 @@
             "string",
             "null"
           ],
-          "description": "Authority slug (e.g. utah-oaip, cfpb, irs-chief-counsel)."
+          "description": "Authority slug (e.g. utah-oaip, cfpb, cftc-dsio)."
         },
         "url": {
           "type": [

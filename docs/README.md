@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/snapsynapse/publedge/actions/workflows/build.yml/badge.svg)](https://github.com/snapsynapse/publedge/actions/workflows/build.yml)
 [![Spec](https://img.shields.io/badge/spec-v0.2.0-blue)](PROTOCOL.md)
-[![Registry](https://img.shields.io/badge/registry-18%20instruments%20%C2%B7%2035%20obligations%20%C2%B7%208%20authorities-informational)](data/examples/instruments/)
+[![Registry](https://img.shields.io/badge/registry-15%20instruments%20%C2%B7%2032%20obligations%20%C2%B7%205%20authorities-informational)](data/examples/instruments/)
 [![Content license: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey)](LICENSE-CC-BY-4.0)
 [![Code license: Apache 2.0](https://img.shields.io/badge/code-Apache%202.0-lightgrey)](LICENSE-APACHE)
 [![Bound to gist](https://img.shields.io/badge/ontology-gist-green)](https://semanticarts.com/gist/)
@@ -36,12 +36,14 @@ PubLedge is one component of the PAICE legal graph (with EveryAILaw, AI Incident
 Three things in one place:
 
 1. **The protocol** — the [PROTOCOL.md](PROTOCOL.md) specification and the [PRIOR-ART.md](PRIOR-ART.md) survey that motivates it.
-2. **Utah-shaped reference content** — 5 JIA/RMA templates anchored to Utah's AI Policy Act (Utah Code §13-72a) and GenAI safe-harbor (§13-75-104), plus 18 demonstration instruments under `data/examples/instruments/` spanning 8 authorities (Utah OAIP, Utah Legislature, Colorado Legislature, SEC, CFPB, IRS Chief Counsel, IRS TEGE, CFTC) and 7 instrument types (JIA, RMA, no-action letter, advisory opinion, private letter ruling, interpretive letter, statute). 35 first-class obligation records under `data/examples/obligations/` are mapped to the instruments via `data/examples/mapping/index.yml`; legal lifecycle is tracked separately from editorial maturity.
+2. **Utah-shaped reference content** — 5 JIA/RMA templates anchored to Utah's AI Policy Act (Utah Code §13-72a) and GenAI safe-harbor (§13-75-104), plus 15 demonstration instruments under `data/examples/instruments/` spanning 5 authorities (Utah OAIP, Utah Legislature, Colorado Legislature, CFPB, CFTC) and 5 instrument types (JIA, RMA, advisory opinion, interpretive letter, statute). 32 first-class obligation records under `data/examples/obligations/` are mapped to the instruments via `data/examples/mapping/index.yml`; legal lifecycle is tracked separately from editorial maturity.
 3. **The published site** — rendered HTML under `docs/`, served by GitHub Pages from `main /docs`. Regenerate with `node scripts/build.js && node scripts/build-extras.js` before committing; CI fails if `docs/` drifts from sources.
 
 ## Maintenance scope
 
-The five federal demonstration remaps and their exclusively dependent obligations and authorities are frozen schema fixtures, published for structural illustration and not reviewed for currentness. Their recorded human dates stay unchanged; [INTENT.md](INTENT.md) owns scope and `project.yml` names the exact fixture IDs.
+The December 29, 2026 catalog update retired three demonstration examples. Their 15 Obligation-First identifiers return [retirement notices](https://publedge.org/api/v1/of/tombstones.json) with no replacement. Historical releases and previously published packages retain their original contents.
+
+The two remaining federal demonstration remaps (CFPB and CFTC) and their exclusively dependent obligations and authorities are frozen schema fixtures, published for structural illustration and not reviewed for currentness. Their recorded human dates stay unchanged; [INTENT.md](INTENT.md) owns scope and `project.yml` names the exact fixture IDs.
 
 Weekly checks flag overdue records and temporal inconsistencies for human review. A separate manual pilot observes three selected official sources and retains inaccessible sources and unresolved findings. It does not renew verification dates, legal statuses, or the wider corpus. Independent missing-run monitoring and recovery email acceptance remain open. See [the maintenance pilot](ops/MAINTENANCE-PILOT.md) for dated evidence and review boundaries.
 
@@ -99,14 +101,14 @@ CI runs all of the above, plus a pa11y-ci WCAG 2.1 AA pass across every URL in t
 
 Choose the surface that matches the job:
 
-1. Browse the [instrument registry](https://publedge.org/instruments.html) or open a canonical record such as the [SEC CorpFin no-action letter](https://publedge.org/us/federal/sec-corpfin/nal/2025-001/).
+1. Browse the [instrument registry](https://publedge.org/instruments.html) or open a canonical record such as the [CFPB advisory opinion](https://publedge.org/us/federal/cfpb/ao/2022-001/).
 2. Query an index without scraping HTML:
 ```bash
 curl -sS https://publedge.org/api/v1/containers.json | jq '.[0]'
 ```
 3. Fetch a record-shaped JSON representation by appending `record.json` to its canonical record URL:
 ```bash
-curl -sS https://publedge.org/us/federal/sec-corpfin/nal/2025-001/record.json | jq '.id, .status'
+curl -sS https://publedge.org/us/federal/cfpb/ao/2022-001/record.json | jq '.id, .status'
 ```
 4. Check the [publication state](https://publedge.org/design/publication-state.json) for a provider-verified npm version, then add that package version to any stdio-capable client. The example below is for this package version:
 ```json
@@ -133,7 +135,7 @@ Canonical markdown under `data/examples/` is the maintained source. Published HT
 | `DEFINITIONS.md` | Canonical vocabulary (status values, instrument types, obligation kinds) |
 | `MANIFEST.yaml` | SHA-256 hashes for every canonical file |
 | `_templates/jia/`, `_templates/rma/` | Fill-in templates with `{{variable}}` placeholders |
-| `data/examples/instruments/` | 18 demonstration instruments; filename = stable id (e.g. `us-ut-oaip-rma-2025-001.md`) |
+| `data/examples/instruments/` | 15 demonstration instruments; filename = stable id (e.g. `us-ut-oaip-rma-2025-001.md`) |
 | `data/examples/authorities/` | Authority records for each issuing body |
 | `data/examples/obligations/` | Obligation definitions linked from instruments |
 | `data/examples/mapping/` | Obligation-to-statute mapping index |
@@ -191,7 +193,7 @@ See [LICENSE](LICENSE) for the split. Vendored snapshots retain their upstream l
 | JSON Schemas + JSON-LD context (`schema/json/`) | done |
 | Unified site generator (`build.js` + `build-extras.js`) | done |
 | Frontmatter spec v0.2 | done |
-| 9 federal + Utah demonstration remaps | done |
+| Federal and Utah demonstration remaps | done |
 | 4 Utah statutes as first-class instrument records | done |
 | Canonical URL architecture (`/{country}/{jurisdiction}/{authority}/{type}/{YYYY-NNN}/`) | done |
 | `record.json` per instrument (Schema.org LegalDocument JSON-LD) | done |
@@ -199,7 +201,7 @@ See [LICENSE](LICENSE) for the split. Vendored snapshots retain their upstream l
 | Status vocabulary (9 values) + `DEFINITIONS.md` + `/definitions/` page | done |
 | `publedge-source-ingest` skill for authored ingestion | done |
 | Disclaimer & Source Policy at `/reference/disclaimer/` | done |
-| Obligations + mapping curation pass (35 obligations, 16 mappings) | done |
+| Obligations + mapping curation pass (32 obligations, 13 mappings) | done |
 | JSON-LD on top-level pages (home @graph, ItemList indexes, DefinedTermSet, Dataset) | done |
 | Split sitemap index + 7 section sitemaps | done |
 | JSON Feed 1.1 + Atom 1.0 feeds alongside RSS | done |

@@ -80,7 +80,7 @@ if (index) {
                 failures.push(`flat record differs from aggregate record: ${path.relative(DOCS_DIR, flatFile)}`);
             }
 
-            const companionDir = companionDirs[kind];
+            const companionDir = kind === 'tombstones' ? new URL(record['@id']).pathname.split('/')[1] : companionDirs[kind];
             if (companionDir) {
                 const companionFile = path.join(DOCS_DIR, companionDir, `${localId(record)}.json`);
                 const companionRecord = requireJson(companionFile, `companion record for ${localId(record)}`);

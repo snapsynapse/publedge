@@ -62,7 +62,9 @@ test('SB226 generated disclosures carry exact reviewed bridge inputs without pro
 
 test('every OF record declares exact native evidence inputs and explicit review uncertainty', () => {
     assert.equal(records.length, 130);
+    assert.equal(records.filter(r => r['@type'] !== 'of:Tombstone').length, 115);
     for (const record of records) {
+        if (record['@type'] === 'of:Tombstone') continue;
         assert.equal(record.projection_basis, 'native-record-projection', record['@id']);
         assert.ok(['legacy-unreviewed', 'source-consistency-reviewed-changes'].includes(record.admission_status), record['@id']);
         assert.ok(Object.hasOwn(record, 'source_review_conflicts'), record['@id']);
@@ -143,7 +145,7 @@ test('Legion mapping qualifications stay local to its entry', () => {
     const receipt = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/admission/receipts.json'))).records[mappingFile];
     const specificLimit = 'No written commencement date or status finding.';
     assert.deepEqual(receipt.unresolved, receipt.supersedes.receipt.unresolved);
-    assert.equal(receipt.units['entry:legion-rma-obligations'].qualifications.exceptions, specificLimit);
+    assert.equal(admission.effectiveUnitReviews(receipt)['entry:legion-rma-obligations'].review.qualifications.exceptions, specificLimit);
 
     const firstSession = 'utah-mental-health-chatbot-disclosure-2026q2-first-session';
     for (const url of [
@@ -165,7 +167,7 @@ test('all Legion projections preserve the instrument limits and exclude unrelate
     assert.ok(instrumentLimits.some(limit => limit.includes('UAC R156-1')));
     const draftLimit = receipts['data/examples/mapping/index.yml'].unresolved.find(limit => limit.includes('30-minute re-display'));
     assert.ok(draftLimit);
-    const legion = records.filter(record => record['pub:evidence_inputs'].some(input =>
+    const legion = records.filter(record => record['@type'] !== 'of:Tombstone' && record['pub:evidence_inputs'].some(input =>
         input.canonical_unit === 'entry:legion-rma-obligations'
     ));
     assert.equal(legion.length, 9);
@@ -196,6 +198,7 @@ test('projection and evidence fields use explicit, scoped adopter predicates', (
     };
     assert.ok(records.length);
     for (const record of records) {
+        if (record['@type'] === 'of:Tombstone') continue;
         const [, context] = record['@context'];
         assert.equal(context.pub, vocab);
         assert.equal(context.admission_status, 'pub:admissionStatus');
@@ -257,7 +260,7 @@ test('development fixture pins every exclusion and leaves the published profile 
     assert.equal(holds.length, candidate.exclusions);
     assert.equal(new Set(holds.map(h => h.subject + '#' + h.predicate)).size, holds.length);
     assert.equal(holds.filter(h => h.reason === 'operator-evidence' && h.predicate === '@type').length, 6);
-    assert.equal(holds.filter(h => h.reason === 'legacy-source').length, 7);
+    assert.equal(holds.length, 6);
 
     const api = 'docs/api/v1/of/';
     const bundles = Object.entries(readJson(api + 'index.json').files)
@@ -277,4 +280,31 @@ test('development fixture pins every exclusion and leaves the published profile 
             : record[predicate];
         assert.deepEqual(actual, object, subject + ' ' + predicate);
     }
+});
+
+test('retired examples resolve as exact notices without claims, dates or successors', () => {
+    const plan = require('../data/admission/sources/publedge-catalog/retirements-2026-12-29.json');
+    const prior = require('./fixtures/of-identifier-continuity.json').identifiers;
+    const ids = Object.keys(plan.identifiers);
+    assert.equal(ids.length, 15);
+    const notices = require('../docs/api/v1/of/tombstones.json').tombstones;
+    assert.deepEqual(notices.map(r => r['@id']).sort(), ids.sort());
+    for (const r of notices) {
+        const id = r['@id'];
+        const former = prior.find(b => b.id === id);
+        assert.equal(former.state, 'active');
+        assert.equal(former.type, plan.identifiers[id]);
+        assert.deepEqual(r, {
+            '@context': ['https://obligationfirst.org/v1/context.jsonld', {pub:'https://publedge.org/vocab/'}],
+            '@id': id, '@type': 'of:Tombstone', 'pub:id': path.basename(id, '.json'),
+            former_type: former.type, deprecated: true,
+            notes: 'Example retired from PubLedge on 2026-12-29. No replacement.'
+        });
+        assert.deepEqual(byId.get(id), r);
+        assert.deepEqual(JSON.parse(fs.readFileSync(path.join(ROOT, 'docs', new URL(id).pathname))), r);
+    }
+    for (const r of records.filter(r => r['@type'] !== 'of:Tombstone')) {
+        assert.ok(!ids.some(id => JSON.stringify(r).includes(id)), r['@id']);
+    }
+    for (const file of Object.keys(plan.files)) assert.ok(!fs.existsSync(path.join(ROOT, file)), file);
 });

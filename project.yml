@@ -238,21 +238,12 @@ verification:
   frozen_fixture_instruments:
     - us-cfpb-ao-2022-001
     - us-cftc-dsio-il-2017-001
-    - us-irs-chief-counsel-plr-2025-001
-    - us-irs-tege-plr-2026-001
-    - us-sec-corpfin-nal-2025-001
   frozen_fixture_obligations:
     - cfpb-pay-to-pay-fee-prohibited
     - cftc-unbundled-fee-not-cta-trigger
-    - irs-incentive-fee-not-net-profits-share
-    - irs-501c3-dual-test-failure
-    - sec-reg-d-506c-verification-safe-harbor
   frozen_fixture_authorities:
     - cfpb
     - cftc-dsio
-    - irs-chief-counsel
-    - irs-tege
-    - sec-corpfin
 
 # ---------------------------------------------------------------------------
 # Ontology framework — semantic layer binding PubLedge entities to gist

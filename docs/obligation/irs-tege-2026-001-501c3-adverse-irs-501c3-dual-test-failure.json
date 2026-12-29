@@ -2,102 +2,13 @@
   "@context": [
     "https://obligationfirst.org/v1/context.jsonld",
     {
-      "pub": "https://publedge.org/vocab/",
-      "admission_status": "pub:admissionStatus",
-      "projection_basis": "pub:projectionBasis",
-      "source_review_conflicts": "pub:sourceReviewConflicts",
-      "pub:evidence_inputs": {
-        "@id": "https://publedge.org/vocab/evidence_inputs",
-        "@context": {
-          "admission_status": "pub:inputAdmissionStatus",
-          "canonical_sha256": "pub:canonicalSha256",
-          "canonical_unit": "pub:canonicalUnit",
-          "native_file_sha256": "pub:nativeFileSha256",
-          "native_path": "pub:nativePath",
-          "retained_primary_sha256": "pub:retainedPrimarySha256",
-          "review_packet_sha256": "pub:reviewPacketSha256",
-          "unresolved": "pub:unresolved",
-          "unresolved_review_state": "pub:unresolvedReviewState"
-        }
-      }
+      "pub": "https://publedge.org/vocab/"
     }
   ],
-  "@type": "of:Restriction",
   "@id": "https://publedge.org/obligation/irs-tege-2026-001-501c3-adverse-irs-501c3-dual-test-failure.json",
+  "@type": "of:Tombstone",
   "pub:id": "irs-tege-2026-001-501c3-adverse-irs-501c3-dual-test-failure",
-  "title": "§501(c)(3) Exemption Denied — Organizational And Operational Test Failure",
-  "content": "An organization fails §501(c)(3) exemption where its Articles of Incorporation neither limit purposes to exempt activities nor dedicate assets to exempt purposes on dissolution, and where a substantial portion of its activities consists of unrestricted commercial leasing coupled with fundraising that benefits a for-profit entity controlled by one of its own Directors. Bylaws containing the required provisions do not cure deficient Articles; a single substantial non-exempt purpose is disqualifying regardless of any exempt purposes present.",
-  "created_by": [
-    "https://publedge.org/term/irs-tege-2026-001-501c3-adverse.json"
-  ],
-  "lifecycle_status": "unknown",
-  "operative_status": "unknown",
-  "enforcement_status": "unknown",
-  "jurisdiction": {
-    "@type": "of:Jurisdiction",
-    "territorial_scope": [
-      "us"
-    ]
-  },
-  "source": "https://irs.gov/pub/irs-wd/202614036.pdf",
-  "source_locator": "Holding",
-  "source_citation": "IRS Written Determinations, PLR 202614036 (Jan. 12, 2026; released Apr. 3, 2026)",
-  "evidence_type": "legacy-unreviewed-source-reference",
-  "verified": "2026-04-21",
-  "asserted_by_adopter": "https://publedge.org/",
-  "pub:primary_id": "irs-501c3-dual-test-failure",
-  "pub:group": "restriction",
-  "pub:status": "draft",
-  "pub:lifecycle_status": "operative",
-  "pub:search_terms": [
-    "501c3",
-    "organizational test",
-    "operational test",
-    "private inurement",
-    "commercial leasing",
-    "adverse determination"
-  ],
-  "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed",
-  "source_review_conflicts": null,
-  "pub:source_review_unresolved": null,
-  "pub:source_review_state": "unknown",
-  "pub:evidence_inputs": [
-    {
-      "kind": "instrument",
-      "native_path": "data/examples/instruments/us-irs-tege-plr-2026-001.md",
-      "native_file_sha256": "69ec685c082f53120e5efa8614086b800ecc48be8cbb5a4cd4560390ac95823d",
-      "canonical_unit": null,
-      "canonical_sha256": "97f54e8f04e6fb31afb5bb4dedd076faef354f05f901becdef419bd4fa7c5b9e",
-      "admission_status": "legacy-unreviewed",
-      "review_packet_sha256": null,
-      "retained_primary_sha256": null,
-      "unresolved_review_state": "unknown",
-      "unresolved": null
-    },
-    {
-      "kind": "mapping-entry",
-      "native_path": "data/examples/mapping/index.yml",
-      "native_file_sha256": "0d2f48f2501067771f86556c779dbeaa433bc4d53741f50811185c49f8597d7f",
-      "canonical_unit": "entry:irs-tege-2026-001-501c3-adverse",
-      "canonical_sha256": "baba5d8ce4007aca04c51194d650f7639c767679b1e300d0f35b9ce0f8cb88bc",
-      "admission_status": "legacy-unreviewed",
-      "review_packet_sha256": null,
-      "retained_primary_sha256": null,
-      "unresolved_review_state": "unknown",
-      "unresolved": null
-    },
-    {
-      "kind": "obligation-definition",
-      "native_path": "data/examples/obligations/irs-501c3-dual-test-failure.md",
-      "native_file_sha256": "5ce0eca27a7e1667dd20127a3d44b16c2eee2e9743c0040ca12200dd9c12eb58",
-      "canonical_unit": null,
-      "canonical_sha256": "46dc5e0c5791926f1a59a52db356ecc77bd8157dd925c605af8dd4f605de2867",
-      "admission_status": "legacy-unreviewed",
-      "review_packet_sha256": null,
-      "retained_primary_sha256": null,
-      "unresolved_review_state": "unknown",
-      "unresolved": null
-    }
-  ]
+  "former_type": "of:Restriction",
+  "deprecated": true,
+  "notes": "Example retired from PubLedge on 2026-12-29. No replacement."
 }

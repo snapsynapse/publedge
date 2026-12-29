@@ -18,7 +18,7 @@ It also checks the frozen-fixture declarations: ids must exist, frozen instrumen
 `node scripts/validate.js` checks additional cross-references and selected frontmatter rules. JSON Schema evals and admission checks are separate parts of canonical CI; passing `verify.js` alone is not equivalent to passing them.
 ## Recording a review date
 Update `last_verified` only after actual source review, retaining the evidence and unresolved limits required by the repository's source-admission process. Do not change a date merely to clear a warning. A review of one source or unit does not renew the whole record or corpus; unresolved questions remain explicit.
-The five federal demonstration remaps and the obligations and authorities reachable only from them are frozen schema fixtures. Keep their recorded dates; do not renew them or perform official-source access work for them under routine currentness maintenance. [INTENT.md](INTENT.md) owns this scope, and `project.yml` names the exact frozen ids.
+The two remaining federal demonstration remaps (CFPB and CFTC) and the obligations and authorities reachable only from them are frozen schema fixtures. Keep their recorded dates; do not renew them or perform official-source access work for them under routine currentness maintenance. [INTENT.md](INTENT.md) owns this scope, and `project.yml` names the exact frozen ids.
 See [ops/MAINTENANCE-PILOT.md](ops/MAINTENANCE-PILOT.md) for the bounded source-observation procedure. An observation does not itself renew verification dates or legal statuses.
 ## Configuring review cadence
 The current `verification` cadence keys in `project.yml` are shown below. This is a configuration excerpt, not a replacement for the full verification block and its allowlists.
