@@ -15,4 +15,9 @@ if (!obligationFirstDir) {
 const args = [path.join(obligationFirstDir, checker), '--records', path.join(root, 'docs', 'api', 'v1', 'of', 'records'), '--baseline', path.join(root, 'tests', 'fixtures', 'of-identifier-continuity.json')];
 if (process.argv.includes('--write-baseline')) args.push('--write-baseline', '--adopter', 'https://publedge.org/', '--release', `v${require('../package.json').version}`);
 const result = spawnSync(process.execPath, args, { cwd: root, stdio: 'inherit' });
-process.exit(result.status || 0);
+if (result.error || result.signal || !Number.isInteger(result.status)) {
+    const reason = result.error?.message || result.signal || 'missing exit status';
+    console.error('Obligation-First checker did not complete: ' + reason);
+    process.exit(1);
+}
+process.exit(result.status);

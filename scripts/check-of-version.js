@@ -56,4 +56,9 @@ const result = spawnSync(
     { cwd: ROOT, stdio: 'inherit' }
 );
 
-process.exit(result.status || 0);
+if (result.error || result.signal || !Number.isInteger(result.status)) {
+    const reason = result.error?.message || result.signal || 'missing exit status';
+    console.error('Obligation-First checker did not complete: ' + reason);
+    process.exit(1);
+}
+process.exit(result.status);
