@@ -1179,6 +1179,11 @@ files:
     hash: sha256:30c8e3ca09b5cf766055de66d0cf2e666ea919c51224795e40c632b80ea46e3d
     note: SB226 Summary successor embeds the human receipt and changes one unit
 
+  - path: ops/evidence/qualification-successors-2026-12-30.md
+    role: evidence
+    hash: sha256:31a0c6dfb8d83f32c16eee5a41c517a97796c75fb5dc4ac0e2fc6c2c77dd4cd9
+    note: Dated clarification of Utah bill history and SB 226 commencement
+
   - path: ops/evidence/oaip-coverage-review-2026-10-14.json
     role: evidence
     hash: sha256:74b73417feda7bb0fec090804015c90737cc817e6238e0f641190cad7747d56d
