@@ -573,7 +573,7 @@ files:
 
   - path: scripts/check-of-version.js
     role: tooling
-    hash: sha256:050ecafec52063c2aa7bf9995492f6d37a066cece15400b1b4586288a3d16a7d
+    hash: sha256:957a34d6a9868e2946de9adc2632dae2b32368dea7fb573aadfab6dd09f354cd
     note: scripts/check-of-version.js
 
   - path: scripts/check-of-fingerprint.js
@@ -583,7 +583,7 @@ files:
 
   - path: scripts/check-of-continuity.js
     role: tooling
-    hash: sha256:bbd6ceb009b0b11ede1509093292545877f071bc00f4267cabdc43231828cac1
+    hash: sha256:f537469d560992df2af97ecc8f9d9b901398497e0451b0c8dc1581e1764697f8
     note: scripts/check-of-continuity.js
 
   - path: scripts/eval-authority-response.js
@@ -808,7 +808,7 @@ files:
 
   - path: scripts/validate-obligation-first.js
     role: tooling
-    hash: sha256:25d2ad4345a43fe679302dfc6a5401a21cd74e8a15f42287b5c476f3d456a26c
+    hash: sha256:6ccec9295cdf27794563e7cad7aaa140faef5958c38a25221782618ef7d89f23
     note: scripts/validate-obligation-first.js
 
   - path: scripts/validate.js
@@ -823,7 +823,7 @@ files:
 
   - path: scripts/verify-ci.js
     role: tooling
-    hash: sha256:1e0a54cf33ec8534b0aab517345dfbac14c42b37dcf1b53ac1f025e010fb312d
+    hash: sha256:a7ddfc089f40202edafd01ee088f52d230bb194cad4e1f8b9121c60497c46b43
     note: scripts/verify-ci.js
 
   - path: AGENTS.md
@@ -1040,6 +1040,11 @@ files:
     role: code
     hash: sha256:8a15788c1fbdf938a1382f1eb3ca98f7cc9ddaec120b7e51bca8285e62579cb1
     note: Per-kind native evidence input and review-boundary regressions
+
+  - path: tests/of-wrapper-exit.test.js
+    role: code
+    hash: sha256:ddfdc8cd955f424ceba753844d360de4bb2903fcded6423acafeaf4aec0c2f18
+    note: Obligation-First checker exit and optional skip regressions
 
   - path: tests/colorado-order24.test.js
     role: code

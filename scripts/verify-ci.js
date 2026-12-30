@@ -23,6 +23,7 @@ const gates = [
     [npm, ['run', 'test:colorado-order24']],
     [npm, ['run', 'check:search']],
     [npm, ['run', 'eval:search-structured-data']],
+    ['node', ['--test', 'tests/of-wrapper-exit.test.js']],
     [npm, ['run', 'check:of']],
     [npm, ['run', 'validate:of']],
     [npm, ['run', 'check:of-continuity']],
