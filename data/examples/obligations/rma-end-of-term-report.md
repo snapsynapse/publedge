@@ -15,23 +15,19 @@ search_terms:
 
 ## Summary
 
-Within thirty days after the end date of an RMA, the participant must file a written report with OAIP summarizing the demonstration, any incidents of harm, any legal actions, and any complaints filed against the participant in connection with the mitigation period.
+ElizaChat, Dentacor, the initial Doctronic agreement and Legion each require the participant to submit a written report to the Office no later than 30 days after the agreement’s end date. The required overview and the scope of incident and complaint reporting vary by agreement.
 
 ## What Counts
 
-- Written report submitted within 30 days of termination or expiration
-- Overview of the demonstration and use of the mitigated AI technology
-- Enumeration of incidents of harm to users (if any)
-- Listing of legal actions filed against the participant stemming from the demonstration
-- Listing of user complaints received during the period
+- ElizaChat and Dentacor describe the demonstration and complaints filed as a result of it. ElizaChat specifies harm to users. Dentacor calls for any incidents of harm.
+- Doctronic and Legion describe deployment and users’ use of the AI technology, including harm to users and complaints filed as a result of that deployment and use.
+- All four include legal action filed against the participant as a result of the demonstration.
 
 ## What Does Not Count
 
-- Reports delivered past the 30-day deadline absent OAIP extension
-- Reports that substitute a final monthly report for the end-of-term report
-- Reports that omit legal action or complaint disclosures
+- A monthly report alone does not establish that the participant met the separate closeout requirements.
+- The clauses do not limit complaints to those filed by users or received during the demonstration.
 
 ## Statute Anchors
 
-- Utah Code §13-72-401(4) — RMA reporting requirements
-- Agreement-specific closeout reporting clause
+ElizaChat VI.I.4, Dentacor §6.G.3, Doctronic §6.H.3 and Legion §6.H.3.

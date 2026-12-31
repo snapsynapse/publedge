@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated": "2026-12-29T00:00:00.000Z",
-    "count": 15
+    "generated": "2026-12-30T00:00:00.000Z",
+    "count": 16
   },
   "items": [
     {
@@ -178,7 +178,7 @@
       "source": "demonstration-remap",
       "author_or_proponent": null,
       "intended_authority": null,
-      "status": "unresolved",
+      "status": "superseded",
       "editorial_status": "published",
       "effective": "2025-10-24",
       "provision_count": 0,
@@ -191,12 +191,24 @@
       "source": "demonstration-remap",
       "author_or_proponent": null,
       "intended_authority": null,
-      "status": "enacted",
+      "status": "enforcing",
       "editorial_status": "published",
       "effective": null,
       "provision_count": 0,
       "provision_count_scope": "Structured clause-level sections indexed; zero does not mean no obligations",
       "url": "https://publedge.org/us/utah/oaip/rma/2026-001/"
+    },
+    {
+      "id": "us-ut-oaip-rma-2026-002",
+      "name": "Utah OAIP × Doctronic Inc. — Prescription Refill Extension (2026)",
+      "source": "demonstration-remap",
+      "author_or_proponent": null,
+      "intended_authority": null,
+      "status": "enforcing",
+      "editorial_status": "draft",
+      "provision_count": 0,
+      "provision_count_scope": "Structured clause-level sections indexed; zero does not mean no obligations",
+      "url": "https://publedge.org/us/utah/oaip/rma/2026-002/"
     }
   ]
 }

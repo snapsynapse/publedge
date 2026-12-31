@@ -48,7 +48,7 @@ disclaimer: ""
 last_verified: 2026-07-25
 schema: https://publedge.org/schema/instrument.schema.json
 created: 2026-05-21
-modified: 2026-07-25
+modified: 2026-12-30
 ---
 
 ## Timeline
@@ -58,8 +58,10 @@ modified: 2026-07-25
 | Introduced | 2026-05-01 | Colorado General Assembly, All Versions |
 | Governor Signed | 2026-05-14 | Section 5 distinguishes enactment, provisions effective on passage, and the January 1, 2027 general commencement. |
 | Provisions effective on passage | 2026-05-14 | Section 5(2) includes the Attorney General rulemaking directives in §§6-1-1704(4) and 6-1-1705(3), the party-joinder provision in §6-1-1706(6), and the insurance commissioner’s authority to adopt or update insurer notice and disclosure rules under §10-3-1104.9(3)(e). It also includes act §§4–6. |
-| Implementing rules adopted | 2026-11-19 | The Colorado Secretary of State’s eDocket for 4 CCR 904-6 (tracking 2026-00360) lists November 19 as the adoption date and November 20 as the date an Attorney General opinion was requested. The November 24 docket observation supplies no effective date for the rules. |
+| Implementing rules adopted | 2026-11-19 | The Colorado Secretary of State’s eDocket for 4 CCR 904-6 (tracking 2026-00360) lists November 19 as the adoption date and November 20 as the date an Attorney General opinion was requested. The opinion is dated December 9. |
+| Rules published | 2026-12-25 | Colorado Register publication of 4 CCR 904-6. Rule 1.1 cites SB 26-189 for disclosure, consumer rights and implementation authority. |
 | Substantive duties effective | 2027-01-01 | Developer, deployer, consumer-rights, recordkeeping, and cure obligations apply to consequential decisions on or after this date |
+| Implementing rules effective | 2027-01-14 | Rule 1.3 adopts the Secretary of State’s published effective date. The statute retains its own commencement schedule. |
 | Cure-period sunset | 2030-01-01 | Repeal of §6-1-1706(3) takes effect. |
 
 ---
@@ -82,6 +84,9 @@ The duty of reasonable care, the developer/deployer impact-assessment regime, an
 > "Colorado SB 26-189 (2026) replaced the original AI Act, dropping the duty of reasonable care and impact-assessment regime and retaining a narrower transparency-plus-rights core enforced solely by the Attorney General through Colorado's deceptive-trade-practices statute."
 
 ### Sources
+
+- [Colorado Secretary of State, docket 2026-00360](https://coloradosos.gov/CCR/eDocketDetails.do?trackingNum=2026-00360)
+- [Adopted 4 CCR 904-6, Rules 1.1 and 1.3](https://coloradosos.gov/CCR/Upload/AGORequest/AdoptedRules02026-00360.docx)
 
 - [SB 26-189 Bill Text (leg.colorado.gov)](https://leg.colorado.gov/bills/sb26-189)
 - [EveryAILaw — Colorado SB 26-189](https://everyailaw.com/regulation/colorado-sb26-189/)

@@ -64,41 +64,45 @@
     "No retained source gives a Commencement Date or publishes the Section 2.B commencement notice; the register said the demonstration period had not started when retrieved 2026-09-24.",
     "The register lists malpractice insurance covering AI-related liability, but no insurance term appears in the retained signed agreement text.",
     "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained.",
+    "The December register supersedes the earlier not-started observation. The written commencement notice was not reviewed.",
     "No written commencement date or status finding.",
     "The Doctronic signed text cites 59-67-502 and 59-70a-503, which appear to be typographical errors for chapter 58 provisions; reproduced as written with [sic].",
-    "This agent review does not renew last_verified or authenticate human review."
+    "This agent review does not renew last_verified or authenticate human review.",
+    "Preserve printed Title 59 references without assuming corrected section numbers."
   ],
   "pub:source_review_state": "declared",
   "pub:evidence_inputs": [
     {
       "kind": "instrument",
       "native_path": "data/examples/instruments/us-ut-oaip-rma-2026-001.md",
-      "native_file_sha256": "3ebe2f0525a6e5fcf469b3f5c09afff35b357a3624445d3acd40065a91217788",
+      "native_file_sha256": "b60c490455b334ca267f2e7a14e26f121df861e7f147724bcf608049cfe7a8cb",
       "canonical_unit": null,
-      "canonical_sha256": "7c95e7f547b4cf0c4592491e74bef6c9c30e45b4a307dc03be5b4fd0cec0b3d0",
+      "canonical_sha256": "1394a78da93fb498423f0dcc13079e9e096f3dc6d7d88de56ce816a80089979b",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "96c3ecc5b7baa5e3e85256a2b6662f29042fc2a7267586bb883da0f69dfd37ea",
+      "review_packet_sha256": "2921992effeff7eb666d2fa551479feea5ce4c75c74f8c18fe03ace4f69bb3ca",
       "retained_primary_sha256": [
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
         "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
         "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
-        "c6ad09dd7b25a91cb3e141289850b8d46a63a0b7efe39f48d7ce1fa6572e890e"
+        "c6ad09dd7b25a91cb3e141289850b8d46a63a0b7efe39f48d7ce1fa6572e890e",
+        "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
         "No retained source gives a Commencement Date or publishes the Section 2.B commencement notice; the register said the demonstration period had not started when retrieved 2026-09-24.",
         "The register lists malpractice insurance covering AI-related liability, but no insurance term appears in the retained signed agreement text.",
-        "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained."
+        "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained.",
+        "The December register supersedes the earlier not-started observation. The written commencement notice was not reviewed."
       ]
     },
     {
       "kind": "mapping-entry",
       "native_path": "data/examples/mapping/index.yml",
-      "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+      "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
       "canonical_unit": "entry:legion-rma-obligations",
       "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
+      "review_packet_sha256": "26a6aae9a104e8b8761e752115fa7cd28638495871616af7c23b274e8bb27e59",
       "retained_primary_sha256": [
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
       ],
@@ -110,19 +114,21 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/named-prescriber-enforcement-forborne.md",
-      "native_file_sha256": "a387cda4d9c8ae0c04a890f5cb8f665334ded7bf384cdab2048006bcd0818164",
+      "native_file_sha256": "df1bde2aa129992169d7fb7a2e8e67f63df4a166ebb54f6ae9637a2be552a6b2",
       "canonical_unit": null,
-      "canonical_sha256": "7dc4b7ad687deab2b549477c9e6f9630e149d7276ad1b2a14e5792a23ad39a2e",
+      "canonical_sha256": "78dceeb49d667ff9918f5f350a9f6b3d6b1a05c3dfd3508fad4be7752e40ea8a",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "a0c3843be94bb884536528046719eb207d6b40ff0e8ab6bb43e4c49a484dbf75",
+      "review_packet_sha256": "5ced79b66cfb7982c3e131ff94aae55ca6b1c20971aad6c6bafc1408f07112e9",
       "retained_primary_sha256": [
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+        "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
         "The Doctronic signed text cites 59-67-502 and 59-70a-503, which appear to be typographical errors for chapter 58 provisions; reproduced as written with [sic].",
-        "This agent review does not renew last_verified or authenticate human review."
+        "This agent review does not renew last_verified or authenticate human review.",
+        "Preserve printed Title 59 references without assuming corrected section numbers."
       ]
     }
   ]

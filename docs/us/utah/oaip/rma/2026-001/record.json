@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "meta": {
     "canonical_url": "https://publedge.org/us/utah/oaip/rma/2026-001/",
-    "generated": "2026-12-29T00:00:00.000Z",
+    "generated": "2026-12-30T00:00:00.000Z",
     "schema": "https://publedge.org/schema/instrument.schema.json",
     "admission": {
       "status": "reviewed-changes",
@@ -32,6 +32,10 @@
     "issuance_event": "gist:Determination",
     "enacted": "2026-03-19",
     "effective": null,
+    "term_start": "2026-12-01",
+    "term_end": "2027-12-01",
+    "commencement_date_trigger": "Participant's written notice to OAIP that project is ready to proceed (Section 2.B)",
+    "operational_observation": "OAIP's Authorized AI Pilots page, retrieved December 30, 2026 (Mountain time), lists Legion Health as Active from December 1, 2026 to December 1, 2027. These dates come from the register. The separate §2.B notice was not reviewed.",
     "official_url": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
     "obligation_kind": [
       "permission",
@@ -94,7 +98,7 @@
       "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf"
     ],
     "terms": null,
-    "status": "enacted",
+    "status": "enforcing",
     "editorial_status": "published",
     "supersedes": null,
     "superseded_by": null,
@@ -132,7 +136,7 @@
       "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/"
     ],
     "dateCreated": "2026-04-19",
-    "dateModified": "2026-09-23",
+    "dateModified": "2026-12-30",
     "datePublished": "2026-03-19",
     "author": {
       "@type": "https://w3id.org/semanticarts/ns/ontology/gist/SubCountryGovernment",

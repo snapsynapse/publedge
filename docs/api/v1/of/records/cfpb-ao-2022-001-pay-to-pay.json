@@ -76,7 +76,7 @@
     {
       "kind": "mapping-entry",
       "native_path": "data/examples/mapping/index.yml",
-      "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+      "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
       "canonical_unit": "entry:cfpb-ao-2022-001-pay-to-pay",
       "canonical_sha256": "e20e0bcb6fa5c62776f77e650f41e715b8d0ce8458a1f56e75a3a91709f998e5",
       "admission_status": "legacy-unreviewed",

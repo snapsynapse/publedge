@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-29T00:00:00.000Z",
+    "generated": "2026-12-30T00:00:00.000Z",
     "count": 32
   },
   "items": [
@@ -83,7 +83,7 @@
     },
     {
       "id": "chatbot-safety-policy-filing",
-      "name": "Mental Health Chatbot — File 15-Element Safety Policy",
+      "name": "Mental Health Chatbot — Safety Policy Filing for the Affirmative Defense",
       "group": "requirement",
       "status": "draft",
       "lifecycle_status": "operative"

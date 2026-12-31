@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated": "2026-12-29T00:00:00.000Z",
-    "count": 1,
-    "today": "2026-12-29"
+    "generated": "2026-12-30T00:00:00.000Z",
+    "count": 3,
+    "today": "2026-12-30"
   },
   "items": [
     {
       "kind": "effective",
       "date": "2027-01-01",
-      "days_until": 3,
+      "days_until": 2,
       "record_id": "us-co-legislature-statute-2026-sb26-189",
       "title": "Colorado SB 26-189 (2026) — Automated Decision-Making Technology (ADMT) Act",
       "url": "https://publedge.org/us/colorado/legislature/statute/2026-001/",
@@ -19,6 +19,38 @@
       "author_or_proponent": null,
       "intended_authority": null,
       "status": "enacted",
+      "editorial_status": "published"
+    },
+    {
+      "kind": "term-end",
+      "date": "2027-10-25",
+      "days_until": 299,
+      "record_id": "us-ut-oaip-rma-2026-002",
+      "title": "Utah OAIP × Doctronic Inc. — Prescription Refill Extension (2026)",
+      "url": "https://publedge.org/us/utah/oaip/rma/2026-002/",
+      "jurisdiction": "us-ut",
+      "authority": "utah-oaip",
+      "type": "rma",
+      "source": "demonstration-remap",
+      "author_or_proponent": null,
+      "intended_authority": null,
+      "status": "enforcing",
+      "editorial_status": "draft"
+    },
+    {
+      "kind": "term-end",
+      "date": "2027-12-01",
+      "days_until": 336,
+      "record_id": "us-ut-oaip-rma-2026-001",
+      "title": "Utah OAIP × Legion Health — AI Maintenance Psychiatric Refill RMA (2026)",
+      "url": "https://publedge.org/us/utah/oaip/rma/2026-001/",
+      "jurisdiction": "us-ut",
+      "authority": "utah-oaip",
+      "type": "rma",
+      "source": "demonstration-remap",
+      "author_or_proponent": null,
+      "intended_authority": null,
+      "status": "enforcing",
       "editorial_status": "published"
     }
   ]

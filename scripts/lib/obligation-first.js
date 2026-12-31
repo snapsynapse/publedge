@@ -423,6 +423,17 @@ function scopedPosition(mapping, primary, container, provision) {
         }
         break;
     }
+    if (mapping.regulation === 'us-ut-oaip-rma-2026-002') {
+        // The extension has its own Schedules A and B. Never fall back to first-term text.
+        const claims = {
+            'ai-authorized-rx-renewal': position('Doctronic Inc. may deploy AI for routine refills of existing provider-prescribed medications under established treatment plans, limited to the Proposal. Each subsequent phase needs prior written Office approval. OAIP reports Phase 1 with practitioner authorization of every request.', '§§19.A–F, 20.B–C and OAIP register'),
+            'telehealth-compliance-per-proposal': position('Schedule B protocols govern the specified exceptions to Utah Code §26B-4-704. Subsection (5) does not apply to the AI. Doctronic Inc. must maintain portable electronic records or allow prompt download or sharing on request.', '§20.A'),
+            'rma-monthly-report-to-oaip': position('Doctronic Inc. must send downloadable monthly reports to ai@utah.gov. Quarterly and annual reporting are separate. The final report is due at least 30 days before expiration.', '§§6.H, 20.E.2–4'),
+            'rma-hold-harmless-state': position('Doctronic Inc. must hold the Office, Division and their agents, officers and employees harmless for claims, liabilities, damages, losses or expenses arising from services and technology under the Proposal enabled by the mitigation. Section 8 survives termination or expiration.', '§§8, 17')
+        };
+        if (!claims[id]) throw new Error('Missing Doctronic extension claim for ' + id);
+        return claims[id];
+    }
     const participant = {
         'us-ut-oaip-rma-2024-001': 'ElizaChat',
         'us-ut-oaip-rma-2025-001': 'Dentacor',
@@ -483,11 +494,14 @@ function buildObligationRecords(config, data) {
             // generic lifecycle so a draft-derived duty never reads as operative.
             const termStatus = provision.status || container?.status;
             const draftCreated = ['draft', 'proposed'].includes(normalizeStatus(termStatus));
-            const lifecycle = draftCreated ? termStatus : primary.lifecycle_status || termStatus;
+            // A shared definition may remain operative under another agreement.
+            const termControls = container?.type === 'rma' && (container.status === 'superseded' ||
+                (container.supersedes && container.status === 'enforcing' && primary.lifecycle_status === 'operative'));
+            const lifecycle = termControls || draftCreated ? termStatus : primary.lifecycle_status || termStatus;
             // A duty created by an instrument whose present status is unresolved
             // cannot be projected as operative or enforceable from its definition.
             const instrumentUnresolved = container?.status === 'unresolved';
-            const definitionStatusApplies = !draftCreated && !instrumentUnresolved;
+            const definitionStatusApplies = !draftCreated && !instrumentUnresolved && !termControls;
             records.push(withEvidenceBoundary(compact({
                 '@context': recordContext(config),
                 '@type': obligationType(primary.group),
@@ -502,7 +516,7 @@ function buildObligationRecords(config, data) {
                 operative_status: (definitionStatusApplies ? primary.operative_status : undefined) || container?.operative_status || operativeStatus(instrumentUnresolved ? 'unresolved' : lifecycle, force),
                 enforcement_status: (definitionStatusApplies ? primary.enforcement_status : undefined) || container?.enforcement_status || enforcementStatus({ status: instrumentUnresolved ? 'unresolved' : lifecycle, type: container?.type }, force),
                 jurisdiction: typedJurisdiction(container?.jurisdiction),
-                ...provenance(config, recordSource(config, container), claim.locator, primary.last_verified || provision.verified || container?.last_verified, instrumentCitation(container || {})),
+                ...provenance(config, recordSource(config, container), claim.locator, container?.last_verified && (primary.last_verified || provision.verified || container.last_verified), instrumentCitation(container || {})),
                 'pub:primary_id': obligationId,
                 'pub:group': primary.group || undefined,
                 'pub:status': primary.status || undefined,

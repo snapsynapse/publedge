@@ -12,7 +12,7 @@ last_verified: 2026-04-21
 
 ## About
 
-The Utah State Legislature is the bicameral lawmaking body of the State of Utah, comprising the Utah Senate and Utah House of Representatives. Bills enacted by the Legislature and signed by the Governor become codified as Utah Code. PubLedge tracks Utah statutes as first-class records because interpretations issued by Utah OAIP (both Regulatory Mitigation Agreements and Joint Interpretation Agreements) anchor to specific sections of this code.
+The Utah State Legislature comprises the Utah Senate and House of Representatives. The records below trace Utah’s AI policy, disclosure requirements, mental health chatbot provisions and Learning Lab agreements.
 
 For full statutory text and legislative history, see [le.utah.gov](https://le.utah.gov/).
 

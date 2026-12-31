@@ -63,6 +63,7 @@
     "No retained source gives a Commencement Date or publishes the Section 2.B commencement notice; the register said the demonstration period had not started when retrieved 2026-09-24.",
     "The register lists malpractice insurance covering AI-related liability, but no insurance term appears in the retained signed agreement text.",
     "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained.",
+    "The December register supersedes the earlier not-started observation. The written commencement notice was not reviewed.",
     "No written commencement date or status finding.",
     "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
   ],
@@ -71,32 +72,34 @@
     {
       "kind": "instrument",
       "native_path": "data/examples/instruments/us-ut-oaip-rma-2026-001.md",
-      "native_file_sha256": "3ebe2f0525a6e5fcf469b3f5c09afff35b357a3624445d3acd40065a91217788",
+      "native_file_sha256": "b60c490455b334ca267f2e7a14e26f121df861e7f147724bcf608049cfe7a8cb",
       "canonical_unit": null,
-      "canonical_sha256": "7c95e7f547b4cf0c4592491e74bef6c9c30e45b4a307dc03be5b4fd0cec0b3d0",
+      "canonical_sha256": "1394a78da93fb498423f0dcc13079e9e096f3dc6d7d88de56ce816a80089979b",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "96c3ecc5b7baa5e3e85256a2b6662f29042fc2a7267586bb883da0f69dfd37ea",
+      "review_packet_sha256": "2921992effeff7eb666d2fa551479feea5ce4c75c74f8c18fe03ace4f69bb3ca",
       "retained_primary_sha256": [
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
         "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
         "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
-        "c6ad09dd7b25a91cb3e141289850b8d46a63a0b7efe39f48d7ce1fa6572e890e"
+        "c6ad09dd7b25a91cb3e141289850b8d46a63a0b7efe39f48d7ce1fa6572e890e",
+        "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
         "No retained source gives a Commencement Date or publishes the Section 2.B commencement notice; the register said the demonstration period had not started when retrieved 2026-09-24.",
         "The register lists malpractice insurance covering AI-related liability, but no insurance term appears in the retained signed agreement text.",
-        "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained."
+        "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained.",
+        "The December register supersedes the earlier not-started observation. The written commencement notice was not reviewed."
       ]
     },
     {
       "kind": "mapping-entry",
       "native_path": "data/examples/mapping/index.yml",
-      "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+      "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
       "canonical_unit": "entry:legion-rma-obligations",
       "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
+      "review_packet_sha256": "26a6aae9a104e8b8761e752115fa7cd28638495871616af7c23b274e8bb27e59",
       "retained_primary_sha256": [
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
       ],
@@ -108,16 +111,17 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/rma-monthly-report-to-oaip.md",
-      "native_file_sha256": "ff21d79dd69cf938c9f76eacbd7e9fd1febcf9dbeca321e552e4be486c403039",
+      "native_file_sha256": "65c5c9698d70c7015ee779ec1a0a24c7c03a0bc610e3a36d2124d180f09a4e2a",
       "canonical_unit": null,
-      "canonical_sha256": "974ae4466c2deaf22f0e07129cdce34add35f340bc2b0b68b99877511909666f",
+      "canonical_sha256": "0bb8c577439122d7b375686e34dc0a1ff47c24927c1a195a402bdaabdaf4ff4d",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "6488672cea709583268a12aa22ee860ec5c1915bd56d2902690c5ed7fe713f26",
+      "review_packet_sha256": "7c81626ba5095c20a295fa889a2c6488a833c3dfaa3a3df0212f87df23942161",
       "retained_primary_sha256": [
         "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
         "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+        "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [

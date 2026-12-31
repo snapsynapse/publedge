@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/legion-rma-obligations-ai-authorized-rx-renewal.json",
   "pub:id": "legion-rma-obligations-ai-authorized-rx-renewal",
   "title": "AI-Authorized Prescription Renewal (Utah Pilot)",
-  "content": "During the mitigation period, a participant may use its AI technology to authorize the renewal of a verified prescription for a Utah resident and issue such prescriptions to a pharmacist licensed under Utah Code §58-17b. Mitigation applies solely to the renewal workflow described in the Proposal; it does not extend to new prescriptions, other services, or products outside the authorized scope. The Proposal limits this to eligible maintenance psychiatric medications for stable patients, subject to formulary exclusions, review and escalation requirements. No new prescriptions, dose changes or switching. Provider review is required after ten automated refills or six months, whichever comes first.",
+  "content": "The original Doctronic and Legion agreements each permit AI authorization of a Utah resident’s verified prescription renewal during the period specified in §2. Both require a Utah-licensed pharmacist under Utah Code §58-17b. The Doctronic extension limits relief to routine refills for established treatment plans and requires written approval before advancing phases (§§19–20). The Proposal limits this to eligible maintenance psychiatric medications for stable patients, subject to formulary exclusions, review and escalation requirements. No new prescriptions, dose changes or switching. Provider review is required after ten automated refills or six months, whichever comes first.",
   "created_by": [
     "https://publedge.org/term/legion-rma-obligations.json"
   ],
@@ -42,7 +42,7 @@
   "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
   "source_locator": "Schedule A §16.A and Schedule B",
   "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
-  "evidence_type": "legacy-unreviewed-source-reference",
+  "evidence_type": "reviewed-source-reference",
   "verified": "2026-04-21",
   "asserted_by_adopter": "https://publedge.org/",
   "pub:primary_id": "ai-authorized-rx-renewal",
@@ -58,45 +58,50 @@
     "58-17b"
   ],
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed",
+  "admission_status": "source-consistency-reviewed-changes",
   "source_review_conflicts": null,
   "pub:source_review_unresolved": [
     "No retained source gives a Commencement Date or publishes the Section 2.B commencement notice; the register said the demonstration period had not started when retrieved 2026-09-24.",
     "The register lists malpractice insurance covering AI-related liability, but no insurance term appears in the retained signed agreement text.",
     "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained.",
-    "No written commencement date or status finding."
+    "The December register supersedes the earlier not-started observation. The written commencement notice was not reviewed.",
+    "No written commencement date or status finding.",
+    "No finding on commencement, renewal, subsequent amendments, approved phases or currently eligible medications.",
+    "Human verification remains due."
   ],
-  "pub:source_review_state": "known-and-unknown",
+  "pub:source_review_state": "declared",
   "pub:evidence_inputs": [
     {
       "kind": "instrument",
       "native_path": "data/examples/instruments/us-ut-oaip-rma-2026-001.md",
-      "native_file_sha256": "3ebe2f0525a6e5fcf469b3f5c09afff35b357a3624445d3acd40065a91217788",
+      "native_file_sha256": "b60c490455b334ca267f2e7a14e26f121df861e7f147724bcf608049cfe7a8cb",
       "canonical_unit": null,
-      "canonical_sha256": "7c95e7f547b4cf0c4592491e74bef6c9c30e45b4a307dc03be5b4fd0cec0b3d0",
+      "canonical_sha256": "1394a78da93fb498423f0dcc13079e9e096f3dc6d7d88de56ce816a80089979b",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "96c3ecc5b7baa5e3e85256a2b6662f29042fc2a7267586bb883da0f69dfd37ea",
+      "review_packet_sha256": "2921992effeff7eb666d2fa551479feea5ce4c75c74f8c18fe03ace4f69bb3ca",
       "retained_primary_sha256": [
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
         "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
         "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
-        "c6ad09dd7b25a91cb3e141289850b8d46a63a0b7efe39f48d7ce1fa6572e890e"
+        "c6ad09dd7b25a91cb3e141289850b8d46a63a0b7efe39f48d7ce1fa6572e890e",
+        "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
         "No retained source gives a Commencement Date or publishes the Section 2.B commencement notice; the register said the demonstration period had not started when retrieved 2026-09-24.",
         "The register lists malpractice insurance covering AI-related liability, but no insurance term appears in the retained signed agreement text.",
-        "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained."
+        "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained.",
+        "The December register supersedes the earlier not-started observation. The written commencement notice was not reviewed."
       ]
     },
     {
       "kind": "mapping-entry",
       "native_path": "data/examples/mapping/index.yml",
-      "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+      "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
       "canonical_unit": "entry:legion-rma-obligations",
       "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
+      "review_packet_sha256": "26a6aae9a104e8b8761e752115fa7cd28638495871616af7c23b274e8bb27e59",
       "retained_primary_sha256": [
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
       ],
@@ -108,14 +113,21 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/ai-authorized-rx-renewal.md",
-      "native_file_sha256": "1c1c958c5b4e5748a1f7c5ed6ca48e9b0d5bb2690f34b88bad37b6ec014df492",
+      "native_file_sha256": "138f9f7ff3dceb1d751c5d05bdd1af352067108515bc46efd64a882ccbe1d64f",
       "canonical_unit": null,
-      "canonical_sha256": "c191a4f4d9f8b79aaab2af65ff46a9e6fa4bc4b59fd114bbc8743da572049692",
-      "admission_status": "legacy-unreviewed",
-      "review_packet_sha256": null,
-      "retained_primary_sha256": null,
-      "unresolved_review_state": "unknown",
-      "unresolved": null
+      "canonical_sha256": "fe34a4a5ee224493abe098eddc1380e0cddc400dd8120a2ad67af890a4e56101",
+      "admission_status": "reviewed-changes",
+      "review_packet_sha256": "9be1028d5156cc407f0ff2ce65d377418ad265b3a3dcbb07b2d818ee9c67096b",
+      "retained_primary_sha256": [
+        "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+        "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
+      ],
+      "unresolved_review_state": "declared",
+      "unresolved": [
+        "No finding on commencement, renewal, subsequent amendments, approved phases or currently eligible medications.",
+        "Human verification remains due."
+      ]
     }
   ]
 }

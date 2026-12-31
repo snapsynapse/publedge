@@ -200,6 +200,32 @@
           ],
           "format": "date"
         },
+        "term_start": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "term_end": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "commencement_date_trigger": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "operational_observation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
         "official_url": {
           "type": [
             "string",

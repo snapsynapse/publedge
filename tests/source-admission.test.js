@@ -190,7 +190,7 @@ test('generated record schema preserves the same issued-evidence boundary', () =
 test('current admission accounting matches every emitted source collection exactly', () => {
     const result = admissionCheck.runCurrent({ root: ROOT });
     assert.deepEqual(result.errors, []);
-    assert.equal(result.total_records, 53);
+    assert.equal(result.total_records, 54);
     assert.equal(result.legacy_unreviewed_records + result.records_with_reviewed_changes, result.total_records);
 
     const counts = Object.fromEntries(['containers', 'primaries', 'authorities', 'mappings'].map(name => {
@@ -198,7 +198,7 @@ test('current admission accounting matches every emitted source collection exact
         assert.equal(payload.meta.count, payload.items.length, `${name} count must match emitted items`);
         return [name, payload.items.length];
     }));
-    assert.deepEqual(counts, { containers: 15, primaries: 32, authorities: 5, mappings: 13 });
+    assert.deepEqual(counts, { containers: 16, primaries: 32, authorities: 5, mappings: 14 });
     const ofCounts = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs/api/v1/of/index.json'), 'utf8')).counts;
     assert.equal(ofCounts.instruments, counts.containers);
     assert.equal(ofCounts.authorities, counts.authorities);
@@ -367,9 +367,9 @@ test('aggregate exports and derived counts keep draft and demonstration labellin
     assert.deepEqual({ source: jia.source, status: jia.status, editorial_status: jia.editorial_status }, { source: 'publedge-original-draft', status: 'proposed', editorial_status: 'draft' });
     assert.equal(summaries.find(item => item.id === 'us-ut-oaip-rma-2025-002').source, 'demonstration-remap');
     const counts = projection.countByStatus(summaries);
-    assert.equal(counts.enforcing, 7);
-    assert.equal(counts.unresolved, 1);
-    assert.equal(summaries.find(item => item.id === 'us-ut-oaip-rma-2025-002').status, 'unresolved');
+    assert.equal(counts.enforcing, 9);
+    assert.equal(counts.unresolved || 0, 0);
+    assert.equal(summaries.find(item => item.id === 'us-ut-oaip-rma-2025-002').status, 'superseded');
     assert.equal(summaries.find(item => item.id === 'us-cfpb-ao-2022-001').status, 'withdrawn');
     assert.equal(counts.proposed, 1);
     for (const item of summaries) assert.ok(item.source && item.editorial_status, `${item.id} lost its source labelling`);
@@ -419,7 +419,7 @@ test('Obligation-First issuance determinations exclude original drafts even when
     assert.equal(determinations([remap]).length, 1);
 
     const emitted = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs/api/v1/of/index.json'), 'utf8'));
-    assert.equal(emitted.counts.determinations, 14);
+    assert.equal(emitted.counts.determinations, 15);
     const ids = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs/api/v1/of/determinations.json'), 'utf8')).determinations.map(record => record['pub:id']);
     assert.equal(ids.includes('us-ut-oaip-jia-2026-001-issuance'), false);
 });

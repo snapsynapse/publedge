@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated": "2026-12-29T00:00:00.000Z",
-    "count": 13
+    "generated": "2026-12-30T00:00:00.000Z",
+    "count": 14
   },
   "items": [
     {
@@ -26,11 +26,11 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:utah-mental-health-chatbot-disclosure-2026q2-first-session",
         "canonical_sha256": "c307d8182e42993daa76516e2a364800ab0cccdea4fa8febf65c53f4371cb5d6",
         "admission_status": "reviewed-changes",
-        "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
+        "review_packet_sha256": "26a6aae9a104e8b8761e752115fa7cd28638495871616af7c23b274e8bb27e59",
         "retained_primary_sha256": [
           "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
         ],
@@ -61,11 +61,11 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:sb149-learning-lab-and-ai-defense",
         "canonical_sha256": "56836cab160c49426e9224ae78e504cdbfa8c30d175cba082b10d0b98f1a2b21",
         "admission_status": "reviewed-changes",
-        "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
+        "review_packet_sha256": "26a6aae9a104e8b8761e752115fa7cd28638495871616af7c23b274e8bb27e59",
         "retained_primary_sha256": [
           "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835",
           "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
@@ -98,11 +98,11 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:sb226-disclosure-and-ai-defense",
         "canonical_sha256": "b67ced14eea2f25de35bfb2632e67869db161b125b455ebb2f282892e8a0f109",
         "admission_status": "reviewed-changes",
-        "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
+        "review_packet_sha256": "26a6aae9a104e8b8761e752115fa7cd28638495871616af7c23b274e8bb27e59",
         "retained_primary_sha256": [
           "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8",
           "4c97f7617a282ea8083c87ea04ffe547128640bd6129d4dc7f7526f7287496ef",
@@ -139,11 +139,11 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:hb452-mental-health-chatbot-stack",
         "canonical_sha256": "d07ec388553139cf8d52342b5d0d2327d55eaadfc88b1caea45feb7b2eb2eb03",
         "admission_status": "reviewed-changes",
-        "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
+        "review_packet_sha256": "26a6aae9a104e8b8761e752115fa7cd28638495871616af7c23b274e8bb27e59",
         "retained_primary_sha256": [
           "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8",
           "4c97f7617a282ea8083c87ea04ffe547128640bd6129d4dc7f7526f7287496ef",
@@ -177,7 +177,7 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:hb320-joint-interpretation-agreements",
         "canonical_sha256": "b85f1f2ef1628ab2a223640d36314be87543371986c0cb7fdd43099d48765c2e",
         "admission_status": "legacy-unreviewed",
@@ -206,7 +206,7 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:elizachat-rma-obligations",
         "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
         "admission_status": "legacy-unreviewed",
@@ -235,7 +235,7 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:dentacor-rma-obligations",
         "canonical_sha256": "e9dab4526948a1a8bc2c9a496d9aceec2a9dbd7998b36eb976e7b1099c444602",
         "admission_status": "legacy-unreviewed",
@@ -264,7 +264,7 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:doctronic-rma-obligations",
         "canonical_sha256": "983a05b1054d5be1992813ca2c6de182c8a4f269fd1e44cec124a8d4f7cc13c3",
         "admission_status": "legacy-unreviewed",
@@ -294,17 +294,48 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:legion-rma-obligations",
         "canonical_sha256": "5ab4aab4e5f494c2a87fbcabfc0b83f0526d6a560086397e2dc2cc5caed23c31",
         "admission_status": "reviewed-changes",
-        "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
+        "review_packet_sha256": "26a6aae9a104e8b8761e752115fa7cd28638495871616af7c23b274e8bb27e59",
         "retained_primary_sha256": [
           "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
         ],
         "unresolved_review_state": "declared",
         "unresolved": [
           "No written commencement date or status finding."
+        ]
+      }
+    },
+    {
+      "id": "doctronic-extension-obligations",
+      "regulation": "us-ut-oaip-rma-2026-002",
+      "authority": "utah-oaip",
+      "source_file": "data/examples/instruments/us-ut-oaip-rma-2026-002.md",
+      "source_heading": "Extension obligations",
+      "obligation_qualification": "The second term has its own conditions. Sections 6.D–F govern publicity and security without adopting a blanket advertising ban or expressly incorporating §63A-19-102. Section 20.E.4 requires the final report before expiration. Section 19.D does not repeat the original named-prescriber-only condition.",
+      "obligations": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "_evidence_input": {
+        "kind": "mapping-entry",
+        "native_path": "data/examples/mapping/index.yml",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
+        "canonical_unit": "entry:doctronic-extension-obligations",
+        "canonical_sha256": "5d7ce98a82281559d641fdae59287e429dcafdada83d1c166b8da72039dedac0",
+        "admission_status": "reviewed-changes",
+        "review_packet_sha256": "26a6aae9a104e8b8761e752115fa7cd28638495871616af7c23b274e8bb27e59",
+        "retained_primary_sha256": [
+          "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13",
+          "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
+        ],
+        "unresolved_review_state": "declared",
+        "unresolved": [
+          "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported."
         ]
       }
     },
@@ -320,7 +351,7 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:cfpb-ao-2022-001-pay-to-pay",
         "canonical_sha256": "e20e0bcb6fa5c62776f77e650f41e715b8d0ce8458a1f56e75a3a91709f998e5",
         "admission_status": "legacy-unreviewed",
@@ -342,7 +373,7 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:cftc-il-17-65-cta-unbundled-fee",
         "canonical_sha256": "cb56b0ebd2521dd3f2e355886a0b19d77ceda42cd5ad315aa03459673efec377",
         "admission_status": "legacy-unreviewed",
@@ -366,7 +397,7 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:sb24-205-never-operative-obligations",
         "canonical_sha256": "4849304cb37f40f5cb292b4ab29c1230e89a3dbce9c3f16ba17c1d63f50f8e1b",
         "admission_status": "legacy-unreviewed",
@@ -393,7 +424,7 @@
       "_evidence_input": {
         "kind": "mapping-entry",
         "native_path": "data/examples/mapping/index.yml",
-        "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+        "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
         "canonical_unit": "entry:sb26-189-admt-act-obligations",
         "canonical_sha256": "8208176ce48fdbdfcd77357ea089231259a600b6827dd8a0fcd6ed41047afd4d",
         "admission_status": "legacy-unreviewed",

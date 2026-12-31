@@ -5,5 +5,62 @@
   "feed_url": "https://publedge.org/feed.json",
   "description": "Most recently changed records in the PubLedge registry.",
   "language": "en",
-  "items": []
+  "items": [
+    {
+      "id": "https://publedge.org/us/utah/oaip/rma/2026-002/",
+      "url": "https://publedge.org/us/utah/oaip/rma/2026-002/",
+      "title": "Utah OAIP × Doctronic Inc. — Prescription Refill Extension (2026)",
+      "content_text": "Utah OAIP × Doctronic Inc. — Prescription Refill Extension (2026). Source: demonstration-remap; status: enforcing.",
+      "date_modified": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "https://publedge.org/us/utah/legislature/statute/2024-001/",
+      "url": "https://publedge.org/us/utah/legislature/statute/2024-001/",
+      "title": "Utah SB 149 (2024) — Artificial Intelligence Amendments",
+      "content_text": "Utah SB 149 (2024) — Artificial Intelligence Amendments. Source: authoritative-reference; status: enforcing.",
+      "date_modified": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "https://publedge.org/us/utah/oaip/rma/2024-001/",
+      "url": "https://publedge.org/us/utah/oaip/rma/2024-001/",
+      "title": "Utah OAIP × ElizaChat — Teen Mental-Health App RMA (2024)",
+      "content_text": "Utah OAIP × ElizaChat — Teen Mental-Health App RMA (2024). Source: demonstration-remap; status: expired.",
+      "date_modified": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "https://publedge.org/us/utah/oaip/rma/2025-002/",
+      "url": "https://publedge.org/us/utah/oaip/rma/2025-002/",
+      "title": "Utah OAIP × Doctronic — AI Prescription Renewal RMA (2025)",
+      "content_text": "Utah OAIP × Doctronic — AI Prescription Renewal RMA (2025). Source: demonstration-remap; status: superseded.",
+      "date_modified": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "https://publedge.org/us/utah/oaip/rma/2026-001/",
+      "url": "https://publedge.org/us/utah/oaip/rma/2026-001/",
+      "title": "Utah OAIP × Legion Health — AI Maintenance Psychiatric Refill RMA (2026)",
+      "content_text": "Utah OAIP × Legion Health — AI Maintenance Psychiatric Refill RMA (2026). Source: demonstration-remap; status: enforcing.",
+      "date_modified": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "https://publedge.org/us/colorado/legislature/statute/2025-001/",
+      "url": "https://publedge.org/us/colorado/legislature/statute/2025-001/",
+      "title": "Colorado SB 25B-004 (2025) — Increase Transparency for Algorithmic Systems (Colorado AI Act Effective-Date Delay)",
+      "content_text": "Colorado SB 25B-004 (2025) — Increase Transparency for Algorithmic Systems (Colorado AI Act Effective-Date Delay). Source: authoritative-reference; status: enforcing.",
+      "date_modified": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "https://publedge.org/us/colorado/legislature/statute/2026-001/",
+      "url": "https://publedge.org/us/colorado/legislature/statute/2026-001/",
+      "title": "Colorado SB 26-189 (2026) — Automated Decision-Making Technology (ADMT) Act",
+      "content_text": "Colorado SB 26-189 (2026) — Automated Decision-Making Technology (ADMT) Act. Source: authoritative-reference; status: enacted.",
+      "date_modified": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "https://publedge.org/us/utah/oaip/rma/2025-001/",
+      "url": "https://publedge.org/us/utah/oaip/rma/2025-001/",
+      "title": "Utah OAIP × Dentacor — AI-Assisted Dental Radiograph Diagnosis RMA (2025)",
+      "content_text": "Utah OAIP × Dentacor — AI-Assisted Dental Radiograph Diagnosis RMA (2025). Source: demonstration-remap; status: expired.",
+      "date_modified": "2026-12-30T00:00:00.000Z"
+    }
+  ]
 }

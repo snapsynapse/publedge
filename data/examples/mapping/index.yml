@@ -123,6 +123,18 @@
     - named-prescriber-enforcement-forborne
     - telehealth-compliance-per-proposal
 
+- id: doctronic-extension-obligations
+  regulation: us-ut-oaip-rma-2026-002
+  authority: utah-oaip
+  source_file: data/examples/instruments/us-ut-oaip-rma-2026-002.md
+  source_heading: Extension obligations
+  obligation_qualification: The second term has its own conditions. Sections 6.D–F govern publicity and security without adopting a blanket advertising ban or expressly incorporating §63A-19-102. Section 20.E.4 requires the final report before expiration. Section 19.D does not repeat the original named-prescriber-only condition.
+  obligations:
+    - rma-monthly-report-to-oaip
+    - rma-hold-harmless-state
+    - ai-authorized-rx-renewal
+    - telehealth-compliance-per-proposal
+
 # --- Federal authorities ---
 
 - id: cfpb-ao-2022-001-pay-to-pay

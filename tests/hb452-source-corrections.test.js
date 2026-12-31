@@ -27,7 +27,10 @@ test('HB452 keeps human dates, native identities and unrelated clauses/mappings 
     const summary = text => text.split('## Summary\n\n')[1].split('\n### Talking Point')[0].split('\n');
     const unrelated = text => summary(text).filter(line => !line.startsWith('- **Pre-access') && !line.startsWith('- **Data protection'));
     assert.deepEqual(unrelated(read(names[0])), unrelated(readAt(names[0])));
-    assert.equal(read('data/examples/obligations/chatbot-safety-policy-filing.md'), readAt('data/examples/obligations/chatbot-safety-policy-filing.md'));
+    const filing = 'data/examples/obligations/chatbot-safety-policy-filing.md';
+    assert.equal(read(filing), readAt(filing)
+        .replace('File 15-Element Safety Policy', 'Safety Policy Filing for the Affirmative Defense')
+        .replace('modified: 2026-09-23', 'modified: 2026-12-30'));
     const mapping = 'data/examples/mapping/index.yml';
     const checkpoint = readAt(mapping, BEFORE_NOVEMBER_24_REFRESH);
     const current = parseMappingIndex(checkpoint), old = parseMappingIndex(readAt(mapping));

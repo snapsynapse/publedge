@@ -1,0 +1,68 @@
+{
+  "@context": [
+    "https://obligationfirst.org/v1/context.jsonld",
+    {
+      "pub": "https://publedge.org/vocab/",
+      "admission_status": "pub:admissionStatus",
+      "projection_basis": "pub:projectionBasis",
+      "source_review_conflicts": "pub:sourceReviewConflicts",
+      "pub:evidence_inputs": {
+        "@id": "https://publedge.org/vocab/evidence_inputs",
+        "@context": {
+          "admission_status": "pub:inputAdmissionStatus",
+          "canonical_sha256": "pub:canonicalSha256",
+          "canonical_unit": "pub:canonicalUnit",
+          "native_file_sha256": "pub:nativeFileSha256",
+          "native_path": "pub:nativePath",
+          "retained_primary_sha256": "pub:retainedPrimarySha256",
+          "review_packet_sha256": "pub:reviewPacketSha256",
+          "unresolved": "pub:unresolved",
+          "unresolved_review_state": "pub:unresolvedReviewState"
+        }
+      }
+    }
+  ],
+  "@type": "of:Party",
+  "@id": "https://publedge.org/party/us-ut-oaip-rma-2026-002-utah-office-of-artificial-intelligence-policy.json",
+  "pub:id": "us-ut-oaip-rma-2026-002-utah-office-of-artificial-intelligence-policy",
+  "name": "Utah Office of Artificial Intelligence Policy",
+  "party_kind": "organization",
+  "entity": {
+    "@type": "gist:Organization",
+    "name": "Utah Office of Artificial Intelligence Policy"
+  },
+  "roles": [
+    "issuing_authority"
+  ],
+  "source": "https://commerce.utah.gov/wp-content/uploads/2026/12/RMA-Doctronic-Extension-10.23.26.pdf",
+  "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/12/RMA-Doctronic-Extension-10.23.26.pdf",
+  "evidence_type": "reviewed-source-reference",
+  "asserted_by_adopter": "https://publedge.org/",
+  "projection_basis": "native-record-projection",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_conflicts": null,
+  "pub:source_review_unresolved": [
+    "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported."
+  ],
+  "pub:source_review_state": "declared",
+  "pub:evidence_inputs": [
+    {
+      "kind": "instrument",
+      "native_path": "data/examples/instruments/us-ut-oaip-rma-2026-002.md",
+      "native_file_sha256": "902aafd9b9da8d7300f1943650be8115a63ab9413189731877949df9dad16518",
+      "canonical_unit": null,
+      "canonical_sha256": "96db2409324c768b517b8e73beca10709e5f3ad34f17ccba24173f4aa25a2ce8",
+      "admission_status": "reviewed-changes",
+      "review_packet_sha256": "059942a70b47c08665d88ede85a9cfb7a4bbe6b124a1c91cb0cfbe4136d980dc",
+      "retained_primary_sha256": [
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+        "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13",
+        "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
+      ],
+      "unresolved_review_state": "declared",
+      "unresolved": [
+        "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported."
+      ]
+    }
+  ]
+}
