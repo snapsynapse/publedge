@@ -15,7 +15,7 @@ search_terms:
 
 ## Summary
 
-The ElizaChat agreement began with Phase One. Each later phase required written approval from the Office. Participating school districts also had to grant permission for student access.
+The ElizaChat agreement began with Phase One, with written OAIP approval required before advancing to each subsequent phase. Participating school districts also had to grant permission for student access.
 
 ## What Counts
 

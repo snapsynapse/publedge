@@ -68,7 +68,7 @@ files:
 
   - path: data/examples/authorities/utah-oaip.md
     role: authority
-    hash: sha256:71f7ea8ff027e2527ea41ad131de1c7f0b203bb1ef73d96b84ebab328eaa85e9
+    hash: sha256:b3e817978af34a55f5b945f5585c74b6b248b82329a62722c3224e5276fd96c3
     note: data/examples/authorities/utah-oaip.md
 
   - path: .github/workflows/build.yml
@@ -193,12 +193,17 @@ files:
 
   - path: data/examples/instruments/us-ut-oaip-rma-2025-002.md
     role: instrument
-    hash: sha256:8ada4448c46a9ca751a4492d7927248146f5af2bcf170b44c09bbfabaf2e4119
+    hash: sha256:96ad65b3e8295edd8cc1b9e07a3a68f9111c72dd8fd0eb2628e18b1c8a24f47c
     note: data/examples/instruments/us-ut-oaip-rma-2025-002.md
+
+  - path: data/examples/instruments/us-ut-oaip-rma-2026-002.md
+    role: instrument
+    hash: sha256:902aafd9b9da8d7300f1943650be8115a63ab9413189731877949df9dad16518
+    note: Doctronic second term
 
   - path: data/examples/instruments/us-ut-oaip-rma-2026-001.md
     role: instrument
-    hash: sha256:3ebe2f0525a6e5fcf469b3f5c09afff35b357a3624445d3acd40065a91217788
+    hash: sha256:b60c490455b334ca267f2e7a14e26f121df861e7f147724bcf608049cfe7a8cb
     note: data/examples/instruments/us-ut-oaip-rma-2026-001.md
 
   - path: ATTRIBUTION.md
@@ -223,7 +228,7 @@ files:
 
   - path: data/examples/mapping/index.yml
     role: mapping
-    hash: sha256:120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357
+    hash: sha256:0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40
     note: data/examples/mapping/index.yml
 
   - path: data/examples/obligations/admt-60-day-cure-period.md
@@ -258,7 +263,7 @@ files:
 
   - path: data/examples/obligations/ai-authorized-rx-renewal.md
     role: obligation
-    hash: sha256:8c501ccdd2f0348b193b03ebd1c407643ba20fcd3c88e9cf893d73ed270fe782
+    hash: sha256:138f9f7ff3dceb1d751c5d05bdd1af352067108515bc46efd64a882ccbe1d64f
     note: data/examples/obligations/ai-authorized-rx-renewal.md
 
   - path: data/examples/obligations/ai-defense-elimination.md
@@ -318,7 +323,7 @@ files:
 
   - path: data/examples/obligations/elizachat-phased-rollout.md
     role: obligation
-    hash: sha256:45ef9092779fc066eb1e69f30d92b6ca3f3363d50e081282f7a179457f7a66dd
+    hash: sha256:5cfb65a3ba324e824775fa1346dc2c4086a156eb20c183e2072103a176d283f6
     note: data/examples/obligations/elizachat-phased-rollout.md
 
   - path: data/examples/obligations/elizachat-pre-access-disclosure-bundle.md
@@ -363,17 +368,17 @@ files:
 
   - path: data/examples/obligations/rma-hold-harmless-state.md
     role: obligation
-    hash: sha256:58f1907857cd0ecf9fe7c744cd5531a96aa538da5b66d8f081c689c89309fc0d
+    hash: sha256:2b47502887d559f1e0a82ddd88fe84c8bb3f0eaff6203c4f20022ebd674940a9
     note: data/examples/obligations/rma-hold-harmless-state.md
 
   - path: data/examples/obligations/rma-incident-notification-24hr.md
     role: obligation
-    hash: sha256:e4383fbdfa3c2ec192332825bfae365cc528dba2b2602f3918b107781c3d005d
+    hash: sha256:3116a038a30bed07bd70ef853ce2268badc58aa1b31e995ceebc4798b597f086
     note: data/examples/obligations/rma-incident-notification-24hr.md
 
   - path: data/examples/obligations/rma-monthly-report-to-oaip.md
     role: obligation
-    hash: sha256:ff21d79dd69cf938c9f76eacbd7e9fd1febcf9dbeca321e552e4be486c403039
+    hash: sha256:65c5c9698d70c7015ee779ec1a0a24c7c03a0bc610e3a36d2124d180f09a4e2a
     note: data/examples/obligations/rma-monthly-report-to-oaip.md
 
   - path: data/examples/obligations/rma-no-advertising-reference.md
@@ -383,7 +388,7 @@ files:
 
   - path: data/examples/obligations/telehealth-compliance-per-proposal.md
     role: obligation
-    hash: sha256:ee6e7f615e88f8defb62bb6c58442887c9f13e51afd01a63249deff01c8e9bda
+    hash: sha256:3572012abf1dbe3c0d63c83bab284e89fba193c02c0dd0569cc8a5829b712096
     note: data/examples/obligations/telehealth-compliance-per-proposal.md
 
   - path: CHANGELOG.md
@@ -403,7 +408,7 @@ files:
 
   - path: PRIOR-ART.md
     role: protocol
-    hash: sha256:c50ec6c519ec2c3f51ca15a46d5994a309c0539e390f08588b78aef80d2691af
+    hash: sha256:27a9daa5cb9fa48283436b232c338685e24aa22bf0ae638d23875e63d11fdc4a
     note: PRIOR-ART.md
 
   - path: PROTOCOL.md
@@ -413,7 +418,7 @@ files:
 
   - path: README.md
     role: protocol
-    hash: sha256:67c5bc75b598ba925087dd801274a63238eae90b518d085d5ce7533cf972fef0
+    hash: sha256:0f4bad302424c51a32191e264d05bcf472dcd165b7fb6405a66934c7f5dbba42
     note: README.md
 
   - path: RELEASE_NOTES-v0.2.2.md
@@ -548,12 +553,12 @@ files:
 
   - path: scripts/build-extras.js
     role: tooling
-    hash: sha256:06938d45991384aeea75911430ecafaef5a35ec22412b8079b605f280758b0bb
+    hash: sha256:892e35d01e05de0082734f84b513bc8c8f6202d92976408e8c2df413db939a12
     note: scripts/build-extras.js
 
   - path: scripts/build.js
     role: tooling
-    hash: sha256:c0028bccfe74472b5f819365cdfe1831b98afae350f6bc6ec3f0aff1ff6ddf05
+    hash: sha256:8a14520332a46ef7560089936ce696cdba388d5725da5f04f277cf3553ead36d
     note: scripts/build.js
 
   - path: scripts/check-production-search.mjs
@@ -718,7 +723,7 @@ files:
 
   - path: scripts/eval-verification-exit.js
     role: tooling
-    hash: sha256:3350c03ff810133e2b002a1ebb1559595da1254c15607ed7e166f8ef147ad8cd
+    hash: sha256:c3ad285da6aa960f738b099bfbf4247c9e56ea79d91adc942267e62df3d42d8d
     note: scripts/eval-verification-exit.js
 
   - path: scripts/eval-search-structured-data.js
@@ -778,7 +783,7 @@ files:
 
   - path: scripts/lib/obligation-first.js
     role: tooling
-    hash: sha256:0798a4fc789cca4519b36ba177a93e8c35bc93152efabceae277fa1c5d64c5ac
+    hash: sha256:87d4ec2a64494cfb6ac96559ddea8400afeaca205c9a95c1ec1b6476335dbf54
     note: scripts/lib/obligation-first.js
 
   - path: scripts/lib/temporal-status.js
@@ -883,7 +888,7 @@ files:
 
   - path: reference/registry/index.html
     role: site-source
-    hash: sha256:9a5f198c7649ca165971126f309b12652cb31d696e5dba5131471252f7cc2cd6
+    hash: sha256:90dffb2f54d8f0683adce826132921c68a08da8664a6146a48403e184227f26b
     note: reference/registry/index.html
 
   - path: reference/verify/index.html
@@ -1018,7 +1023,7 @@ files:
 
   - path: tests/source-admission.test.js
     role: code
-    hash: sha256:c8afdfdbfc2cc149786c282db2d2e378c89429c8352c80f821ef7f1683f7ab3c
+    hash: sha256:7739ba83e92baba762a16d7bb3afd53259a8fadf4ffcab2f4dbef0279712bb79
     note: Source admission policy and producer-gate regressions
 
   - path: tests/publication-state.test.js
@@ -1028,7 +1033,7 @@ files:
 
   - path: tests/doctronic-observation.test.js
     role: code
-    hash: sha256:7f0e9b2c0429e53199e18ba49cf1b4d56954b653ba867e45c967c05522f4dd6f
+    hash: sha256:51de8bcb8f1f284614ba6f718c8305006faf8fc65e3d50c1b711e4bcd46f3829
     note: Dated outcomes versus issued-term boundary regression
 
   - path: tests/source-owned-mapping.test.js
@@ -1038,7 +1043,7 @@ files:
 
   - path: tests/of-evidence-inputs.test.js
     role: code
-    hash: sha256:8a15788c1fbdf938a1382f1eb3ca98f7cc9ddaec120b7e51bca8285e62579cb1
+    hash: sha256:86bc3bd6131d71b4fab01bee7af21838a46d60ae08364ffd10215cf4c5f4f1b1
     note: Per-kind native evidence input and review-boundary regressions
 
   - path: tests/of-wrapper-exit.test.js
@@ -1186,7 +1191,7 @@ files:
 
   - path: ops/evidence/issue-29-review-2026-12-30.md
     role: evidence
-    hash: sha256:754bc4d11fe48603d92ee5d2fa4a710c1013b81301a1c2fe838b859bf32be450
+    hash: sha256:a38894e61fe8ab7b5e06f7d6f940b4ad8771203b6820faef0a1f2977d3a3a675
     note: Issue 29 overdue records and outstanding human review decisions
 
   - path: ops/evidence/sb332-qualification-successors-2026-12-30.md

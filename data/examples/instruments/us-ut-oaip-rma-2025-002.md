@@ -66,20 +66,10 @@ mitigations:
   - "GenAI disclosure (§13-77-103) when a user indicates a renewal request and before the AI engages further on it; user acknowledgment before access to any function"
   - "Data-security posture per §63A-19-102 applied as if Participant were a governmental entity"
   - "Monthly reporting to ai@utah.gov including acceptance/denial counts, physician-review agreement rates, and user-complaint information; separate duty to report user complaints and adverse health outcomes of which Participant becomes aware (no deadline stated)"
-status: unresolved
-status_unresolved:
-  since: 2026-10-24
-  last_evidenced_status: enforcing
-  question: "The initial term ended 2026-10-24. OAIP's register still lists Doctronic as Active with that term, and OAIP's FAQ says continuation past October 2026 requires an Office decision. No retained source shows an extension or renewal grant, denial, new term, or termination."
-  last_checked: 2026-11-01
-  evidence:
-    - data/admission/sources/doctronic/2026-11-01/doctronic-card-new-20261101.txt
-    - data/admission/sources/doctronic/2026-10-15/ai-faq.txt
-    - data/admission/sources/doctronic/2026-10-15/Doctronic-Final-Agreement.txt
-    - ops/evidence/doctronic-postterm-review-2026-10-26.md
+status: superseded
 editorial_status: published
 supersedes: null
-superseded_by: null
+superseded_by: us-ut-oaip-rma-2026-002
 withdrawn_date: null
 withdrawal_reason: null
 withdrawn_by_instrument: null
@@ -88,10 +78,12 @@ disclaimer: ""
 last_verified: 2026-09-23
 schema: https://publedge.org/schema/instrument.schema.json
 created: 2026-04-19
-modified: 2026-11-25
+modified: 2026-12-30
 ---
 
 ## Summary
+
+This record covers the initial term only. The [signed extension](https://commerce.utah.gov/wp-content/uploads/2026/12/RMA-Doctronic-Extension-10.23.26.pdf) governs the second term. See PubLedge record `us-ut-oaip-rma-2026-002` for the revised conditions.
 
 A Regulatory Mitigation Agreement between the Utah Office of Artificial Intelligence Policy (OAIP), the Utah Division of Professional Licensing (DOPL), and Doctronic, LLC, enrolling Doctronic's AI prescription-renewal system in the Utah AI Learning Laboratory for a 12-month demonstration period. The Agreement permits AI-authored renewals of previously prescribed, non-controlled medications on the formulary, subject to its phased human-review controls. The Division's enforcement forbearance applies only while Doctronic and its affiliated prescribers comply with the Agreement's safeguards, disclosures, reporting obligations, and incorporated Proposal.
 
@@ -124,6 +116,10 @@ May a participant's artificial-intelligence technology authorize the renewal of 
 - 30-day post-term written report on deployment, incidents, legal actions, complaints.
 
 ## Operational observation (not an issued term)
+
+OAIP's Authorized AI Pilots page, retrieved December 30, 2026 (Mountain time), lists Doctronic as Active for a second term from October 25, 2026 to October 25, 2027. All three parties signed the extension on October 23, 2026. The pilot remains in Phase 1. A licensed practitioner must authorize every request. OAIP reports that it has not approved Phase 2 for any medication group.
+
+The following dated observations describe earlier evidence. The signed extension resolves the November uncertainty about continuation. The change from Doctronic, LLC to Doctronic Inc. remains unexplained.
 
 OAIP's Authorized AI Pilots page, retrieved 2026-11-01 (UTC), still labels Doctronic Active and displays the initial term October 24, 2025 to October 24, 2026. The selected Doctronic card is byte-identical to the October 26 capture. It does not provide an attributable Office extension grant or denial, a new term interval, or a termination decision; no qualifying decision link was identified in the selected card or explicitly Doctronic-labelled decision anchors. This observation leaves present legal status unresolved. It does not establish expiry, renewal, termination, approval to continue operating, or absence of an Office decision elsewhere. The recorded initial term and September 23 verification date remain unchanged.
 
@@ -162,13 +158,14 @@ Requesting-party-only. The Agreement grants mitigation to Doctronic, LLC and aff
 - Does not endorse Participant's technology (§3D); advertising references to the Agreement require prior written approval.
 - Terminable at will by either party (§10A) under §13-72-302(7).
 - Assignment requires prior written OAIP consent (§11).
-- Section 13 allows a single extension request of up to 12 months no later than 30 days before the initial 12-month period ends. No retained source shows an extension request or decision; `term_end` records the initial term only.
-- OAIP's register lists third-party adversarial testing among Doctronic's commitments, and OAIP's FAQ says participants are expected to maintain malpractice insurance covering AI liabilities. Neither term appears in the retained signed agreement text; where those terms are set out is unverified.
+- Section 13 allows a single extension request of up to 12 months no later than 30 days before the initial 12-month period ends. The Office has published the executed extension. The original `term_end` records the first term only.
+- OAIP's register lists third-party adversarial testing among Doctronic's commitments, and OAIP's FAQ says participants are expected to maintain malpractice insurance covering AI liabilities. The original text does not specify those terms. Extension §20.B.1 separately requires continuous professional liability coverage.
 
 ## Sources
 
+- [Signed extension, October 23, 2026](https://commerce.utah.gov/wp-content/uploads/2026/12/RMA-Doctronic-Extension-10.23.26.pdf)
 - [Pilot page — Utah OAIP](https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/doctronic/)
-- [Authorized AI Pilots — Utah OAIP](https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/)
+- [Authorized AI Pilots — Utah OAIP](https://commerce.utah.gov/ai/regulatory-relief/authorized-pilots/)
 - [Signed PDF](https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf) (body title reads "DRAFT AGREEMENT"; signatures dated October 23-24, 2025)
 - [OAIP outcomes report — May 19, 2026](https://commerce.utah.gov/wp-content/uploads/2026/05/Doctronic-Outcomes-May-2026.pdf)
 - [OAIP AI FAQ — Phase 2 criteria and formulary changes observed September 9, 2026](https://commerce.utah.gov/ai/ai-faq/)

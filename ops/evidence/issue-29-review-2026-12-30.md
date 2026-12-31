@@ -2,7 +2,7 @@
 December 30, 2026. The [weekly report](https://github.com/snapsynapse/publedge/issues/29) and local verification agree on 34 overdue records. The dates below are the existing human verification dates. This inventory covers the local changes against `6cdd8dfd`.
 Five obligation definitions were corrected against retained agreement text. The [admission receipts](../../data/admission/receipts.json) identify the exact excerpts, original files and limitations by native path. Earlier receipts cover selected changes only. A legacy entry has no accepted change receipt.
 ## Decisions still needed
-Review the full record against the applicable primary sources before renewing its date. Record any unresolved limits and preserve prior receipts under the [succession procedure](../../data/admission/sources/README.md). For Doctronic, the [November 1 register card](../../data/admission/sources/doctronic/2026-11-01/doctronic-card-new-20261101.txt) pairs Active wording with an October 24 end date. Neither establishes a post-term decision.
+Review the full record against the applicable primary sources before renewing its date. Record any unresolved limits and preserve prior receipts under the [succession procedure](../../data/admission/sources/README.md). For Doctronic, the [November 1 register card](../../data/admission/sources/doctronic/2026-11-01/doctronic-card-new-20261101.txt) pairs Active wording with an October 24 end date. The [signed extension](https://commerce.utah.gov/wp-content/uploads/2026/12/RMA-Doctronic-Extension-10.23.26.pdf) and [updated register](../../data/admission/sources/doctronic/2026-12-30/register-card.txt) now establish the second term. The [successor](../../data/examples/instruments/us-ut-oaip-rma-2026-002.md) awaits its first human verification.
 Use the dated notes for [SB 226 and HB 452](qualification-successors-2026-12-30.md), [SB 332](sb332-qualification-successors-2026-12-30.md) and [HB 320 and Colorado SB 26-189](sb26-189-hb320-qualification-successors-2026-12-30.md) when reconciling historical warnings.
 
 ## Obligations
@@ -42,8 +42,8 @@ Use the dated notes for [SB 226 and HB 452](qualification-successors-2026-12-30.
 | [us-ut-oaip-jia-2026-001](../../data/examples/instruments/us-ut-oaip-jia-2026-001.md) | 2026-09-23 | Prior receipt | Confirm whether the template remains unissued. Require authority sign-off before treating it as issued. |
 | [us-ut-oaip-rma-2024-001](../../data/examples/instruments/us-ut-oaip-rma-2024-001.md) | 2026-09-23 | Prior receipt | Check extension or replacement evidence separately from the original demonstration term. |
 | [us-ut-oaip-rma-2025-001](../../data/examples/instruments/us-ut-oaip-rma-2025-001.md) | 2026-07-25 | Prior receipt | Check Dentacor’s signed version, approval and commencement separately from conditional forbearance. |
-| [us-ut-oaip-rma-2025-002](../../data/examples/instruments/us-ut-oaip-rma-2025-002.md) | 2026-09-23 | Prior receipt | Obtain an attributable post-term decision or retain unresolved status. |
-| [us-ut-oaip-rma-2026-001](../../data/examples/instruments/us-ut-oaip-rma-2026-001.md) | 2026-09-23 | Prior receipt | Find the §2.B commencement notice before deriving a term from the signature. |
+| [us-ut-oaip-rma-2025-002](../../data/examples/instruments/us-ut-oaip-rma-2025-002.md) | 2026-09-23 | Prior receipt | Confirm the §2.B notice and LLC/Inc. relationship separately. Phase 2 remains unapproved. |
+| [us-ut-oaip-rma-2026-001](../../data/examples/instruments/us-ut-oaip-rma-2026-001.md) | 2026-09-23 | Prior receipt | OAIP now lists a December 1, 2026 start. Check the separate §2.B notice. |
 ## Authorities
 
 | Record | Last verified | Change review | Human review question or action |

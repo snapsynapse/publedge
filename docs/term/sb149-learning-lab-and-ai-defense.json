@@ -96,11 +96,11 @@
     {
       "kind": "mapping-entry",
       "native_path": "data/examples/mapping/index.yml",
-      "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+      "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
       "canonical_unit": "entry:sb149-learning-lab-and-ai-defense",
       "canonical_sha256": "56836cab160c49426e9224ae78e504cdbfa8c30d175cba082b10d0b98f1a2b21",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
+      "review_packet_sha256": "26a6aae9a104e8b8761e752115fa7cd28638495871616af7c23b274e8bb27e59",
       "retained_primary_sha256": [
         "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835",
         "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"

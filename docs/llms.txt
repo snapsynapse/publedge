@@ -1,7 +1,7 @@
 # PubLedge
 
 > Transparent recordkeeping protocol for fact-specific written interpretations between two parties — JIAs, RMAs, no-action letters, private letter rulings, and analogous instruments.
-> Tracks 15 legal instruments, 32 obligations, and 9 provisions across 5 authorities.
+> Tracks 16 legal instruments, 32 obligations, and 9 provisions across 5 authorities.
 
 ## Maintenance scope
 
@@ -22,8 +22,9 @@ Weekly checks flag overdue records and temporal inconsistencies for human review
 - [PubLedge proposed template (unissued): Utah Mental Health Chatbot Disclosure](https://publedge.org/us/utah/oaip/jia/2026-001/): proposed
 - [Utah OAIP × ElizaChat — Teen Mental-Health App RMA (2024)](https://publedge.org/us/utah/oaip/rma/2024-001/): expired
 - [Utah OAIP × Dentacor — AI-Assisted Dental Radiograph Diagnosis RMA (2025)](https://publedge.org/us/utah/oaip/rma/2025-001/): expired
-- [Utah OAIP × Doctronic — AI Prescription Renewal RMA (2025)](https://publedge.org/us/utah/oaip/rma/2025-002/): unresolved
-- [Utah OAIP × Legion Health — AI Maintenance Psychiatric Refill RMA (2026)](https://publedge.org/us/utah/oaip/rma/2026-001/): enacted
+- [Utah OAIP × Doctronic — AI Prescription Renewal RMA (2025)](https://publedge.org/us/utah/oaip/rma/2025-002/): superseded
+- [Utah OAIP × Legion Health — AI Maintenance Psychiatric Refill RMA (2026)](https://publedge.org/us/utah/oaip/rma/2026-001/): enforcing
+- [Utah OAIP × Doctronic Inc. — Prescription Refill Extension (2026)](https://publedge.org/us/utah/oaip/rma/2026-002/): enforcing
 
 ## Obligations
 
@@ -33,7 +34,7 @@ Weekly checks flag overdue records and temporal inconsistencies for human review
 - [ADMT Deployer Notice Before Consequential Decision](https://publedge.org/primary/admt-deployer-pre-decision-notice/): prospective; 1 legal instruments support this
 - [ADMT Developer Documentation To Deployer](https://publedge.org/primary/admt-developer-documentation-to-deployer/): prospective; 1 legal instruments support this
 - [ADMT Post-Adverse Explanation Within 30 Days](https://publedge.org/primary/admt-post-adverse-explanation-30-days/): prospective; 1 legal instruments support this
-- [AI-Authorized Prescription Renewal (Utah Pilot)](https://publedge.org/primary/ai-authorized-rx-renewal/): operative; 2 legal instruments support this
+- [AI-Authorized Prescription Renewal (Utah Pilot)](https://publedge.org/primary/ai-authorized-rx-renewal/): operative; 3 legal instruments support this
 - [GenAI Is Not A Defense — Civil And Criminal](https://publedge.org/primary/ai-defense-elimination/): operative; 2 legal instruments support this
 - [Pay-To-Pay Fee Prohibited Without Express Authorization](https://publedge.org/primary/cfpb-pay-to-pay-fee-prohibited/): withdrawn; 1 legal instruments support this
 - [Unbundled Advice Fee Does Not Trigger CTA Registration](https://publedge.org/primary/cftc-unbundled-fee-not-cta-trigger/): operative; 1 legal instruments support this
@@ -54,11 +55,11 @@ Weekly checks flag overdue records and temporal inconsistencies for human review
 - [Named-Prescriber Enforcement Forborne](https://publedge.org/primary/named-prescriber-enforcement-forborne/): operative; 2 legal instruments support this
 - [RMA — Data Security Under §63A-19-102](https://publedge.org/primary/rma-data-security-63a-19-102/): operative; 4 legal instruments support this
 - [RMA — 30-Day End-Of-Term Report](https://publedge.org/primary/rma-end-of-term-report/): operative; 4 legal instruments support this
-- [RMA — Hold Harmless The State](https://publedge.org/primary/rma-hold-harmless-state/): operative; 4 legal instruments support this
+- [RMA — Hold Harmless The State](https://publedge.org/primary/rma-hold-harmless-state/): operative; 5 legal instruments support this
 - [RMA — 24-Hour Incident Notification](https://publedge.org/primary/rma-incident-notification-24hr/): expired; 1 legal instruments support this
-- [RMA — Monthly Report To OAIP](https://publedge.org/primary/rma-monthly-report-to-oaip/): operative; 4 legal instruments support this
+- [RMA — Monthly Report To OAIP](https://publedge.org/primary/rma-monthly-report-to-oaip/): operative; 5 legal instruments support this
 - [RMA — No Advertising Reference To Agreement](https://publedge.org/primary/rma-no-advertising-reference/): operative; 4 legal instruments support this
-- [Telehealth Compliance Anchored To Participant Proposal](https://publedge.org/primary/telehealth-compliance-per-proposal/): operative; 2 legal instruments support this
+- [Telehealth Compliance Anchored To Participant Proposal](https://publedge.org/primary/telehealth-compliance-per-proposal/): operative; 3 legal instruments support this
 
 ## Tools
 

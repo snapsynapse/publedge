@@ -17,11 +17,11 @@ search_terms:
 
 ## Summary
 
-The Doctronic and Legion agreements each permit AI authorization of a Utah resident’s verified prescription renewal during the period specified in §2. Both require a Utah-licensed pharmacist under Utah Code §58-17b. The agreements alone do not establish that either pilot may operate today.
+The original Doctronic and Legion agreements each permit AI authorization of a Utah resident’s verified prescription renewal during the period specified in §2. Both require a Utah-licensed pharmacist under Utah Code §58-17b. The Doctronic extension limits relief to routine refills for established treatment plans and requires written approval before advancing phases (§§19–20).
 
 ## What Counts
 
-- Doctronic limits renewals to the Project Overview in Schedule B and medications on the Schedule C formulary.
+- The initial Doctronic agreement limits renewals to the Project Overview in Schedule B and medications on the Schedule C formulary.
 - Legion permits authorization and issuance to the pharmacist for renewals described in its Proposal. Section 2 of that Proposal supplies the formulary.
 
 ## What Does Not Count

@@ -16,7 +16,7 @@ search_terms:
 
 ## Summary
 
-ElizaChat agreed to notify the Office within 24 hours of any incident that harmed a user’s health, safety or financial well-being. The clock runs from the incident.
+ElizaChat agreed to notify the Office within 24 hours of any incident that results in harm to the health, safety, or financial well-being of a user. The clock runs from the incident.
 
 ## What Counts
 

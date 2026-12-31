@@ -61,8 +61,8 @@ test('SB226 generated disclosures carry exact reviewed bridge inputs without pro
 });
 
 test('every OF record declares exact native evidence inputs and explicit review uncertainty', () => {
-    assert.equal(records.length, 130);
-    assert.equal(records.filter(r => r['@type'] !== 'of:Tombstone').length, 115);
+    assert.equal(records.length, 140);
+    assert.equal(records.filter(r => r['@type'] !== 'of:Tombstone').length, 125);
     for (const record of records) {
         if (record['@type'] === 'of:Tombstone') continue;
         assert.equal(record.projection_basis, 'native-record-projection', record['@id']);
@@ -266,9 +266,23 @@ test('development fixture pins every exclusion and separates the live 0.6 profil
     const bundles = Object.entries(readJson(api + 'index.json').files)
         .flatMap(([kind, name]) => readJson(api + name)[kind]);
     const bundled = new Map(bundles.map(record => [record['@id'], record]));
-    assert.equal(records.length, candidate.records);
-    assert.equal(byId.size, candidate.records);
-    assert.equal(bundles.length, candidate.records);
+    // The pinned development trial predates the extension. Account for each
+    // added live identifier without changing the trial or any of its holds.
+    const baseline = require('./fixtures/of-identifier-continuity.json').identifiers;
+    assert.equal(baseline.length, candidate.records);
+    const expected = new Set(baseline.map(row => row.id));
+    for (const suffix of [
+        'instrument/us-ut-oaip-rma-2026-002', 'determination/us-ut-oaip-rma-2026-002-issuance',
+        'party/us-ut-oaip-rma-2026-002-doctronic-inc',
+        'party/us-ut-oaip-rma-2026-002-utah-office-of-artificial-intelligence-policy',
+        'party/us-ut-oaip-rma-2026-002-utah-division-of-professional-licensing',
+        'term/doctronic-extension-obligations',
+        ...['ai-authorized-rx-renewal', 'rma-monthly-report-to-oaip', 'rma-hold-harmless-state',
+            'telehealth-compliance-per-proposal'].map(id => 'obligation/doctronic-extension-obligations-' + id)
+    ]) expected.add('https://publedge.org/' + suffix + '.json');
+    assert.deepEqual(new Set(byId.keys()), expected);
+    assert.equal(records.length, expected.size);
+    assert.equal(bundles.length, expected.size);
     assert.deepEqual(new Set(bundled.keys()), new Set(byId.keys()));
     for (const { subject, predicate, object } of holds) {
         const record = byId.get(subject);

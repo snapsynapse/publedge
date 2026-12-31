@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "meta": {
     "canonical_url": "https://publedge.org/us/utah/oaip/rma/2025-002/",
-    "generated": "2026-12-29T00:00:00.000Z",
+    "generated": "2026-12-30T00:00:00.000Z",
     "schema": "https://publedge.org/schema/instrument.schema.json",
     "admission": {
       "status": "reviewed-changes",
@@ -32,6 +32,10 @@
     "issuance_event": "gist:Determination",
     "enacted": "2025-10-24",
     "effective": "2025-10-24",
+    "term_start": "2025-10-24",
+    "term_end": "2026-10-24",
+    "commencement_date_trigger": null,
+    "operational_observation": "OAIP's Authorized AI Pilots page, retrieved December 30, 2026 (Mountain time), lists Doctronic as Active for a second term from October 25, 2026 to October 25, 2027. All three parties signed the extension on October 23, 2026. The pilot remains in Phase 1. A licensed practitioner must authorize every request. OAIP reports that it has not approved Phase 2 for any medication group.",
     "official_url": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/doctronic/",
     "obligation_kind": [
       "permission",
@@ -94,22 +98,10 @@
       "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf"
     ],
     "terms": null,
-    "status": "unresolved",
-    "status_unresolved": {
-      "since": "2026-10-24",
-      "last_evidenced_status": "enforcing",
-      "question": "The initial term ended 2026-10-24. OAIP's register still lists Doctronic as Active with that term, and OAIP's FAQ says continuation past October 2026 requires an Office decision. No retained source shows an extension or renewal grant, denial, new term, or termination.",
-      "last_checked": "2026-11-01",
-      "evidence": [
-        "data/admission/sources/doctronic/2026-11-01/doctronic-card-new-20261101.txt",
-        "data/admission/sources/doctronic/2026-10-15/ai-faq.txt",
-        "data/admission/sources/doctronic/2026-10-15/Doctronic-Final-Agreement.txt",
-        "ops/evidence/doctronic-postterm-review-2026-10-26.md"
-      ]
-    },
+    "status": "superseded",
     "editorial_status": "published",
     "supersedes": null,
-    "superseded_by": null,
+    "superseded_by": "us-ut-oaip-rma-2026-002",
     "authority_response": null,
     "last_verified": "2026-09-23",
     "timeline": [],
@@ -144,7 +136,7 @@
       "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/doctronic/"
     ],
     "dateCreated": "2026-04-19",
-    "dateModified": "2026-11-25",
+    "dateModified": "2026-12-30",
     "datePublished": "2025-10-24",
     "author": {
       "@type": "https://w3id.org/semanticarts/ns/ontology/gist/SubCountryGovernment",

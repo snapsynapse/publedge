@@ -19,7 +19,10 @@ function makeTempRepo() {
         const entityDir = path.join(dir, 'data', 'examples', kind);
         for (const name of fs.readdirSync(entityDir).filter(name => name.endsWith('.md'))) {
             const file = path.join(entityDir, name);
-            fs.writeFileSync(file, fs.readFileSync(file, 'utf-8').replace(/^last_verified:.*$/m, `last_verified: ${today}`));
+            const markdown = fs.readFileSync(file, 'utf-8');
+            fs.writeFileSync(file, /^last_verified:/m.test(markdown)
+                ? markdown.replace(/^last_verified:.*$/m, `last_verified: ${today}`)
+                : markdown.replace(/^---\n/, `---\nlast_verified: ${today}\n`));
         }
     }
     fs.cpSync(path.join(ROOT, 'scripts', 'verify.js'), path.join(dir, 'scripts', 'verify.js'));

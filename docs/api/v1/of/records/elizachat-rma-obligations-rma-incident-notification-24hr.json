@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/elizachat-rma-obligations-rma-incident-notification-24hr.json",
   "pub:id": "elizachat-rma-obligations-rma-incident-notification-24hr",
   "title": "RMA — 24-Hour Incident Notification",
-  "content": "ElizaChat agreed to notify the Office within 24 hours of any incident that harmed a user’s health, safety or financial well-being. The clock runs from the incident.",
+  "content": "ElizaChat agreed to notify the Office within 24 hours of any incident that results in harm to the health, safety, or financial well-being of a user. The clock runs from the incident.",
   "created_by": [
     "https://publedge.org/term/elizachat-rma-obligations.json"
   ],
@@ -90,7 +90,7 @@
     {
       "kind": "mapping-entry",
       "native_path": "data/examples/mapping/index.yml",
-      "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+      "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
       "canonical_unit": "entry:elizachat-rma-obligations",
       "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
       "admission_status": "legacy-unreviewed",
@@ -102,11 +102,11 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/rma-incident-notification-24hr.md",
-      "native_file_sha256": "e4383fbdfa3c2ec192332825bfae365cc528dba2b2602f3918b107781c3d005d",
+      "native_file_sha256": "3116a038a30bed07bd70ef853ce2268badc58aa1b31e995ceebc4798b597f086",
       "canonical_unit": null,
-      "canonical_sha256": "ebaacecd472c71f6758bc5340eb3e1ff47bba9e69a145d2fa8d17c2717876d18",
+      "canonical_sha256": "c9a63852b751fe47c0e9420cc709a91f092cad7dd438af7e9a70fdb61c57e413",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "84f1a45139b3caa781ed4ed44183c90c746e277b712ce89657a16f7357ba8113",
+      "review_packet_sha256": "82fe0528e14dd4b0a59bb0b2566fb5f99cd70987887c3cac3bb27c114d69665c",
       "retained_primary_sha256": [
         "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c"
       ],

@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "meta": {
+    "canonical_url": "https://publedge.org/us/utah/oaip/rma/2026-002/",
+    "generated": "2026-12-30T00:00:00.000Z",
+    "schema": "https://publedge.org/schema/instrument.schema.json",
+    "admission": {
+      "status": "reviewed-changes",
+      "limits": "Traceability and declared review only; no automatic legal truth, completeness, authenticated reviewer identity, or currentness certification."
+    }
+  },
+  "record": {
+    "id": "us-ut-oaip-rma-2026-002",
+    "legacy_id": null,
+    "official_ref": null,
+    "instance": "2026-002",
+    "slug": "utah-doctronic-rx-renewal-extension-2026",
+    "title": "Utah OAIP × Doctronic Inc. — Prescription Refill Extension (2026)",
+    "type": "rma",
+    "source": "demonstration-remap",
+    "jurisdiction": "us-ut",
+    "authority": "utah-oaip",
+    "url": "https://publedge.org/us/utah/oaip/rma/2026-002/",
+    "issued_by": {
+      "@type": "https://w3id.org/semanticarts/ns/ontology/gist/SubCountryGovernment",
+      "name": "Utah Office of Artificial Intelligence Policy (OAIP)",
+      "ref": "https://commerce.utah.gov/ai/"
+    },
+    "author_or_proponent": null,
+    "intended_authority": null,
+    "intended_authority_url": null,
+    "issuance_event": "gist:Determination",
+    "enacted": "2026-10-23",
+    "effective": null,
+    "term_start": "2026-10-25",
+    "term_end": "2027-10-25",
+    "commencement_date_trigger": "Customer availability and written notice to OAIP under §2.B, subject to signatures under §4.B. Term dates follow the Office register.",
+    "operational_observation": "OAIP's Authorized AI Pilots page, retrieved December 30, 2026 (Mountain time), lists Doctronic as Active for a second term from October 25, 2026 to October 25, 2027. All three parties signed the extension on October 23, 2026. The pilot remains in Phase 1. A licensed practitioner must authorize every request. OAIP reports that it has not approved Phase 2 for any medication group.",
+    "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/12/RMA-Doctronic-Extension-10.23.26.pdf",
+    "obligation_kind": [
+      "permission",
+      "requirement",
+      "restriction"
+    ],
+    "reliance_scope": "requesting-party-only",
+    "parties": [
+      {
+        "name": "Utah Office of Artificial Intelligence Policy",
+        "role": "issuing_authority"
+      },
+      {
+        "name": "Utah Division of Professional Licensing",
+        "role": "co_signatory_authority"
+      },
+      {
+        "name": "Doctronic Inc.",
+        "role": "participant"
+      }
+    ],
+    "statute_anchors": [
+      {
+        "cite": "Utah Code §13-72-401"
+      },
+      {
+        "cite": "Utah Code §26B-4-704"
+      },
+      {
+        "cite": "Utah Code §58-17b"
+      }
+    ],
+    "publication_citations": [
+      "https://commerce.utah.gov/wp-content/uploads/2026/12/RMA-Doctronic-Extension-10.23.26.pdf",
+      "https://commerce.utah.gov/ai/regulatory-relief/authorized-pilots/"
+    ],
+    "terms": null,
+    "status": "enforcing",
+    "editorial_status": "draft",
+    "supersedes": "us-ut-oaip-rma-2025-002",
+    "superseded_by": null,
+    "authority_response": null,
+    "last_verified": null,
+    "timeline": [],
+    "source_documents": []
+  },
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "LegalDocument",
+    "identifier": "us-ut-oaip-rma-2026-002",
+    "name": "Utah OAIP × Doctronic Inc. — Prescription Refill Extension (2026)",
+    "headline": "Utah OAIP × Doctronic Inc. — Prescription Refill Extension (2026)",
+    "description": "Regulatory Mitigation Agreement (us-ut)",
+    "url": "https://publedge.org/us/utah/oaip/rma/2026-002/",
+    "sameAs": [
+      "https://commerce.utah.gov/wp-content/uploads/2026/12/RMA-Doctronic-Extension-10.23.26.pdf"
+    ],
+    "dateCreated": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "datePublished": "2026-10-23",
+    "author": {
+      "@type": "https://w3id.org/semanticarts/ns/ontology/gist/SubCountryGovernment",
+      "name": "Utah Office of Artificial Intelligence Policy (OAIP)",
+      "url": "https://commerce.utah.gov/ai/"
+    },
+    "about": [
+      {
+        "@type": "Legislation",
+        "name": "Utah Code §13-72-401"
+      },
+      {
+        "@type": "Legislation",
+        "name": "Utah Code §26B-4-704"
+      },
+      {
+        "@type": "Legislation",
+        "name": "Utah Code §58-17b"
+      }
+    ],
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "Utah Artificial Intelligence Learning Laboratory"
+    },
+    "license": "Demonstration remap of a publicly archived authority artifact. Not an authority-issued PubLedge instrument. The official source controls."
+  }
+}

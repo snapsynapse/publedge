@@ -11,7 +11,7 @@
     {
       "id": "container-comparison",
       "name": "Legal Instrument Comparison",
-      "description": "Compare 15 legal instruments across 32 obligations",
+      "description": "Compare 16 legal instruments across 32 obligations",
       "url": "https://publedge.org/compare.html"
     },
     {
@@ -199,14 +199,20 @@
       {
         "id": "us-ut-oaip-rma-2025-002",
         "name": "Utah OAIP × Doctronic — AI Prescription Renewal RMA (2025)",
-        "status": "unresolved",
+        "status": "superseded",
         "url": "https://publedge.org/us/utah/oaip/rma/2025-002/"
       },
       {
         "id": "us-ut-oaip-rma-2026-001",
         "name": "Utah OAIP × Legion Health — AI Maintenance Psychiatric Refill RMA (2026)",
-        "status": "enacted",
+        "status": "enforcing",
         "url": "https://publedge.org/us/utah/oaip/rma/2026-001/"
+      },
+      {
+        "id": "us-ut-oaip-rma-2026-002",
+        "name": "Utah OAIP × Doctronic Inc. — Prescription Refill Extension (2026)",
+        "status": "enforcing",
+        "url": "https://publedge.org/us/utah/oaip/rma/2026-002/"
       }
     ],
     "primaries": [
@@ -492,7 +498,7 @@
     "protocol_authority_response": "https://publedge.org/about/#authority-response"
   },
   "meta": {
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "built_with": "Knowledge as Code",
     "pattern_url": "https://knowledge-as-code.com",
     "template_url": "https://github.com/snapsynapse/knowledge-as-code-template"

@@ -1,0 +1,1642 @@
+        AGREEMENT EXTENSION BETWEEN THE OFFICE OF ARTIFICIAL
+ INTELLIGENCE POLICY, THE DIVISION OF PROFESSIONAL LICENSING, AND
+                            DOCTRONIC
+Section 1. Parties
+
+A. The Office of Artificial Intelligence Policy created in Utah Code § 13-72-201, an office
+within the Utah Department of Commerce (hereinafter “Office”).
+
+B. The Division of Professional Licensing, a division within the Utah Department of Commerce
+(hereinafter “Division”).
+
+C. Doctronic Inc. (hereinafter “Participant”).
+
+Section 2. Commencement Date and Demonstration Period
+
+A. This Agreement shall be effective for twelve (12) months beginning on the Commencement
+Date.
+
+B. The Commencement Date shall be the date on which Participant makes the AI technology
+available to customers and delivers written notice to the Office that the AI technology is
+available.
+
+Section 3. Purpose and Authority
+
+A. The Office is a state agency authorized to administer the Artificial Intelligence Learning
+Laboratory Program (Utah Code. § 13-72-301).
+
+B. The Office may, in consultation with relevant agencies, negotiate and grant limited regulatory
+mitigation agreements to further the purposes of the Artificial Intelligence Learning Laboratory
+Program (Utah Code § 13-72-401).
+
+C. The Division is a state agency that administers and enforces all licensing laws of Title 58,
+Occupations and Professions (Utah Code § 58-1-103).
+
+D. Participant has applied to the Office for this regulatory mitigation and the applicant’s final
+proposal and safety protocol is incorporated in Schedule B of this Agreement (hereinafter
+referred to as the “Proposal”).
+
+
+
+
+                                                                                                    1
+E. This agreement is a grant of regulatory mitigation only and does not constitute an
+endorsement or approval from the State of Utah or any of its political subdivisions of
+Participant’s use of artificial intelligence technologies.
+
+Section 4. Scope of Mitigation
+
+A. The Office, in agreement with the Division, grants regulatory mitigation, reflected in
+Schedule A, to Participant’s provision of services using artificial intelligence technologies solely
+as outlined in the Proposal. The term of this Agreement, along with the term of any subsequent
+agreement extensions, shall constitute Participant’s demonstration period.
+
+B. The demonstration period and accompanying mitigation specified in Schedule A shall become
+effective on the Commencement Date, provided that, prior to or on such date, this Agreement has
+been signed by all parties.
+
+C. Participant is subject to all applicable Federal, State, and local laws not expressly waived or
+modified by the terms of this Agreement, including any changes to existing law during the
+demonstration period (Utah Code § 13-72-401(7)). If relevant laws change during the
+demonstration period and affect the enforceability of any provision of this Agreement, the Office
+may require the parties to amend this Agreement. If such amendment is required, the terms and
+mitigation described in this Agreement will remain in full force and effect until any amendment
+is executed. If no new agreement can be made, this Agreement will be terminated effective on
+the day the relevant law went into effect or when the parties mutually agree no amendment can
+be reached, whichever date is later.
+
+D. Except as related to the relief granted in this Agreement, nothing in this Agreement prevents
+any user of the Participant’s AI technology, any third party, the State of Utah, or any of its
+subdivisions other than the Division, from seeking any legally available remedy from Participant
+under laws not expressly waived or modified by the terms of this Agreement in the event such
+user or third party is physically harmed as a result of using the Participant’s AI technology.
+
+Section 5. Scope of Activities
+
+A. Participant shall perform all relevant activities in accordance with the methodologies and
+safety protocols set forth in the Proposal. The Proposal may be amended by Participant or the
+Office’s Director, in agreement with the Division, as long as the amendment approval is in
+writing and signed by all Parties.
+
+B. Participant may not use regulatory mitigation specified in this agreement to create or provide
+goods, services, or labor not specified in the Proposal.
+
+
+
+
+                                                                                                    2
+Section 6. General Participant Obligations
+
+Unless the Office determines otherwise in writing, Participant agrees as follows:
+
+A. Capacity
+
+Participant shall possess the technical expertise, financial resources, and capability to responsibly
+deploy and use the proposed artificial intelligence technology. Participant shall also have an
+effective plan to monitor and minimize both identified and potential risks from the activities of
+Participant’s AI technology.
+
+B. Safeguards
+
+       1. Participant shall abide by safeguards, including safety measures, testing protocols,
+       quality assurance, and oversight methodologies outlined in the Proposal to protect users
+       of Participant’s AI technology from potential harm that may result from such activities.
+       Participant shall abide by any other safeguards prescribed by the Office set forth in this
+       Agreement.
+
+       2. Participant is fully responsible for the proper and efficient monitoring, operation, and
+       maintenance of any activities stemming from the mitigation granted in this Agreement.
+
+       3. Participant’s Terms of Service, Terms of Use, End User License Agreements, or any
+       other agreements presented to or required of end users to engage in Participant’s artificial
+       intelligence technology shall not disclaim, limit, restrict, or exclude Participant’s legal
+       liability for physical, medical, or legal harm resulting from the outputs of Participant's
+       artificial intelligence technology authorized under this Agreement. Participant shall
+       submit all current and proposed user-facing Terms of Service, Terms of Use, and End
+       User License Agreements to the Office for review prior to the Commencement Date.
+
+C. Registration
+
+Participant must be registered to do business in the State of Utah.
+
+D. Permissions
+
+       1. Participant may make public statements or engage in related publicity consistent with
+       scope and purpose of this Agreement, except that Participant shall not include any
+       statement in advertising, media, or promotional materials that implies the Office’s or
+
+
+
+
+                                                                                                     3
+      State of Utah’s endorsement of Participant or Participant’s technology. Factual
+      statements will not be considered as implying any endorsement.
+
+      2. Except as related to the relief granted in this Agreement, Participant is responsible for
+      obtaining and maintaining all necessary permits, licenses, and permissions required for
+      the activities in Participant’s Proposal from other federal, state, or local government
+      agencies having jurisdiction over activities in the Proposal. Participant shall furnish any
+      such permits and approvals to the Office upon request.
+
+E. Data Security
+
+      1. Participant shall comply with all privacy and safe data usage requirements as set forth
+      in the Proposal and as stipulated by the Office in this Agreement.
+
+      2. Participant shall not advertise a specific product or service (excluding clinical triage,
+      provider escalation, and telehealth services authorized under this Agreement) to a Utah
+      user engaging with Participant’s artificial intelligence technology, unless Participant:
+
+              a. clearly and conspicuously identifies the advertisement as an advertisement; and
+
+              b. clearly and conspicuously discloses to the Utah user any sponsorship, business
+              affiliation, or agreement that participant has with a third party to promote,
+              advertise, or recommend the product or service.
+
+      3. Participant shall not sell, lease, license, or otherwise transfer user data, personal health
+      information, or derived metadata to any third-party.
+
+      4. Notwithstanding Section 6(E)(3), Participant may disclose user data solely under the
+      following defined circumstances:
+
+              a. To cloud infrastructure, hosting, or technical service providers acting strictly on
+              Participant’s behalf for services necessary to engage in the activities described in
+              Schedule B of this Agreement.
+
+              b. To licensed Utah pharmacists, pharmacies, or treating providers, solely as
+              necessary to issue, transmit, and fulfill prescription orders or deliver telehealth
+              care authorized by this Agreement.
+
+              c. To the Office, the Division, or OAIP-vetted third-party auditors to fulfill
+              mandatory reporting, statistical validation, and evaluation requirements under
+
+
+
+
+                                                                                                        4
+             Section 6(H) and Section 20(E), provided that individual-level data shared for
+             external validation is de-identified.
+
+             d. As required to comply with applicable federal or state law, judicial orders, or
+             administrative subpoenas.
+
+             e. To third parties specifically designated by the user/patient upon receiving the
+             user's explicit, affirmative consent or direct instruction in accordance with Section
+             20(D).
+
+             f. Participant may disclose or transfer user data, personal health information, and
+             derived metadata in connection with a bona fide merger, acquisition, bona fide
+             financing, reorganization, or sale of all or part of Participant’s business to which
+             the data relates, including necessary due diligence, provided that the disclosure,
+             transfer, and subsequent use comply with applicable law, existing privacy
+             commitments, and applicable limitations in Section 13 of this Agreement.
+
+             i. To Participant's affiliates, including Doctronic MSO Inc. and affiliated
+             professional entities, for treatment, payment, and health care operations as defined
+             in 45 CFR § 164.501.
+
+             j. To legal counsel, auditors, insurers, and clinical reviewers bound by
+             confidentiality, solely to provide services to Participant.
+
+             k. To federal or state government agencies, and de-identified or aggregate data for
+             research, publication, or regulatory submissions.
+
+             l. As otherwise approved in writing by the Office
+
+F. Cybersecurity
+
+      1. Participant shall implement reasonable protections against data leaks to minimize the
+      risk of breach of confidential information in accordance with the data security and
+      privacy protection protocols described in Participant’s Proposal and with general
+      cybersecurity best practices. These protections include, as applicable:
+
+             a. Keeping data system testing environments separate from production
+             environments;
+
+
+
+
+                                                                                                    5
+               b. Maintaining reasonable server and storage capacity to enable continuous
+               availability of data systems;
+
+               c. Formally managing technology assets through their lifecycle; and
+
+               d. Using integrity checking mechanisms to verify software, firmware, and
+               information integrity.
+
+       2. Participant shall ensure that its cyber security framework is regularly updated to
+       address emerging threats and vulnerabilities.
+
+G. Disclosures
+
+       1. Participant shall abide by the disclosure requirements specified in Schedule A of this
+       Agreement.
+
+H. Reporting
+
+       1. Participant shall, for the duration of this Agreement, submit monthly, quarterly, and
+       annual reports to the Office at ai@utah.gov. All reports shall include the information
+       specified in Schedule A of this Agreement.
+
+       2. Subject to the Office’s confidentiality obligation described in Section 10 of this
+       Agreement, for the duration of this Agreement, the Office will make the quarterly reports,
+       as submitted by Participant, available to the public.
+
+       3. Participants will share de-identified individual level data (as available) from the pilot
+       with a third-party auditor vetted by the Office for external validation at a monthly,
+       quarterly, and annual basis. To the extent any audit process requires data that is not
+       deidentified to HIPAA standards, Participant will not be required to provide that data
+       until appropriate measures are in place to meet Participant’s HIPAA obligations.
+       Participant shall comply with all reasonable data sharing requirements, including the
+       minimum number of samples required for statistical testing articulated in Schedule A.
+
+J. Failure to meet obligations.
+
+       1. If Participant fails to meet any of the obligations set forth in this Section or Schedule
+       A, the Office may request more comprehensive reports from Participant and a mutually
+       agreeable plan for resolving any issues related to such obligations. Participant shall have
+       at least thirty (30) business days to propose and implement a cure. The Office shall not
+
+
+
+
+                                                                                                      6
+       unreasonably withhold or delay acceptance of Participant's proposed plan or cure. If, after
+       good-faith collaboration and the expiration of the applicable cure period, Participant
+       cannot put forward a plan to adequately resolve the issue, as determined by the Office,
+       the Office may elect to terminate this Agreement. In the event the Office terminates this
+       Agreement under this provision, the Participant shall be given 30 days to cease operations
+       of the AI Technology in Utah (“Unwinding Period”).
+
+       2. Notwithstanding the Unwinding Period expressed in Section 6 (J)(1) the Office may
+       forgo the Unwinding Period in the event of a Sentinel Safety event.
+
+Section 7. Notice
+
+All notices required to be given, by either Party to the other, shall be deemed fully given when
+delivered by email addressed and sent, with any required copies, as provided on the signature
+page of this Agreement. Any party may change its notice address by giving the other party notice
+of the change in accordance with this Section.
+
+Section 8. Indemnification
+
+Participant agrees to hold the Office and the Division, including their agents, officers, and
+employees harmless from any claims, liabilities, damages, losses, or expenses arising from the
+services and technology provided by Participant under its Proposal and enabled by the mitigation
+granted in this Agreement.
+
+Section 9. Intellectual Property
+
+Nothing in this Agreement shall be construed to transfer, assign, license, or otherwise convey
+any intellectual property rights from one party to the other. Each party retains all right, title, and
+interest in and to any intellectual property (including algorithms, models, software, data
+structures, protocols, designs, developments, documentation, improvements, inventions,
+processes, techniques, technology, tools, and any other proprietary rights) it owns, develops, or
+otherwise controls, whether created before, during, or after the term of this Agreement, and
+regardless of whether such development occurs in connection with, in performance of, or
+independently of this Agreement. No rights are granted by implication, estoppel, or otherwise.
+
+Section 10. Public Records
+
+A. The Office is a governmental entity subject to the Government Records Access and
+Management Act, Utah Code §§ 63G-2-103 to 63G-2-901 (“GRAMA”). Accordingly, records in
+the Office’s possession, including this Agreement, may be subject to public disclosure. The
+
+
+
+
+                                                                                                         7
+Office’s confidentiality obligations shall comply with GRAMA. The Office will classify
+Participant’s application for regulatory mitigation and any reports required by Section 6(H) of
+this Agreement as protected records, where permitted by applicable law, in accordance with Utah
+Code §§ 63G-2-305 and 63G-2-309, except where explicitly stated in this Agreement or a Pilot
+Addendum
+
+B. Participant shall submit all confidentiality claims to the Office in accordance with Utah Code
+§ 63G-2-309 for any confidential, proprietary, or trade secret information. To the extent
+permitted by GRAMA, the Office shall treat Participant’s additional information (collectively,
+with Participant’s application and any required reports, “Participant Information”) submitted in
+connection with this Agreement or any Pilot Addendum as protected records in accordance with
+Utah Code § 63G-2-305, except where explicitly stated in this Agreement or a Pilot Addendum.
+The Office shall provide Participant with prompt written notice of any GRAMA request or other
+legal process seeking disclosure of Participant Information and, where permitted, a reasonable
+opportunity to seek protection prior to disclosure. To the extent disclosure is required, the Office
+shall disclose only the portion required by law and use reasonable efforts to redact Participant
+Information. The Office shall use Participant Information solely for purposes of administering
+this Agreement and shall not use such information to develop or train artificial intelligence
+systems without Participant’s prior written consent.
+
+Section 11. Choice of Law, Venue, and Jurisdiction
+
+This Agreement shall be governed by and construed pursuant to the laws of the State of Utah.
+The Parties will submit to the jurisdiction of the court of the State of Utah for any dispute arising
+out of this agreement or the breach thereof. Venue shall be in the Salt Lake Department, Third
+Judicial District in and for Salt Lake County, State of Utah.
+
+Section 12. Termination
+
+The Office or Participant may terminate this Agreement at any time, and for any reason, prior to
+the completion of the 12-month mitigation period or during any subsequent extension term.
+(Utah Code § 13-72-401(8)). Upon providing notice of termination by the Office, Participant
+shall be given an Unwinding Period. During this Unwinding Period, the Agreement continues in
+full force and effect. Termination shall be effective upon expiration of the Unwinding Period.
+
+Section 13. Assignment, Transfer, and Collateral Use
+
+Participant may not assign or transfer regulatory mitigation granted in this Agreement without
+the prior written consent of the Office. Approval of an assignment does not establish any legal
+
+
+
+
+                                                                                                    8
+relationship between the Office and any other third party. The Office shall not be liable for any
+act or omission committed pursuant to such an assignment.
+
+Section 14. Entire Agreement
+
+A. This Agreement, including all referenced documents and attachments, constitutes the entire
+agreement between the Parties regarding the subject matter hereof.
+
+B. This Agreement, together with any amendments or addenda approved by the Office,
+supersedes any other written or oral understanding of the Parties. This Agreement may not be
+modified except by a written instrument executed by all Parties. This Agreement may be signed
+in counterparts and may be signed electronically.
+
+Section 15. Agreement Extension
+
+Participant may request no more than two (2) extensions of up to 12 months for regulatory
+mitigation. Extension requests must be made no later than 30 days before the end of the ongoing
+period. The Office, in agreement with the Division, shall grant or deny an extension request
+before expiration of the initial demonstration period or any subsequent extension term in
+accordance with Utah Code § 13-72-403. In the event the Office, in agreement with the Division,
+denies the extension request, Participant shall be granted an Unwinding Period.
+
+Section 16. Severability
+
+If any portion of this Agreement is held to be invalid or unenforceable, the remaining portions of
+this Agreement will remain in full force and effect. Any invalid or unenforceable portions will be
+interpreted to give effect to the intent of the original portion. If such construction is not possible,
+the invalid or unenforceable portion will be severed from this Agreement but the rest of the
+Agreement will remain in full force and effect.
+
+Section 17. Survival
+
+Sections 4 (Scope of Mitigation); 8 (Indemnification) 9 (Intellectual Property); 10 (Public
+Records); 11 (Choice of Law); 16 (Severability); and Schedule A, and any other provisions that
+by their nature are intended to survive or expiration, will survive the termination or expiration of
+this Agreement.
+
+Section 18. Signatures
+
+
+
+
+                                                                                                      9
+The individuals executing this Agreement represent and warrant that they have the legal capacity
+and authority to do so on behalf of their respective legal entities.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement and the 12-month
+Demonstration Period shall be effective as of the Commencement Date specified in Section 2.
+
+
+
+Zach Boyd (Oct 23, 2026 11:46:07 MDT)
+________________________________            10/23/2026
+                                            _____________________________
+ZACHARY BOYD, PhD                           Date
+Director
+Office of Artificial Intelligence Policy
+
+
+________________________________
+                                            10/23/2026
+                                            _____________________________
+DEBORAH BLACKBURN                             Date
+Assistant Director
+Division of Professional Licensing
+
+Matt Pavelle                                10/23/2026
+_________________________________
+Matt Pavelle (Oct 23, 2026 14:07:39 EDT)    _____________________________
+MATT PAVELLE                                Date
+President
+Doctronic Inc.
+                                     Schedule A
+Section 19. Mitigation Offered
+
+The Office, in agreement with the Division, grants Participant the following regulatory
+mitigation measures during the demonstration period articulated in Section 2 and Section 4 so
+long as Participant abides by the terms of this Agreement:
+
+A. Participant may, using its artificial intelligence technology, deploy a prescription refill
+platform for routine refills of existing, provider-prescribed medications under Utah Code § 58-
+17b.
+
+B. The Division will, regarding the activities described in Section 19(A) of this Agreement,
+forgo any enforcement action against Participant under the following provisions solely for
+routine refills of existing, provider-prescribed medications for patients with an established
+treatment plan:
+
+       1. Utah Code § 58-1-501(1) and (2) and administrative rule UAC R156-1-501(2)(b);
+
+       2. Provisions relating to unlawful conduct in Utah Code §§ 58-17b-501, 58-31b-501, 58-
+       67-501, and 58-68-501;
+
+       3. Provisions relating to unprofessional conduct in Utah Code §§ 58-17b-502, 58-31b-
+       502, 58-67-502, and 58-68-502; and
+
+       4. Provisions relating to unprofessional conduct in Utah Admin. Code R156-17b-502,
+       R156-31b-502, R156-67-502, and R156-68-502.
+
+C. The Division will forgo any enforcement action against Participant under Utah Code § 26B-4-
+704(6) and administrative rule UAC R156-1-602 provided that Participant’s artificial intelligence
+technology meets all obligations of telehealth providers in Section 20(A) of this Agreement.
+
+D. The Division will, regarding the activities described in Section 19(A) of this Agreement,
+forgo any enforcement action against any affiliated professional entity or provider employed or
+contracted by Participant who (1) acts in reliance on Participant's artificial intelligence
+technology to authorize medical care described in the Proposal and (2) does not interact directly
+with a patient or other health care provider under the following provisions solely for routine
+refills of existing, provider-prescribed medications for patients with an established treatment
+plan:
+
+
+
+
+                                                                                                  11
+       1. Utah Code § 58-1-501(1) and (2) and administrative rule UAC R156-1-501(2)(b);
+
+       2. Provisions relating to unlawful conduct in Utah Code §§ 58-17b-501, 58-31b-501, 58-
+       67-501, and 58-68-501;
+
+       3. Provisions relating to unprofessional conduct in Utah Code §§ 58-17b-502, 58-31b-
+       502, 58-67-502, and 58-68-502; and
+
+       4. Provisions relating to unprofessional conduct in Utah Admin. Code R156-17b-502,
+       R156-31b-502, R156-67-502, and R156-68-502.
+
+E. The nonenforcement mitigation articulated in this Section applies only to actions authorized
+by this Agreement and does not preclude enforcement actions for other unlawful or
+unprofessional conduct.
+
+F. No mitigation articulated in this section applies to any other services offered by Participant on
+https://www.doctronic.ai/ or any Doctronic apps. The mitigation articulated in this Agreement
+applies only to Participant’s technology that autonomously refills existing, provider-prescribed
+medications for patients with an established treatment plan, as described in the Proposal. No
+mitigation articulated in this Section provides any exemption to, stay of enforcement of, or other
+mitigation from, any other provision of law related to such additional services.
+
+Section 20. Additional Participant Obligations
+
+In addition to the General Participant Obligations detailed in Section 6 of this Agreement,
+Participant agrees as follows:
+
+A. Capacity
+
+       1. Participant’s artificial intelligence technology shall adhere to all requirements as a
+       telehealth provider as set forth in Utah Code § 26B-4-704, with the exception of the
+       following:
+
+               a. Participant’s artificial intelligence technology is deemed in compliance with
+               subsections (2)(a)(i), (2)(b), and (2)(e) of such section if Participant’s artificial
+               intelligence technology follows the protocols outlined in Schedule B.
+
+               b. Participant’s artificial intelligence technology is deemed not in violation of
+               subsection (4) of such section if Participant’s artificial intelligence technology
+               follows the protocols outlined in Schedule B.
+
+
+
+
+                                                                                                       12
+                c. Utah Code § 26B-4-704(5) shall not apply to Participant’s artificial intelligence
+                technology.
+
+      2. Participants shall maintain patient’s electronic health records in a portable format or
+      allow patients to promptly download or share their electronic health records upon request.
+
+B. Safeguards
+
+      1. Prior to the Commencement Date specified in Section 2, Participant shall furnish the
+      Office with a Certificate of Insurance or other satisfactory documentation evidencing the
+      requisite professional liability insurance coverage. Participant shall possess and
+      continuously maintain such professional liability insurance coverage throughout the
+      duration of this Agreement.
+
+      2. Participant shall abide by the procedures and safety protocols in the Proposal and
+      ensure that:
+
+                a. Activities described in the Proposal comply with federal regulations, including
+                45 CFR § 164.
+
+                b. Any health care provider, as defined in 45 CFR § 160.103, who interacts
+                directly with an individual residing in the State of Utah through a telehealth
+                service, as defined in Utah Code § 26B-4-704(1)(h) is a provider, as defined in
+                Utah Code § 26B-4-704(1)(f).
+
+                c. Participant does not utilize its artificial intelligence technology to authorize any
+                medications not identified in the Proposal.
+
+C. Permissions
+
+      1. Participant shall not commence any succeeding phase without the prior written
+      approval of the Office.
+
+      2. Participant acknowledges that the Office will require strict adherence to the statistical
+      protocol for sequential gated performance established in the Office’s most recent version
+      of Evidentiary Expectations for Healthcare AI Sandbox.
+
+                a. Participant may submit research conducted by an independent third party for
+                the Office’s review and consideration to inform or supplement the evidentiary
+
+
+
+
+                                                                                                     13
+             expectations and performance protocols established in the most recent version of
+             Evidentiary Expectations for Healthcare AI Sandbox.
+
+D. Disclosures to Users and Pharmacists
+
+      1. Participant shall disclose the following to the user:
+
+             a. The name and contact information of Participant.
+
+             b. That the user is interacting with generative artificial intelligence pursuant to
+             Utah Code §§ 13-77-103(2);
+
+             c. The precise manner, means, and extent in which all user data and information,
+             including all correspondence with Participant’s AI technology, will be used or
+             shared by Participant; and
+
+             d. That the user is engaging with a temporary offering of AI technology through
+             an agreement with Utah’s Office of Artificial Intelligence Policy. Participant shall
+             share with users a phone number and/or website address provided by the Office
+             where users may provide feedback regarding the use of Participant’s AI
+             technology.
+
+      2. Disclosures to users shall be provided in a clear and conspicuous form and a user shall
+      acknowledge receipt of the disclosure before a user may access any functions of
+      Participant’s AI technology.
+
+      3. Participant shall disclose the following to any pharmacist or pharmacy receiving a
+      prescription authorized by this agreement:
+
+             a. That the prescription was generated by artificial intelligence technology.
+
+             b. That such prescriptions are authorized by the Office of AI Policy and the
+             Division of Professional Licensing pursuant to this agreement. This may be
+             achieved by including this information in the prescription notes section of an e-
+             prescription.
+
+             c. Contact information for licensed physicians employed by Participant that can
+             answer any questions from the pharmacist or pharmacy.
+
+
+
+
+                                                                                                   14
+       4. Participant shall disclose to the Office the manner in which they will communicate
+       such required disclosures to pharmacists or pharmacies.
+
+E. Reporting
+
+Reports required under Section 6(H) shall include the following:
+
+       1. Immediate notification (within 24 hours): Any adverse events should be reported to
+       the office as soon as feasible but no later than 24 hours after detection of such an event.
+       Adverse events include:
+
+               a. Starting a new prescription (rather than renewal) for a patient, including:
+
+                      i. Starting a prescription for a new drug entirely
+
+                      ii. Altering dosage or frequency of medication
+
+                      iii. Switching from XR to IR or vice versa
+
+               b. Any medication related complications or adverse drug reactions reported to or
+               discovered by Participant, including:
+
+                      i. Severe side effects
+
+                      ii. Severe allergic reactions
+
+                      iii. Medication interactions with other medications
+
+                      iv. Medication interactions with drugs or alcohol
+
+               c. Known instances of worsening of patient condition
+
+                      i. Any case where a patient’s condition worsened or required
+                      hospitalization or urgent/emergency care
+
+                      ii. Any unexpected incident involving death or serious physical injury or
+                      mental trauma
+
+               d. Failure to escalate a case that meets escalation thresholds articulated in the
+               Proposal
+
+
+
+
+                                                                                                   15
+e. AI encouragement of risky behavior, delayed care-seeking, or discontinuation
+of a provider-prescribed treatment.
+
+f. System failures
+
+       i. Instances where the AI model hallucinates facts about a patient’s history
+
+       ii. Failure to escalate a case that meets escalation thresholds
+
+       iii. ID verification failure (e.g. someone successfully obtaining a
+       medication prescribed to someone else)
+
+       iv. AI providing clinical advice or performing actions outside its defined
+       regulatory or contractual scope
+
+       v. Loss, corruption, or unavailability of clinical records accessed by the AI
+       vi. Any failure in the authentication process that allows clinical
+       recommendations or renews medications/procedures not intended for
+       patient
+
+       vii. Instances where the AI provides an output that is later determined to
+       be dangerously incorrect
+
+       viii. Cybersecurity incidents including ransomware, denial of service, or
+       other integrity compromises affecting clinical decision support
+
+g. Data privacy
+
+       i. Any suspected data leak or unauthorized access to the model
+       training/inference environment
+
+       ii. Any suspected data leak or unauthorized access to private health
+       information
+
+       iii. Re-identification of user or patient data that was treated as de-
+       identified.
+
+h. Clinician oversight
+
+
+
+
+                                                                                    16
+              i. Immediate notification of any licensed clinicians involved with the pilot
+              that are terminated or removed from the pilot for cause.
+
+
+2. Monthly Reports: Monthly reports are to be sent to the office in a downloadable
+format via email to ai@utah.gov. If a shared document is being updated, an email with a
+downloadable version of the report is expected for tracking purposes. These reports
+should be submitted by the 15th of the following month (e.g. January’s data should be
+submitted by February 15th). These reports should include:
+
+       a. Basic User Information
+
+              i. Total AI-processed prescriptions (#)
+
+              ii. Number patients who were omitted because of exclusionary
+              presentation (#)
+
+              iii. Agreement rate between overseeing/reviewing clinician and AI (%)
+
+              iv. AI approval rate, total (#) and broken down by prescription (#)
+
+              v. Count of prescriptions issued, broken down by drug (#)
+
+              vi. User complaints (all complaints, technical or otherwise, deidentified
+              but otherwise in their entirety)
+
+              vii. Technical completion rate (number of prescriptions greenlit vs. sent to
+              pharmacy) (# of both)
+
+              viii. Time to renewal efficiency (time)
+
+              ix. Comparison of current accuracy/agreement against baseline validation
+              data (comparison)
+
+       b. Confidence scores (If AI outputs includes confidence in decisions) of
+
+              i. distribution of confidence scores,
+
+              ii. input regimes (e.g., patient demographics, medication type) of
+              consistently low confidence scores
+
+
+
+
+                                                                                          17
+       iii. Input regimes of consistently high confidence scores
+
+       iv. Correlation between confidence scores and human and AI-initiated
+       escalation
+
+c. Breakdown of reasons for escalation
+       i. Total visits escalated to a human provider (#) and reasons for escalation
+       (qualitative)
+
+       ii. Total agreement rate after escalation (denied/ approved by human
+       provider) (#)
+
+       iii. Specific reasons for all escalations (qualitative)
+
+d. Sensitivity analysis of escalation
+
+       i. Count of false positives or false negatives (#)
+
+       ii. Evaluation of if escalated interactions actually needed human review
+       (%)
+
+e. HIPAA Compliant Chat Logs
+
+       i. Random sampling of successful and escalated interactions; deidentified,
+       for illustrative purposes (qualitative)
+
+       ii. Cases where AI and human provider disagreed (qualitative)
+
+f. Observations from reviewing Clinicians
+
+       i. Trends or observations made by clinicians overall (qualitative)
+
+       ii. Random sampling of deidentified logs of clinician review (qualitative)
+
+       iii. Quality of patient assessment and clinical reasoning (qualitative)
+
+       iv. Clinical appropriateness of renewal decisions (yes/ no %)
+
+       v. Accuracy of patient history taking (complete/ incomplete #)
+
+
+
+
+                                                                                  18
+               vi. Effectiveness of drug interaction screening (effective/ ineffective #)
+
+       g. Patient Demographics
+
+               i. Patients who use the tool to completion more than once (#)
+
+               ii. Breakdown of agreement rates and outcomes by [appropriate
+               demographics] (#)
+
+               iii. Distribution of first visit user ages
+
+               iv. Distribution of returning user ages
+
+               v. Distribution of time and day patients use the tool
+
+               vi. Deidentified and aggregated patient location data
+
+               vii. Deidentified and aggregated pharmacy location data
+
+               viii. Discovery of a systematic error where the AI provides incorrect
+               prescription based on a patient’s protected characteristics (age, race,
+               gender, etc.) (qualitative)
+
+       h. Technical metrics
+
+               i. Unplanned downtime (time)
+
+               ii. Any model version updates or changes to the underlying
+               algorithm/architecture (qualitative)
+
+
+3. Quarterly Public Reports: These reports can be shared by the Company at any time,
+but must be submitted to OAIP at the time of their third monthly report. For example, if a
+contract is commenced on January 1st, the monthly reports would be submitted on
+February 15th, March 15th, and April 15th, where the Quarterly public data would be
+expected on April 15th. These reports should include, at a minimum:
+
+       a. Agreement rate (%)
+
+
+
+
+                                                                                            19
+               i. Medications involved in provider-AI disagreement
+
+               ii. Agreement rate broken down by each prescription/prescription class
+
+       b. Number of prescriptions filled (#)
+
+       c. Total patients served (#)
+
+       d. Disclosure of current pilot phase progress for each medication group
+
+       e. Disclosure of the following for all phase 2 or 3 medications:
+
+               i. Clinical appropriateness of renewal decisions (yes/ no %)
+
+               ii. Accuracy of medication history taking (complete/ incomplete %)
+
+               iii. Effectiveness of drug interaction screening (effective/ ineffective %)
+
+               iv. AI approval rate: eligible renewal requests approved without
+               modification
+
+               v. Physician agreement rate: agreement between AI physician review
+
+               vi. Technical completion rate: successful prescription transmission to
+               pharmacy systems
+
+4. Final Report: To be submitted to the office no later than 30 days prior to the
+expiration of an ongoing 12-month demonstration period (e.g. if a contract commences
+on Jan 1, 2020, the Final Report with an extension request should be submitted by the
+company no later than December 1, 2020). If the agreement is renewed, an additional
+report will be required at the end of the second year, according to the same terms. The
+annual report should include:
+
+       a. Overview of deployment and scope
+
+       b. Ending phase of each medication or medication group
+
+       c. Overall #s
+
+               i. Prescriptions filled
+
+
+
+
+                                                                                             20
+       ii. # of adverse events
+
+       iii. Agreement rate
+
+d. Impact analysis
+
+e. All user complaints
+
+f. Any longitudinal data collected by the company
+
+
+
+
+                                                    21
+     Schedule B
+(Participant Proposal)
+
+
+
+
+                         22
+               Proposal for Doctronic Inc. Participation in​
+                         Utah AI Learning Lab Program
+
+I.     Introduction
+Utah’s health care delivery system faces structural capacity constraints, particularly in rural
+areas where primary care provider shortages are most acute. These workforce limitations
+contribute to delays in care, increased clinician burnout, and reduced access to essential
+services for patients. One under-addressed but high-impact area of inefficiency is the
+prescription refill process.
+This proposal outlines a trial program to demonstrate that Doctronic’s artificial intelligence
+can be used to automate routine, guideline-based prescription refill workflows. By safely
+delegating repetitive administrative tasks to Doctronic’s AI, the system can reduce clinician
+workload, improve refill continuity (and, by doing so, increase adherence), and expand
+patient access, without compromising safety or quality of care.
+
+II.    About Doctronic
+Doctronic’s mission is to empower people to better understand their health. We built the
+world's best artificial intelligence health assistant to provide Americans with personalized
+and understandable health information when they need it, 24/7. Our goal is to streamline
+people’s interactions with a doctor or other healthcare provider, making communication in
+both directions smoother and more efficient.
+Doctronic has been helping people since September, 2023. To date our system has
+handled more than 14 million chats, helped millions of people, and we serve tens of
+thousands of people daily at https://www.doctronic.ai/.
+Our current solution consists of two integrated offerings: First, a conversational agent that
+allows for a patient to provide information about the condition they are experiencing and
+receive information that enables them to better understand their health. This service is, by
+default, private, anonymous, and free. Second, users are given the option to connect with a
+licensed physician for immediate care via a synchronous video visit. Doctronic has a
+network of physicians in all 50 states, including more than 100 in Utah, and the cost is only
+$39 for each visit.
+Doctronic offers a pioneering experience in AI and healthcare. Yet, the current offering only
+scratches the surface of what our health assistant can achieve. We believe our AI has the
+potential to handle a significant share of routine care, such as managing chronic conditions,
+processing prescription refills, or conducting initial patient intake. This would increase
+patient access, reduce reliance on in-person visits for basic health needs, and free
+physicians to focus on more complex cases.
+
+
+                                                1
+                                                                                               23
+Indeed, a recent study of Doctronic AI shows the tremendous potential and accuracy of our
+model. The study analyzed 500 urgent-care telehealth encounters and compared the
+performance of Doctronic AI against that of board-certified clinicians. The top diagnosis of
+Doctronic and the clinician matched in 81% of cases, and the treatment plan aligned in
+99.2% of cases.1 No clinical hallucinations occurred. Further, in an expert review of cases
+where the diagnosis did not match, Doctronic’s performance was determined to be superior
+in 36.1% of the cases. These findings show that Doctronic can achieve comparable clinical
+decision-making to human providers.
+We recognize that integrating AI into the health care system will be an iterative process, for
+both businesses like Doctronic to demonstrate clinical validity and safety as well as the
+state's regulatory bodies who are balancing the benefits of innovative tools to support care
+with their duties to protect the public. This proposal aims to validate Doctronic’s AI in a
+focused, high-need setting: prescription refills. Our medical advisors have identified this as
+an ideal starting point due to the operational burden that prescription refills impose on the
+healthcare system and because it aligns with our current health assistant capabilities. This
+starting point also affords the state medical board the opportunity to learn from the
+experience and craft appropriate policies that promote the integration of technologies that
+can improve levels of care within the state. ​
+
+This project aligns with the call by groups such as the FSMB for collaborative efforts among
+physicians, health systems, regulatory agencies, and innovators to thoughtfully address the
+opportunities and challenges posed by AI in healthcare in furtherance of shared goals to
+promote the safe, effective, and ethical use of AI as a tool to enhance delivery of care.2 The
+routine refill of prescriptions on a limited basis can be characterized as a lower risk patient
+encounter, and as such, be subject to lower regulatory scrutiny.
+
+
+III.    The Refill Problem: Gaps in Health Care Access and
+        Prescription Adherence
+Access to health care is a nationwide challenge, and Utah is no exception. Currently, all but
+five of Utah’s counties face a shortage of primary care physicians in at least part of the
+county.3 The issue is even more severe in rural areas, where provider-to-patient ratios are
+especially low – typically fewer than one provider per 1,000 residents, with some counties
+
+1
+  Hayat H, Kudrautsau M, Makarov E, Melnichenko V, Tsykunou T, Varaksin P, Pavelle M, Oskowitz A.
+Toward the Autonomous AI Doctor: Quantitative Benchmarking of an Autonomous Agentic AI Versus
+Board-Certified Clinicians in a Real World Setting. (A copy of this study is included in the Appendix.)
+2
+  See, Federation of State Medical Boards, “Navigating the Responsible and Ethical Incorporation of
+Artificial Intelligence into Clinical Practice,” (April, 2024), and TerKonda, S. and Fish, E., "Artificial
+Intelligence Viewed Through The Lens of State Regulation"¸ INTELLIGENCE BASED MEDICINE.
+Volume 7, 2023, 100088, ISSN 2666-5212 https://doi.org/10.1016/j.ibmed.2023.100088
+3
+  Megan Banta, “How health care shortages affect rural Utahns – and what the state is doing to help,”
+The Salt Lake Tribune (Apr. 3, 2024).
+
+
+                                                     2
+                                                                                                        24
+having no providers at all.4 For patients, this results in extended wait periods for
+appointments, long travel times for physician visits, and, in many cases, a complete lack of
+access to essential care.
+
+
+One contributing factor to this strain is the inefficiency of the prescription refill process – an
+issue that negatively impacts every stakeholder in the care community:
+           ●​ Patients: Consistent medication adherence is essential to improving clinical
+              outcomes, yet it remains a persistent challenge. Nonadherence is one of the
+              most serious problems in health care today, contributing directly to poor
+              patient outcomes and driving up costs.5
+           ●​ Physicians: The prescription refill process consumes a significant portion of
+              provider time, cutting down on time available to meet with patients and
+              contributing to physician burnout.6 In addition, the adverse health
+              consequences from prescription nonadherence means health care providers
+              are left managing preventable complications, further compounding their
+              workload and burnout.
+           ●​ Pharmacists: Pharmacists bear a significant burden in this process. Patients
+              often request refills at the pharmacy without realizing that a prescription has
+              expired, leaving the pharmacist to contact the provider’s office to try to obtain
+              a new refill prescription. This increases pharmacists’ overburdened workload
+              and can lead to delays for the requesting patient as well as others, as
+              prescriptions back up while refill requests are handled.
+           ●​ Insurers and the State: The costs for medication nonadherence are
+              significant. Estimates place the annual cost of medication nonadherence
+              between $100 billion and $300 billion in direct health care expenses.7
+
+4
+  Id.
+5
+  Gazmararian JA, et al. Factors associated with medication refill adherence in cardiovascular-related
+diseases: a focus on health literacy. J Gen Intern Med. 2006 Dec
+(https://pmc.ncbi.nlm.nih.gov/articles/PMC1924753/).
+6
+  See, e.g., Federation of State Medical Boards, “Physician Wellness and Burnout: Report and
+Recommendations of the Workgroup on Physician Wellness and Burnout,” (April, 2018),
+https://www.fsmb.org/siteassets/advocacy/policies/policy-on-wellness-and-burnout.pdf; Dunham
+DP, Cheney C. A Prescription Refill Intervention to Improve Patient and Physician Satisfaction, Int
+Arch Public Health Community Med 6:073 (2022) (http://Doi.org/10.23937/2643-4512/1710073)
+(“Prescription refill burden has been identified as a contributing factor to physician burnout”); G.
+Garvey, “Physicians can save 2 hours a day with annual prescription refills,” AMA (Apr. 30, 2024).
+(https://www.ama-assn.org/practice-management/physician-health/physicians-can-save-2-hours-d
+ay-annual-prescription-refills) (“‘If you think about the waste in the system and the fact that so many
+of our patients are on long-term medications – lifelong medications – the amount of time spent on
+refills is enormous’”).
+7
+  Neiman AB, et al., “CDC Grand Rounds: Improving Medication Adherence for Chronic Disease
+Management – Innovations and Opportunities,” MMWR Morb Mortal Wkly Rep 2017;66.
+(http://dx.doi.org/10.15585/mmwr.mm6645a2).
+
+
+                                                    3
+                                                                                                     25
+              dInsurers and state health systems share in these increased costs from
+              nonadherence.
+
+
+There have been several attempts to address the challenges of the prescription refill
+process. In addition to industry efforts to streamline the refill process for physicians, Utah
+passed legislation in recent years expanding prescription authority to include nurse
+practitioners, psychologists, pharmacists, and physician assistants in order to alleviate the
+burden on physicians. Despite these efforts, problems remain.
+We believe the Doctronic health assistant can help. For many medications – particularly
+those for chronic conditions – refill requests follow a routine pattern. Clinicians often renew
+prescriptions without any clinical interaction with the patient or by following
+well-established clinical guidelines that involve a standard set of questions. While largely
+routine, these steps still consume substantial administrative time and create barriers for
+patients’ ability to easily access the medication they need.
+We believe AI can safely and effectively manage a large share of these routine refills. If
+implemented successfully, the benefits could be far-reaching, helping to ease the burden
+on a strained health care system and, most importantly, improving patient health outcomes.
+
+
+IV.​ Project Overview
+
+  A.​ Summary
+Doctronic proposes a pilot program utilizing a multi-agent AI system to safely and efficiently
+process medication renewals for the most commonly prescribed medications in Utah. This
+initiative addresses the critical gap between patient need for timely medication access and
+the administrative burden placed on healthcare providers, particularly in Utah’s
+underserved rural communities.
+Core Functionality: The Doctronic AI system will operate–within clearly defined
+parameters and with physician review–to perform the prescription renewal function
+currently performed by physicians, subject to protocols that ensure patient safety while
+maximizing efficiency. The system will only process renewal requests for a 30-, 60- or
+90-day refill of medications that have been previously prescribed by a licensed healthcare
+provider. The number of renewals will be limited by medication based on the accepted
+standard of care. No new prescriptions or modification of prior treatment plans will be
+initiated through the platform.
+
+
+
+
+                                                4
+                                                                                                 26
+  B.​ Patient Journey and Clinical Workflow
+       1. ​   Initial Access: Patients will access Doctronic through a HIPAA-compliant,
+cloud-based web application. Patients will be required to create a (free) member account in
+order to have a prescription refilled.
+        2.​    Identity Verification Protocol: To ensure patient safety and prevent
+medication errors or misuse, all patients will be required to create a free Doctronic user
+account and verify their identity via a NIST IAL2 compliant partner (likely CLEAR or ID.me).
+There will be no fee for the user or for the State of Utah for the account creation or user
+verification processes; Doctronic shall pay any and all fees. This identity verification
+protocol will be one of the first steps of the refill process, ensuring patients are not able to
+seek multiple refills by having multiple Doctronic user accounts.
+        3. ​   Prescription Verification Protocol: After an identity is verified, patients must
+then submit photographic evidence of their current medication in the form of either an old
+prescription label or the actual pill bottle showing the medication name, dosage, and
+prescribing information. Doctronic’s AI system will automatically match the patient’s name
+on the prescription to their identity and also identify the medication details through
+advanced image recognition and validation algorithms. There will be no fee for the user or
+for the State of Utah for this verification process.
+In the event that the Doctronic AI is unable to identify the patient, match the name of the
+prescription to the patient, or determine the prescription details, the Doctronic AI will
+politely let the user know that we are unable to assist them and we will provide a technical
+support email address for assistance.
+        4.​     Secondary Prescription Verification Protocol: Once the patient's identity
+and prescription have been verified, Doctronic will query Surescripts to verify we have the
+most up to date prescription information for this patient. If a more up to date prescription is
+identified (e.g., prescription with a different dose or schedule), the case will be escalated to
+a provider licensed in the state of Utah as described in the “Automatic Escalation Protocols”
+(Section B. Escalation Protocols).
+        5.​     Comprehensive Medical Assessment: Doctronic’s AI-powered health
+assistant will then gather a thorough, medication-focused medical history that mirrors the
+clinical decision-making process a licensed physician would follow:
+       (a) ​   Medication Verification: Confirm exact medication name, dosage,
+               frequency, and route of administration to prevent errors.
+       (b) ​   Indication Review: Determine and verify the medical condition for which the
+               medication was prescribed.
+       (c)​    Efficacy Assessment: Evaluate the medication’s current effectiveness for
+               the patient’s condition.
+
+
+
+
+                                                 5
+                                                                                               27
+       (d) ​   Safety Monitoring: Screen for new side effects, adverse effects, or changes
+               in the patient’s response to the medication.
+       (e) ​   Drug Interaction Analysis: Review all current medications and supplements
+               to identify potential harmful interactions.
+       (f) ​   Clinical Status Update: Obtain focused medical history regarding recent
+               changes in chronic conditions, new medical events, and completion of
+               appropriate surveillance laboratory tests.
+       (g) ​   Allergy Verification: Confirm current allergy status and any new sensitivities.
+       (h)​    Symptom Assessment: Conduct targeted review of symptoms related to the
+               medication and underlying condition.
+      6. ​    AI Decision-Making and Safety Protocols: Following the comprehensive
+assessment, Doctronic will apply evidence-based clinical guidelines to determine renewal
+appropriateness. Importantly, our AI system has been trained on established medical
+protocols and will make determinations consistent with standard clinical practice.
+       7.​     Approval Pathway: When the AI system determines a renewal is clinically
+appropriate based on guideline adherence and patient assessment, the prescription will be
+transmitted directly to the patient’s pharmacy of choice. For the first 250 patients,a
+physician licensed by the State of Utah will review the prescription before it is transmitted to
+the pharmacy in order to ensure patient safety.
+        8.​    Escalation Protocol: Cases that fall outside established guidelines, present
+clinical complexity, or raise safety concerns will be automatically escalated to a licensed
+physician for human review and decision-making.
+
+  C.​ Quality Assurance and Oversight
+         1.​   Pharmacist Integration: All AI-generated renewals will be clearly identified
+to pharmacists as originating from an AI system, providing an additional layer of clinical
+oversight. Pharmacists retain full authority to escalate any renewal to a Doctronic physician
+that is licensed in the State of Utah to practice medicine. All physicians will be specifically
+trained in the program if clinical concerns arise. Pharmacists will be provided a method to
+directly communicate the escalation with the Doctronic Physicians Group.
+        2.​    Scope Limitations: The system explicitly excludes controlled substances
+from the renewal process, focusing on medications with low abuse potential and
+established safety profiles for routine renewal. Doctronic will provide a recommended
+formulary to the Utah Sandbox that it proposes to include in the program. Patients
+participating in the program will only be permitted a limited number refills per prescribed
+medication without a subsequent in person or telehealth visit with a clinician licensed to
+practice medicine in the State of Utah.
+
+
+
+
+                                                6
+                                                                                              28
+       3.​   Transparency and Accountability: Every decision point in the AI system will
+be logged and available for review, ensuring full traceability of the clinical reasoning
+process.
+This approach creates a robust safety net while delivering the efficiency gains needed to
+address Utah’s healthcare access challenges, particularly in communities where provider
+shortages create barriers to routine medication management.
+
+
+V.​    Safety and Testing Protocols
+Doctronic is committed to maintaining the highest standards of patient safety and clinical
+integrity throughout this pilot program. Our comprehensive safety framework incorporates
+multiple layers of oversight, continuous monitoring, and systematic quality assurance to
+ensure that AI-assisted medication renewals meet or exceed traditional clinical standards.
+
+  A.​ Data Security and Privacy Protection
+All patient interactions within the Doctronic platform are protected by enterprise-grade
+security measures that exceed HIPAA compliance requirements. Patient health information
+is encrypted both in transit and at rest, with access controls limiting data visibility to
+authorized personnel only. The AI system processes only the minimum necessary health
+information required for safe medication renewal decisions, and no patient data is stored
+beyond what is clinically necessary for continuity of care and quality assurance purposes.
+Our cloud-based infrastructure employs multi-factor authentication, audit logging, and
+continuous security monitoring to protect against unauthorized access or data breaches. All
+verification images (ID and medication photos) are processed through secure channels and
+stored in an encrypted format, maintaining patient privacy while ensuring system integrity.
+
+  B.​ Escalation Protocols
+       1.​   Pharmacist-Initiated Escalation: Pharmacists retain full authority to escalate
+any AI-generated renewal to a licensed Doctronic physician if clinical concerns arise.
+       2.​     Patient-Initiated Escalation: Patients will receive notice of the program, will
+consent to participate, and are able to request human physician review at any point in the
+renewal process. This option will be clearly presented throughout the patient interface,
+ensuring that patients who prefer human clinical judgment or have complex concerns can
+access traditional care pathways without barriers.
+      3.​      Automatic Escalation Triggers: The AI system includes built-in escalation
+protocols that automatically refer cases to human physicians when clinical complexity
+exceeds predetermined safety thresholds, when conflicting information is detected, or
+when the patient's clinical status suggests potential medication-related complications.
+
+
+
+                                                7
+                                                                                             29
+  C.​ Comprehensive Case Review Process
+       1.​     Performance Benchmarking: All case reviews will be benchmarked against
+established clinical standards and physician decision-making patterns to ensure the AI
+system maintains clinical equivalency with traditional care pathways.
+Phase 1
+   ●​ Benchmarks for percentage of renewal requests that are approved by the AI
+   ●​ Benchmarks for concordance between physician review and AI recommendations
+   ●​ Benchmarks for technical success of renewal process
+Phase 2
+   ●​ Continued evaluation of above benchmarks
+   ●​ Benchmarking for percentage of renewals with patient requested escalation to a
+      human provider
+   ●​ Benchmarking for percentage of renewals with pharmacist requested escalation to a
+      human provider
+Phase 3
+   ●​ Continued evaluation of benchmarks identified in phase 1 and 2
+   ●​ Direct customer surveys to evaluate satisfaction and solicit feedback on the program
+       2.​    Phase One – Pre-Issuance Review Period: For the first 250 patients
+processed through the system, every AI-generated renewal decision will undergo review
+by licensed physicians prior to the renewal being submitted to the pharmacy. This
+comprehensive analysis will evaluate:
+   ●​ Clinical appropriateness of renewal decisions
+   ●​ Accuracy of medication history taking
+   ●​ Effectiveness of drug interaction screening
+   ●​ Quality of symptom assessment and clinical reasoning
+       3.​     Phase Two – Subsequent Intensive Review Period: For the next 1,000
+patients processed through the system, every AI-generated renewal decision will undergo
+retrospective review by licensed physicians. This comprehensive analysis will evaluate:
+   ●​ Clinical appropriateness of renewal decisions
+   ●​ Accuracy of medication history taking
+   ●​ Effectiveness of drug interaction screening
+   ●​ Quality of symptom assessment and clinical reasoning
+       4.​     Phase Three – Ongoing Periodic Review: Following the first two review
+periods, a structured sampling approach will ensure continued quality oversight:
+   ●​ Monthly review of 5-10% of all processed renewals
+
+
+                                              8
+                                                                                        30
+   ●   Comprehensive quarterly analysis of escalated cases
+   ●   Annual systematic review of system performance metrics and clinical outcomes
+       5.      Performance Benchmarking: All case reviews will be benchmarked against
+established clinical standards and physician decision-making patterns to ensure the AI
+maintains clinical equivalency to traditional care pathways. Results of performance
+benchmarking will be shared with the state medical board.
+       6.     Benchmarks for Phase One – Pre-Issuance Review Period:
+   ●   AI approval rate: eligible renewal requests approved without modification
+   ●   Physician concordance rate: agreement between AI physician review
+   ●   Technical completion rate: successful prescription transmission to pharmacy
+       systems
+       7.     Benchmarks for Phase Two – Subsequent Intensive Review Period:
+   ●   Maintain Phase One metrics
+   ●   Patient escalation rate: patient-initiated physician review
+   ●   Pharmacist escalation rate: pharmacist-initiated physician review
+       8.     Benchmarks for Phase Three – Ongoing Periodic Review:
+   ●   Maintain Phase One and Phase Two metrics
+   ●   Patient satisfaction score: Net Promoter Score
+   ●   ​Time-to-renewal efficiency: time from request initiation to pharmacy transmission
+
+
+
+  D. Advanced AI Monitoring and Risk Management
+Integrated AI Monitoring Platform: Doctronic's proprietary AI monitoring system provides
+real-time oversight of all system functions, utilizing advanced machine learning algorithms
+to identify potential risks and ensure consistent performance.
+
+       1.     AI-Based Event Analysis – Hallucination Detection and Prevention:
+
+   ●   Real-time monitoring to identify any AI-generated responses that deviate from
+       evidence-based medical guidelines.
+   ●   Correction of inconsistent or inappropriate clinical recommendations or AI based
+       interactions that deviate from this specific use case.
+   ●   Automated LLM as a judge review of all patient interactions for quality assurance
+       and safety monitoring.
+
+       2.     Red Flag Risk Identification System:
+
+   ●   Proactive identification of high-risk clinical scenarios that require immediate human
+       intervention.
+
+                                               9
+                                                                                            31
+   ●​ Automated alerts for potential medication errors, dangerous drug interactions, or
+      clinical deterioration indicators.
+   ●​ Real-time escalation protocols that ensure urgent cases receive immediate physician
+      attention.
+
+       3.​    Continuous System Optimization:
+
+The AI monitoring platform enables continuous improvement of the renewal system
+through:
+
+   ●​ Performance analytics that identify areas for system enhancement.
+   ●​ Feedback loops that incorporate clinical outcomes into AI training protocols.
+   ●​ Regular updates to clinical guidelines and safety parameters based on emerging
+      medical evidence.
+This multi-layered safety approach ensures that innovation does not compromise patient
+care, while providing the robust oversight necessary for responsible AI integration into
+Utah's healthcare system.
+
+
+VI.​ Conclusion
+We appreciate the opportunity to submit this proposal and are happy to meet again at any
+time via video call or in person to discuss the proposal in more detail.
+
+
+
+
+                                             10
+                                                                                           32
+                                FORMULARY
+Allergy
+Medication                  Brand Name(s)      Treats
+Azelastine                  Astelin            Allergies
+Cetirizine                  Zyrtec             Allergies, Hives
+Cyproheptadine              Periactin          Inflammatory Conditions
+Diphenhydramine             Benadryl           Allergies, Insomnia
+Fexofenadine                Allegra            Allergies, Inflammation
+Fluticasone                 Flonase, Flovent   Allergies, Asthma
+Hydroxyzine                 Atarax, Vistaril   Anxiety & Insomnia, Allergies
+Levocetirizine              Xyzal              Allergies, Hives
+Loratadine                  Claritin           Allergies, Hives
+Mometasone                  Nasonex            Allergies, Asthma
+Montelukast                 Singulair          Asthma, Allergies
+
+
+Blood Thinners
+Medication                  Brand Name(s)      Treats
+Apixaban                    Eliquis            Atrial Fibrillation, Blood Clots
+                                               (DVT/PE)
+Aspirin                     Bayer              Heart Disease Prevention, Pain &
+                                               Fever
+Clopidogrel                 Plavix             Heart Disease Prevention
+Rivaroxaban                 Xarelto            Atrial Fibrillation, Blood Clots
+                                               (DVT/PE)
+Ticagrelor                  Brilinta           Heart Disease Prevention
+
+
+Digestive Health
+Medication                  Brand Name(s)      Treats
+Bisacodyl                   Dulcolax           Constipation
+Dicyclomine                 Bentyl             Irritable Bowel Syndrome
+Docusate                    Colace             Constipation
+Esomeprazole                Nexium             Acid Reflux (GERD), Ulcers
+Famotidine                  Pepcid             Acid Reflux (GERD), Ulcers
+Lactobacillus Acidophilus   —                  Probiotic Supplement, Digestive
+                                               Health
+Lactulose                   Enulose            Constipation, Liver-Related
+                                               Conditions
+Linaclotide                 Linzess            Constipation, Irritable Bowel
+                                               Syndrome
+Loperamide                  Imodium            Diarrhea
+
+
+
+
+                                                                                  33
+Medication                      Brand Name(s)   Treats
+Mesalamine                      Asacol          Ulcerative Colitis & Crohn's Disease,
+                                                Inflammation
+Metoclopramide                  Reglan          Nausea & Gastroparesis, Acid Reflux
+                                                (GERD)
+Omeprazole                      Prilosec        Acid Reflux (GERD), Ulcers
+Ondansetron                     Zofran          Nausea, Vomiting
+Pancrelipase                    Creon           Enzyme Replacement (Pancreatic)
+(Amylase/Lipase/Protease)
+Pantoprazole                    Protonix        Acid Reflux (GERD), Ulcers
+Polyethylene Glycol 3350 with   MiraLAX         Constipation
+Electrolytes
+Promethazine                    Phenergan       Nausea, Allergies
+Senna; Docusate                 Senokot-S       Constipation
+Sucralfate                      Carafate        Stomach Ulcers
+
+
+Eye Health
+Medication                      Brand Name(s)   Treats
+Bimatoprost                     Lumigan         Glaucoma
+Brimonidine                     Alphagan        Glaucoma, Eye Pressure
+Dorzolamide                     Trusopt         Glaucoma, Eye Pressure
+Dorzolamide; Timolol            Cosopt          Glaucoma, Eye Pressure
+Ketotifen                       Zaditor         Inflammation, Eye Allergies
+Latanoprost                     Xalatan         Glaucoma, Eye Pressure
+Olopatadine                     Pataday         Eye Allergies, Inflammation
+Timolol                         Timoptic        Glaucoma, Eye Pressure
+
+
+Heart & Blood Pressure
+Medication                      Brand Name(s)   Treats
+Amlodipine                      Norvasc         High Blood Pressure, Heart Disease
+                                                Prevention
+Amlodipine; Benazepril          Lotrel          High Blood Pressure, Heart Disease
+                                                Prevention
+Atenolol                        Tenormin        High Blood Pressure, Heart Disease
+                                                Prevention
+Atorvastatin                    Lipitor         High Cholesterol, Heart Disease
+                                                Prevention
+Benazepril                      Lotensin        High Blood Pressure, Heart Failure
+Bisoprolol                      Zebeta          High Blood Pressure, Heart Failure
+Carvedilol                      Coreg           Heart Failure, High Blood Pressure
+Chlorthalidone                  Thalitone       High Blood Pressure
+
+
+
+
+                                                                                        34
+Medication                         Brand Name(s)          Treats
+Diltiazem                          Cardizem, Tiazac       High Blood Pressure, Heart Disease
+                                                          Prevention
+Enalapril                          Vasotec                High Blood Pressure, Heart Failure
+Ezetimibe                          Zetia                  High Cholesterol
+Fenofibrate                        Tricor                 High Cholesterol
+Furosemide                         Lasix                  Heart Failure, Swelling & High Blood
+                                                          Pressure
+Hydralazine                        —                      High Blood Pressure, Heart Failure
+Hydrochlorothiazide                Microzide              High Blood Pressure, Swelling
+Hydrochlorothiazide; Lisinopril    Zestoretic             High Blood Pressure, Heart Disease
+                                                          Prevention
+Hydrochlorothiazide; Losartan      Hyzaar                 High Blood Pressure, Heart Disease
+                                                          Prevention
+Hydrochlorothiazide; Triamterene   Dyazide                High Blood Pressure, Heart Disease
+                                                          Prevention
+Icosapent Ethyl                    Vascepa                High Triglycerides
+Irbesartan                         Avapro                 High Blood Pressure, Heart Disease
+                                                          Prevention
+Labetalol                          Trandate               High Blood Pressure
+Lisinopril                         Prinivil, Zestril      High Blood Pressure, Heart Failure
+Losartan                           Cozaar                 High Blood Pressure, Heart Disease
+                                                          Prevention
+Lovastatin                         Mevacor                High Cholesterol, Heart Disease
+                                                          Prevention
+Metoprolol                         Lopressor, Toprol-XL   High Blood Pressure, Heart Disease
+                                                          Prevention
+Nebivolol                          Bystolic               High Blood Pressure, Heart Failure
+Nifedipine                         Procardia, Adalat      High Blood Pressure, Chest Pain
+                                                          (Angina)
+Nitroglycerin                      Nitrostat              Chest Pain (Angina), Heart Failure
+Olmesartan                         Benicar                High Blood Pressure
+Omega-3-acid Ethyl Esters          Lovaza                 High Triglycerides, Heart Disease
+                                                          Prevention
+Pravastatin                        Pravachol              High Cholesterol, Heart Disease
+                                                          Prevention
+Propranolol                        Inderal                High Blood Pressure, Migraine &
+                                                          Anxiety & Tremor
+Ramipril                           Altace                 High Blood Pressure, Heart Disease
+                                                          Prevention
+Rosuvastatin                       Crestor                High Cholesterol, Heart Disease
+                                                          Prevention
+Sacubitril; Valsartan              Entresto               Heart Failure, Heart Disease
+                                                          Prevention
+
+
+
+
+                                                                                                 35
+Medication       Brand Name(s)       Treats
+Simvastatin      Zocor               High Cholesterol, Heart Disease
+                                     Prevention
+Spironolactone   Aldactone           Heart Failure, High Blood Pressure
+Telmisartan      Micardis            High Blood Pressure, Heart Disease
+                                     Prevention
+Torsemide        Demadex             High Blood Pressure, Swelling
+Valsartan        Diovan              High Blood Pressure, Heart Disease
+                                     Prevention
+Verapamil        Calan, Verelan      High Blood Pressure, Heart Disease
+                                     Prevention
+
+
+Men's Health
+Medication       Brand Name(s)       Treats
+Doxazosin        Cardura             High Blood Pressure, Enlarged
+                                     Prostate (BPH)
+Dutasteride      Avodart             Enlarged Prostate (BPH)
+Finasteride      Proscar             Enlarged Prostate (BPH), Hair Loss
+Sildenafil       Viagra              Erectile Dysfunction, Pulmonary
+                                     Hypertension
+Tadalafil        Cialis              Erectile Dysfunction & BPH,
+                                     Pulmonary Hypertension
+Tamsulosin       Flomax              Enlarged Prostate (BPH), Kidney
+                                     Stones
+Terazosin        Hytrin              High Blood Pressure, Enlarged
+                                     Prostate (BPH)
+
+
+Mental Health
+Medication       Brand Name(s)       Treats
+Bupropion        Wellbutrin, Zyban   Anxiety & Depression, Smoking
+                                     Cessation
+Buspirone        BuSpar              Anxiety
+Citalopram       Celexa              Depression, Anxiety
+Desvenlafaxine   Pristiq             Depression, Anxiety
+Donepezil        Aricept             Alzheimer's Disease, Dementia
+Doxepin          Silenor             Anxiety & Depression, Insomnia
+Duloxetine       Cymbalta            Anxiety & Depression, Nerve Pain
+Escitalopram     Lexapro             Depression, Anxiety
+Fluoxetine       Prozac              Anxiety & Depression, OCD
+Meclizine        Antivert            Vertigo, Motion Sickness
+Memantine        Namenda             Alzheimer's Disease, Dementia
+Nortriptyline    Pamelor             Depression, Nerve Pain
+
+
+
+
+                                                                          36
+Medication            Brand Name(s)             Treats
+Paroxetine            Paxil                     Depression, Anxiety
+Pramipexole           Mirapex                   Parkinson's Disease, Restless Leg
+                                                Syndrome
+Ropinirole            Requip                    Parkinson's Disease, Restless Leg
+                                                Syndrome
+Sertraline            Zoloft                    Depression & Anxiety, PTSD
+Venlafaxine           Effexor                   Depression, Anxiety
+
+
+Metabolic
+Medication            Brand Name(s)             Treats
+Alendronate           Fosamax                   Osteoporosis, Paget Disease
+Allopurinol           Zyloprim                  Gout, Hyperuricemia
+Dapagliflozin         Farxiga                   Diabetes
+Empagliflozin         Jardiance                 Diabetes, Heart Failure
+Glimepiride           Amaryl                    Diabetes
+Glipizide             Glucotrol                 Diabetes
+Levothyroxine         Synthroid, Levoxyl        Hypothyroidism, Thyroid Conditions
+Linagliptin           Tradjenta                 Diabetes
+Metformin             Glucophage                Diabetes, PCOS
+Pioglitazone          Actos                     Diabetes
+Sitagliptin           Januvia                   Diabetes
+Thyroid               Armour Thyroid, Nature-   Thyroid Conditions
+                      Throid
+
+
+Oral Health
+Medication            Brand Name(s)             Treats
+Chlorhexidine         Peridex                   Gum Disease, Periodontitis
+Sodium Fluoride       —                         Dental Health
+
+
+Pain & Inflammation
+Medication            Brand Name(s)             Treats
+Acetaminophen         Tylenol                   Pain, Fever
+Baclofen              Lioresal                  Back Pain, Muscle Spasm
+Budesonide            Entocort, Pulmicort       Inflammatory Disease, Autoimmune
+                                                Conditions
+Celecoxib             Celebrex                  Pain, Inflammation
+Colchicine            Colcrys                   Gout
+Dexamethasone         Decadron                  Inflammation, Allergies
+Diclofenac            Voltaren                  Inflammation, Pain
+
+
+
+
+                                                                                     37
+Medication                              Brand Name(s)      Treats
+Etodolac                                Lodine             Inflammation
+Hydrocortisone                          Cortef             Inflammation, Adrenal Insufficiency
+Hydroxychloroquine                      Plaquenil          Rheumatoid Arthritis, Lupus
+Ibuprofen                               Advil, Motrin      Pain, Inflammation
+Indomethacin                            Indocin            Inflammation
+Meloxicam                               Mobic              Inflammation, Pain
+Methocarbamol                           Robaxin            Muscle Spasm
+Methylprednisolone                      Medrol             Inflammation, Allergies
+Nabumetone                              Relafen            Inflammation, Pain
+Naproxen                                Aleve, Naprosyn    Pain, Inflammation
+Phenazopyridine                         Pyridium           Urinary Pain & Inflammation
+Prednisolone                            Orapred            Inflammation, Allergies
+Prednisone                              Deltasone          Inflammation, Allergies
+Rimegepant                              Nurtec             Migraine & Headache
+Rizatriptan                             Maxalt             Migraine & Headache
+Tizanidine                              Zanaflex           Muscle Spasm
+Triamcinolone                           Kenalog            Inflammation, Allergies
+
+
+Respiratory
+Medication                              Brand Name(s)      Treats
+Albuterol                               ProAir, Ventolin   Asthma, COPD
+Albuterol; Ipratropium                  Combivent          Asthma, COPD
+Benzonatate                             Tessalon           Cough
+Brompheniramine;                        Bromfed DM         Cough & Cold
+Dextromethorphan; Pseudoephedrine
+Budesonide; Formoterol                  Symbicort          Asthma, COPD
+Fluticasone; Salmeterol                 Advair             Asthma, COPD
+Fluticasone; Umeclidinium; Vilanterol   Trelegy Ellipta    Asthma, COPD
+Fluticasone; Vilanterol                 Breo Ellipta       Asthma, COPD
+Ipratropium                             Atrovent           COPD, Runny Nose
+Tiotropium                              Spiriva            COPD, Asthma
+
+
+Skin
+Medication                              Brand Name(s)      Treats
+Clobetasol                              Temovate           Inflammatory Skin Conditions
+Hydroquinone                            —                  Skin Pigmentation, Wound Healing
+
+
+
+
+                                                                                                 38
+Vitamins & Supplements
+Medication                           Brand Name(s)           Treats
+Ascorbic Acid                        Vitamin C               Heart Disease Prevention,
+                                                             Supplement
+Calcitriol                           Rocaltrol               Vitamin D Deficiency
+Calcium                              —                       Calcium Replacement
+Calcium Phosphate; Cholecalciferol   Citracal + D            Calcium Replacement, Vitamin D
+                                                             Deficiency
+Cholecalciferol                      Vitamin D3              Vitamin D Deficiency
+Cyanocobalamin                       Vitamin B12             Vitamin B12 Deficiency, Pernicious
+                                                             Anemia
+Ergocalciferol                       Vitamin D2              Vitamin D Deficiency
+Ferrous Sulfate                      —                       Iron Deficiency Anemia
+Folic Acid                           —                       Folic Acid Deficiency, Pregnancy
+                                                             Support
+Magnesium Salts                      —                       Magnesium Supplement,
+                                                             Constipation
+Melatonin                            —                       Insomnia
+Niacin                               Niaspan                 High Cholesterol, Niacin Deficiency
+Riboflavin                           Vitamin B2              Vitamin Replacement
+Vitamin E                            —                       Vitamin E Deficiency
+
+
+Women's Health
+Medication                           Brand Name(s)           Treats
+Desogestrel; Ethinyl Estradiol       Apri                    Birth Control
+Drospirenone; Ethinyl Estradiol      Yaz                     Birth Control
+Estradiol                            Estrace                 Menopause, Hormone Replacement
+Ethinyl Estradiol; Etonogestrel      NuvaRing                Birth Control, Hormonal Imbalance
+Ethinyl Estradiol; Levonorgestrel    Levlen                  Birth Control, Hormonal Imbalance
+Ethinyl Estradiol; Norelgestromin    Xulane                  Birth Control, Hormonal Imbalance
+Ethinyl Estradiol; Norethindrone     Brevicon                Birth Control, Hormonal Imbalance
+Ethinyl Estradiol; Norgestimate      Ortho Tri-Cyclen        Birth Control, Hormonal Imbalance
+Ethinyl Estradiol; Norgestrel        Lo/Ovral                Birth Control, Hormonal Imbalance
+Medroxyprogesterone                  Provera, Depo-Provera   Birth Control, Hormonal Imbalance
+Mirabegron                           Myrbetriq               Overactive Bladder
+Norethindrone                        Aygestin                Birth Control, Hormonal Imbalance
+Oxybutynin                           Ditropan                Overactive Bladder
+Progesterone                         Prometrium              Hormone Replacement, Infertility
+Solifenacin                          Vesicare                Overactive Bladder
+
+
+
+
+                                                                                                   39
+

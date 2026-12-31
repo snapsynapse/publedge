@@ -17,8 +17,8 @@ issuance_event: gist:Determination
 enacted: 2026-03-19
 effective: null
 commencement_date_trigger: "Participant's written notice to OAIP that project is ready to proceed (Section 2.B)"
-term_start: null
-term_end: null
+term_start: 2026-12-01
+term_end: 2027-12-01
 official_url: https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/
 publication_citations:
   - "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf"
@@ -71,7 +71,7 @@ mitigations:
   - "GenAI disclosure (§13-77-103 and §13-72a-203) + pharmacist disclosure that the renewal was AI-generated"
   - "Monthly reporting to ai@utah.gov with acceptance/denial counts, AI-vs-clinician agreement rates, complaints, adverse outcomes"
   - "At least 30 business days (longer if reasonably required) to propose and implement a cure for failure to meet a Section 6 obligation, before the Office may elect to terminate (Section 6J)"
-status: enacted
+status: enforcing
 editorial_status: published
 supersedes: null
 superseded_by: null
@@ -83,12 +83,16 @@ disclaimer: ""
 last_verified: 2026-09-23
 schema: https://publedge.org/schema/instrument.schema.json
 created: 2026-04-19
-modified: 2026-09-23
+modified: 2026-12-30
 ---
 
 ## Summary
 
 A Regulatory Mitigation Agreement between the Utah Office of Artificial Intelligence Policy (OAIP), the Utah Division of Professional Licensing (DOPL), and the Legion Health entities (Legion Health PA and Legion Health, Inc.), enrolling Legion's "Mental Health Refill Autopilot" in the Utah AI Learning Laboratory. The AI determines eligibility and authorizes refills — to a Utah-licensed pharmacist under §58-17b — for a narrow formulary of non-controlled maintenance psychiatric medications previously prescribed by a licensed provider. DOPL will forgo enforcement of unlawful/unprofessional-conduct and telehealth-provider rules against Legion and affiliated prescribers for refills within scope, subject to safeguards, disclosures, and monthly reporting. The 12-month term runs from a Commencement Date the participant declares in writing.
+
+## Operational observation (not an issued term)
+
+OAIP's Authorized AI Pilots page, retrieved December 30, 2026 (Mountain time), lists Legion Health as Active from December 1, 2026 to December 1, 2027. These dates come from the register. The separate §2.B notice was not reviewed.
 
 ## Background
 
@@ -130,7 +134,7 @@ Requesting-party-only. Mitigation runs to Legion Health PA, Legion Health, Inc.,
 |---|---|
 | "Agreement between OAIP, Legion Health PA, Legion Health Inc., and DOPL" | `title`, `name` |
 | Section 1 parties (two participant entities) | `parties[]` — two `participant` roles |
-| Section 2 (term 12 months from Commencement Date) | `term_start: null` until commencement notice delivered |
+| Section 2 (term 12 months from Commencement Date) | `term_start` and `term_end` from OAIP’s register |
 | §13-72-302 → §13-72-401 transition 2026-05-06 | `statute_anchors[]` with transition note |
 | Schedule A §16 forbearance matrix (A–G) | `rules_mitigated[]`, `obligation_kind: permission` |
 | Schedule B formulary + stability gates | `mitigations[]`, `obligation_kind: restriction` |
@@ -140,7 +144,7 @@ Requesting-party-only. Mitigation runs to Legion Health PA, Legion Health, Inc.,
 ## Limitations
 
 - Effective date depends on Participant's commencement notice; `term_start`/`term_end` not computable from the signed document alone.
-- OAIP's Authorized AI Pilots page, retrieved 2026-09-24 (UTC), lists Legion Health as Approved and says "The demonstration period has not started yet." No retained source gives a Commencement Date or publishes the commencement notice, so `effective`, `term_start` and `term_end` remain null.
+- OAIP's Authorized AI Pilots page, retrieved 2026-09-24 (UTC), lists Legion Health as Approved and says "The demonstration period has not started yet." The December register supersedes that observation. The separate notice remains unverified.
 - OAIP's register lists malpractice insurance covering AI-related liability among Legion's commitments. No insurance term appears in the retained signed agreement text; where that term is set out is unverified.
 - Does not cover new prescriptions, dose changes, switching, or cross-taper.
 - Does not cover controlled substances, benzodiazepines, antipsychotics, lithium/valproate, clozapine, or any medication requiring new labs or ECG for safe renewal.
@@ -157,4 +161,4 @@ Requesting-party-only. Mitigation runs to Legion Health PA, Legion Health, Inc.,
 
 ## Notes on this demonstration remap
 
-Fourth RMA (`us-ut-oaip-rma-2026-001`). Exercises schema features not covered by earlier RMAs: (1) participant is a pair of affiliated legal entities; (2) effective date is a deferred Commencement Date not fixed at signature — the registry must represent `term_start: null`; (3) the agreement straddles a statute renumbering (§13-72-302 → §13-72-401 effective 2026-05-06) and carries both citations; (4) two-tier affiliated-provider forbearance (direct-prescriber vs. supporting-services) under one instrument.
+Fourth RMA (`us-ut-oaip-rma-2026-001`). Exercises schema features not covered by earlier RMAs: (1) participant is a pair of affiliated legal entities; (2) effective date is a deferred Commencement Date not fixed at signature — the register now supplies the reported term; (3) the agreement straddles a statute renumbering (§13-72-302 → §13-72-401 effective 2026-05-06) and carries both citations; (4) two-tier affiliated-provider forbearance (direct-prescriber vs. supporting-services) under one instrument.

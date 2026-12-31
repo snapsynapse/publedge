@@ -104,11 +104,11 @@
     {
       "kind": "mapping-entry",
       "native_path": "data/examples/mapping/index.yml",
-      "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+      "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
       "canonical_unit": "entry:hb452-mental-health-chatbot-stack",
       "canonical_sha256": "d07ec388553139cf8d52342b5d0d2327d55eaadfc88b1caea45feb7b2eb2eb03",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "56e05024f39dba9bbda05fdf8e9ab6b2aeb8358836b7f6ea6fd9c6e3a9c40055",
+      "review_packet_sha256": "26a6aae9a104e8b8761e752115fa7cd28638495871616af7c23b274e8bb27e59",
       "retained_primary_sha256": [
         "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8",
         "4c97f7617a282ea8083c87ea04ffe547128640bd6129d4dc7f7526f7287496ef",

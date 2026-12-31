@@ -1,6 +1,6 @@
 {
   "@context": "https://obligationfirst.org/v1/context.jsonld",
-  "generated": "2026-12-29T00:00:00.000Z",
+  "generated": "2026-12-30T00:00:00.000Z",
   "authorities": [
     {
       "@context": [
@@ -314,22 +314,28 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_conflicts": null,
-      "pub:source_review_unresolved": null,
-      "pub:source_review_state": "none-declared",
+      "pub:source_review_unresolved": [
+        "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported."
+      ],
+      "pub:source_review_state": "declared",
       "pub:evidence_inputs": [
         {
           "kind": "authority",
           "native_path": "data/examples/authorities/utah-oaip.md",
-          "native_file_sha256": "71f7ea8ff027e2527ea41ad131de1c7f0b203bb1ef73d96b84ebab328eaa85e9",
+          "native_file_sha256": "b3e817978af34a55f5b945f5585c74b6b248b82329a62722c3224e5276fd96c3",
           "canonical_unit": null,
-          "canonical_sha256": "45a32f8fbd4ae129a677bf85e1c32289c31edba5ea9eda2ee8e1c29bfacdd13f",
+          "canonical_sha256": "b4f832e3ff71c473181e1b4a26290e94f39d6797586df36d5652a3e7187ef87c",
           "admission_status": "reviewed-changes",
-          "review_packet_sha256": "43fa3ce0113457716c60889abcaf3a26546497d7a6f67e504bf4cb0482550fa1",
+          "review_packet_sha256": "77dcf02fc531c72ea2a81df47ee4d3e6ee0736a1a4eab3c7579ef0d3fd89ada3",
           "retained_primary_sha256": [
-            "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc"
+            "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
+            "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "unresolved_review_state": "none-declared",
-          "unresolved": []
+          "unresolved_review_state": "declared",
+          "unresolved": [
+            "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported."
+          ]
         }
       ]
     }

@@ -1,0 +1,22 @@
+Legion Health
+Active
+Psychiatry
+Signed
+March 19, 2026
+Term
+December 1, 2026 - December 1, 2027
+Co-signed with
+Division of Professional Licensing
+What the pilot does
+Legion Health runs an AI supported psychiatry practice. The pilot lets its system authorize a refill of a prescription a Utah patient is already taking, for stable patients on non controlled medication such as common anxiety and depression treatments. The system does not diagnose, does not start a new medication, and does not change a dose.
+Agreement terms
+for Legion Health
+What the agreement allows
+The Division of Professional Licensing agreed not to bring an enforcement action for unlicensed or unprofessional conduct, or under the state telehealth requirements, where the AI authorizes a renewal that a licensed prescriber would otherwise have had to authorize personally. It applies only to the specific sections named in Schedule A of the agreement.
+What the company agreed to
+A licensed clinician reviews the first 250 requests before any of them completes.
+The next 1,000 requests go through intensive retrospective review, then monthly random sampling and audit continues for the rest of the term.
+Any sign of suicidality, severe side effects, mania, or pregnancy stops the process and sends the case to a clinician. A patient can ask for a human at any point.
+Patients are told AI is part of the process, and identity and prescription are verified before anything is issued.
+Monthly reporting to this office, including agreement rates between the AI and the reviewing clinician.
+Malpractice insurance that covers AI related liability.

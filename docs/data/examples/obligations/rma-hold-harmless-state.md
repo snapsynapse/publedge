@@ -18,13 +18,13 @@ Each participant agrees to hold the Office and the Division, including their age
 
 ## What Counts
 
-- ElizaChat, Dentacor and Doctronic cover participant work stemming from the mitigation granted in the agreement.
-- Legion covers services and technology the participant provides under its Proposal and that the mitigation enables.
+- ElizaChat, Dentacor and the initial Doctronic agreement cover participant work stemming from the mitigation granted in the agreement.
+- Legion and the Doctronic extension cover services and technology the participant provides under its Proposal and that the mitigation enables.
 
 ## What Does Not Count
 
 - The clauses do not cover every participant activity merely because it occurred during the agreement term.
-- These clauses alone do not establish a separate duty to defend or how long the obligation survives termination.
+- The hold-harmless clauses alone do not establish a separate duty to defend. Section 17 of the Doctronic extension expressly preserves §8 after termination or expiration.
 
 ## Statute Anchors
 

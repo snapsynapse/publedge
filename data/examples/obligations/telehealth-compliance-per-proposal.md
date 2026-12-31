@@ -17,7 +17,7 @@ search_terms:
 
 ## Summary
 
-A participant operating AI-assisted prescription renewal must adhere to Utah's telehealth provider requirements in §26B-4-704, with specific subsections deemed satisfied by following protocols described in the participant's Proposal (Schedule B): Doctronic Parts 2B and 3B; Legion Proposal section 4. Certain subsections (e.g., the patient-records portability default) are inapplicable; others are substituted by Proposal-section conformance.
+A participant operating AI-assisted prescription renewal must adhere to Utah's telehealth provider requirements in §26B-4-704, with specific subsections deemed satisfied by following protocols described in the participant's Proposal (Schedule B): the initial Doctronic agreement references Parts 2B and 3B and Legion references Proposal section 4. The Doctronic extension (§20.A) requires portable records or prompt download or sharing on request. The original records exception does not carry forward.
 
 ## What Counts
 

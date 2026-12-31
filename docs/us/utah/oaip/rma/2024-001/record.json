@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "meta": {
     "canonical_url": "https://publedge.org/us/utah/oaip/rma/2024-001/",
-    "generated": "2026-12-29T00:00:00.000Z",
+    "generated": "2026-12-30T00:00:00.000Z",
     "schema": "https://publedge.org/schema/instrument.schema.json",
     "admission": {
       "status": "reviewed-changes",
@@ -32,6 +32,10 @@
     "issuance_event": "gist:Determination",
     "enacted": "2024-11-18",
     "effective": "2024-11-18",
+    "term_start": "2024-11-18",
+    "term_end": "2025-11-18",
+    "commencement_date_trigger": null,
+    "operational_observation": null,
     "official_url": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/elizachat/",
     "obligation_kind": [
       "permission",

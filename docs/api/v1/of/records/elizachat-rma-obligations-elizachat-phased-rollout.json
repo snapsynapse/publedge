@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/elizachat-rma-obligations-elizachat-phased-rollout.json",
   "pub:id": "elizachat-rma-obligations-elizachat-phased-rollout",
   "title": "ElizaChat — Three-Phase Rollout Gate",
-  "content": "The ElizaChat agreement began with Phase One. Each later phase required written approval from the Office. Participating school districts also had to grant permission for student access.",
+  "content": "The ElizaChat agreement began with Phase One, with written OAIP approval required before advancing to each subsequent phase. Participating school districts also had to grant permission for student access.",
   "created_by": [
     "https://publedge.org/term/elizachat-rma-obligations.json"
   ],
@@ -89,7 +89,7 @@
     {
       "kind": "mapping-entry",
       "native_path": "data/examples/mapping/index.yml",
-      "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+      "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
       "canonical_unit": "entry:elizachat-rma-obligations",
       "canonical_sha256": "ea5e274a5d4a57593803cccd6055995a1064f1e3fc60fde6b76f2267c223154a",
       "admission_status": "legacy-unreviewed",
@@ -101,11 +101,11 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/elizachat-phased-rollout.md",
-      "native_file_sha256": "45ef9092779fc066eb1e69f30d92b6ca3f3363d50e081282f7a179457f7a66dd",
+      "native_file_sha256": "5cfb65a3ba324e824775fa1346dc2c4086a156eb20c183e2072103a176d283f6",
       "canonical_unit": null,
-      "canonical_sha256": "df0d9725f4e575872b8673c5b96dece018cfa9c8c5e67bb3558902b7cf9ad051",
+      "canonical_sha256": "0b4eed176e048990bd8308ba59c277a807c0585cdbd7f1139eebef83fde27912",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "f1f0e1d6372ae63cfcc8e34c11e18c13ae8a634f3f13a12ddf74c383322564b1",
+      "review_packet_sha256": "78e8db6c62cb4783e4bbbc9769c200300477e17c58a5e9f0cbefac1db53c6f99",
       "retained_primary_sha256": [
         "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c"
       ],

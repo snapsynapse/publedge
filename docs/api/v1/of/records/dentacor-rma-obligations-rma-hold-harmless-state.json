@@ -94,7 +94,7 @@
     {
       "kind": "mapping-entry",
       "native_path": "data/examples/mapping/index.yml",
-      "native_file_sha256": "120cd0e8bfaa637e7b112e0f74c00cef4827343d312a930aac4ea24db506b357",
+      "native_file_sha256": "0b8affeb5b935ae985f28ba12729fadab04b9cdafeba25b914b1e03da8094e40",
       "canonical_unit": "entry:dentacor-rma-obligations",
       "canonical_sha256": "e9dab4526948a1a8bc2c9a496d9aceec2a9dbd7998b36eb976e7b1099c444602",
       "admission_status": "legacy-unreviewed",
@@ -106,16 +106,17 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/rma-hold-harmless-state.md",
-      "native_file_sha256": "58f1907857cd0ecf9fe7c744cd5531a96aa538da5b66d8f081c689c89309fc0d",
+      "native_file_sha256": "2b47502887d559f1e0a82ddd88fe84c8bb3f0eaff6203c4f20022ebd674940a9",
       "canonical_unit": null,
-      "canonical_sha256": "bd0011f148434c5f81df397e1667e2041e3a3b6786a914d9215cd8deb00793b8",
+      "canonical_sha256": "68878a4e24be39e371c7e46d935ec5445a438d9453c77706774365acbf3cb77f",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "34a1588f45c48acb2ac1e80955b3002f2666f8d553460e344d7e7f4e182453c2",
+      "review_packet_sha256": "3dfa4af5f593b82100f296350d651976c05d69e13f078739e383dd4ee50c1a1d",
       "retained_primary_sha256": [
         "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
         "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+        "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [

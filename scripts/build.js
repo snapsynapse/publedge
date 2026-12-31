@@ -474,7 +474,7 @@ function renderBridgeShell(config, { title, depth, content, description, canonic
     <script src="/assets/tables.js"></script>
     ${renderThemeScript()}
 </body>
-</html>`;
+</html>`.replace(/^[ \t]+$/gm, '');
 }
 
 // ---------------------------------------------------------------------------
@@ -785,8 +785,7 @@ function renderUpcomingWidget(containers, config) {
             <div class="upcoming-kind">${escapeHTML(e.kind)}</div>
             <div class="upcoming-title">${escapeHTML(e.container.title || e.container.name || e.container.id)}</div>
             <div class="upcoming-date">${formatDate(e.date)}</div>
-        </a>
-    `).join('');
+        </a>`).join('');
     return `
         <h2>Upcoming Milestones</h2>
         <p style="color:var(--muted);margin-top:-0.5em;">Closest enforcement and term-end dates across the registry. Subscribe: <a href="/calendar.ics">calendar.ics</a>.</p>
@@ -1415,6 +1414,14 @@ function generateContainerDetail(config, container, data, configCSS) {
     const cProvisions = mappingIndex.filter(m => m.regulation === container.id);
     const cPrimaries = [...new Set(cProvisions.flatMap(m => m.obligations))];
 
+    const relatedTerm = container.type === 'rma' && data.containers.find(c =>
+        c.id === (container.superseded_by || container.supersedes));
+    const termLink = relatedTerm
+        ? `<p>${container.superseded_by ? 'Next term' : 'Previous term'}: <a href="${escapeHTML(containerIndexHref(relatedTerm))}">${escapeHTML(relatedTerm.title)}</a></p>`
+        : '';
+    const extension = extractSection(container._body || '', 'Extension obligations');
+    const extensionList = extension ? `<h3>Extension obligations</h3><ul>${extension.split('\n')
+        .filter(line => line.startsWith('- ')).map(line => `<li>${escapeHTML(line.slice(2))}</li>`).join('')}</ul>` : '';
     const timelineRows = container.timeline.map(t => `<tr><td>${escapeHTML(t.milestone || '')}</td><td>${formatDate(t.date)}</td><td>${escapeHTML(t.notes || '')}</td></tr>`).join('');
 
     // Build hierarchy breadcrumbs reflecting canonical URL structure:
@@ -1448,12 +1455,12 @@ function generateContainerDetail(config, container, data, configCSS) {
             <div class="detail-meta">
                 ${renderStatusBadge(container.status)}
                 <span><strong>Editorial:</strong> ${escapeHTML(humanizeId(container.editorial_status || 'unspecified'))}</span>
-                ${freshnessBadge(container.last_verified, containerCadenceDays(container, getReviewCadence(config)), getFrozenFixtureIds(config).instruments.has(container.id))}
+                ${freshnessBadge(container.last_verified, containerCadenceDays(container, getReviewCadence(config)), getFrozenFixtureIds(config).instruments.has(container.id)) || '<span>Awaiting first human verification</span>'}
                 ${issuedLabel}${container.effective ? `<span><strong>Effective:</strong> ${formatDate(container.effective)}</span>` : '<!-- No effective date asserted. -->'}
                 ${container.official_url ? `<span><a href="${escapeHTML(container.official_url)}" target="_blank" rel="noopener">Official source</a></span>` : ''}${container.intended_authority_url ? `<span><a href="${escapeHTML(container.intended_authority_url)}" target="_blank" rel="noopener">Intended authority website (not an issued instrument)</a></span>` : ''}
             </div>
             ${renderIncompleteMetadataWarning(container)}
-            ${renderRecordDisclaimer(container)}${renderOperationalStatusNotice(container)}
+            ${renderRecordDisclaimer(container)}${renderOperationalStatusNotice(container)}${termLink}${extensionList}
             ${renderAuthorityResponses(container)}
             <div class="citation-block">
                 <strong>Cite as:</strong> <code>${escapeHTML(container.id)}</code>${container.official_ref ? ` &middot; <em>${escapeHTML(container.official_ref)}</em>` : ''}
@@ -1922,6 +1929,12 @@ function generateRecordJsonEndpoint(c, config) {
             issuance_event: c.issuance_event || null,
             enacted: c.enacted || null,
             effective: c.effective || null,
+            ...(c.type === 'rma' ? {
+                term_start: c.term_start || null,
+                term_end: c.term_end || null,
+                commencement_date_trigger: c.commencement_date_trigger || null,
+                operational_observation: extractSection(c._body || '', 'Operational observation (not an issued term)').split(/\n\s*\n/)[0] || null
+            } : {}),
             official_url: c.official_url || null,
             obligation_kind: c.obligation_kind || null,
             reliance_scope: c.reliance_scope || null,

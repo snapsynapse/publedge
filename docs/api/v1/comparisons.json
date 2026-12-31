@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-29T00:00:00.000Z"
+    "generated": "2026-12-30T00:00:00.000Z"
   },
   "comparisons": [
     {
@@ -265,6 +265,25 @@
     },
     {
       "regulations": [
+        "us-cfpb-ao-2022-001",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [],
+      "only_a": [
+        "cfpb-pay-to-pay-fee-prohibited"
+      ],
+      "only_b": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 0,
+      "only_a_count": 1,
+      "only_b_count": 4
+    },
+    {
+      "regulations": [
         "us-cftc-dsio-il-2017-001",
         "us-co-legislature-statute-2024-sb24-205"
       ],
@@ -509,6 +528,25 @@
     },
     {
       "regulations": [
+        "us-cftc-dsio-il-2017-001",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [],
+      "only_a": [
+        "cftc-unbundled-fee-not-cta-trigger"
+      ],
+      "only_b": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 0,
+      "only_a_count": 1,
+      "only_b_count": 4
+    },
+    {
+      "regulations": [
         "us-co-legislature-statute-2024-sb24-205",
         "us-co-legislature-statute-2025-sb25b-004"
       ],
@@ -759,6 +797,27 @@
     },
     {
       "regulations": [
+        "us-co-legislature-statute-2024-sb24-205",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [],
+      "only_a": [
+        "high-risk-ai-reasonable-care-against-algorithmic-discrimination",
+        "high-risk-ai-impact-assessment",
+        "high-risk-ai-consumer-notice-correction-and-appeal"
+      ],
+      "only_b": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 0,
+      "only_a_count": 3,
+      "only_b_count": 4
+    },
+    {
+      "regulations": [
         "us-co-legislature-statute-2025-sb25b-004",
         "us-co-legislature-statute-2026-sb26-189"
       ],
@@ -934,6 +993,23 @@
       "shared_count": 0,
       "only_a_count": 0,
       "only_b_count": 8
+    },
+    {
+      "regulations": [
+        "us-co-legislature-statute-2025-sb25b-004",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [],
+      "only_a": [],
+      "only_b": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 0,
+      "only_a_count": 0,
+      "only_b_count": 4
     },
     {
       "regulations": [
@@ -1175,6 +1251,30 @@
       "shared_count": 0,
       "only_a_count": 6,
       "only_b_count": 8
+    },
+    {
+      "regulations": [
+        "us-co-legislature-statute-2026-sb26-189",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [],
+      "only_a": [
+        "admt-developer-documentation-to-deployer",
+        "admt-deployer-pre-decision-notice",
+        "admt-post-adverse-explanation-30-days",
+        "admt-correction-and-human-review",
+        "admt-deployer-3-year-record-retention",
+        "admt-60-day-cure-period"
+      ],
+      "only_b": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 0,
+      "only_a_count": 6,
+      "only_b_count": 4
     },
     {
       "regulations": [
@@ -1360,6 +1460,26 @@
     },
     {
       "regulations": [
+        "us-ut-legislature-statute-2024-sb149",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [],
+      "only_a": [
+        "learning-lab-agreement-participation",
+        "ai-defense-elimination"
+      ],
+      "only_b": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 0,
+      "only_a_count": 2,
+      "only_b_count": 4
+    },
+    {
+      "regulations": [
         "us-ut-legislature-statute-2025-hb452",
         "us-ut-legislature-statute-2025-sb226"
       ],
@@ -1531,6 +1651,27 @@
     },
     {
       "regulations": [
+        "us-ut-legislature-statute-2025-hb452",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [],
+      "only_a": [
+        "disclose-genai-on-first-session",
+        "chatbot-data-no-third-party-sharing",
+        "chatbot-safety-policy-filing"
+      ],
+      "only_b": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 0,
+      "only_a_count": 3,
+      "only_b_count": 4
+    },
+    {
+      "regulations": [
         "us-ut-legislature-statute-2025-sb226",
         "us-ut-legislature-statute-2025-sb332"
       ],
@@ -1683,6 +1824,27 @@
     },
     {
       "regulations": [
+        "us-ut-legislature-statute-2025-sb226",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [],
+      "only_a": [
+        "disclose-genai-on-request",
+        "disclose-genai-high-risk-proactive",
+        "ai-defense-elimination"
+      ],
+      "only_b": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 0,
+      "only_a_count": 3,
+      "only_b_count": 4
+    },
+    {
+      "regulations": [
         "us-ut-legislature-statute-2025-sb332",
         "us-ut-legislature-statute-2026-hb320"
       ],
@@ -1795,6 +1957,23 @@
     },
     {
       "regulations": [
+        "us-ut-legislature-statute-2025-sb332",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [],
+      "only_a": [],
+      "only_b": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 0,
+      "only_a_count": 0,
+      "only_b_count": 4
+    },
+    {
+      "regulations": [
         "us-ut-legislature-statute-2026-hb320",
         "us-ut-oaip-jia-2026-001"
       ],
@@ -1903,6 +2082,25 @@
     },
     {
       "regulations": [
+        "us-ut-legislature-statute-2026-hb320",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [],
+      "only_a": [
+        "learning-lab-agreement-participation"
+      ],
+      "only_b": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 0,
+      "only_a_count": 1,
+      "only_b_count": 4
+    },
+    {
+      "regulations": [
         "us-ut-oaip-jia-2026-001",
         "us-ut-oaip-rma-2024-001"
       ],
@@ -1995,6 +2193,25 @@
     },
     {
       "regulations": [
+        "us-ut-oaip-jia-2026-001",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [],
+      "only_a": [
+        "disclose-genai-on-first-session"
+      ],
+      "only_b": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 0,
+      "only_a_count": 1,
+      "only_b_count": 4
+    },
+    {
+      "regulations": [
         "us-ut-oaip-rma-2024-001",
         "us-ut-oaip-rma-2025-001"
       ],
@@ -2073,6 +2290,31 @@
     },
     {
       "regulations": [
+        "us-ut-oaip-rma-2024-001",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state"
+      ],
+      "only_a": [
+        "rma-end-of-term-report",
+        "rma-data-security-63a-19-102",
+        "rma-no-advertising-reference",
+        "rma-incident-notification-24hr",
+        "elizachat-pre-access-disclosure-bundle",
+        "elizachat-phased-rollout"
+      ],
+      "only_b": [
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 2,
+      "only_a_count": 6,
+      "only_b_count": 2
+    },
+    {
+      "regulations": [
         "us-ut-oaip-rma-2025-001",
         "us-ut-oaip-rma-2025-002"
       ],
@@ -2125,6 +2367,31 @@
     },
     {
       "regulations": [
+        "us-ut-oaip-rma-2025-001",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state"
+      ],
+      "only_a": [
+        "rma-end-of-term-report",
+        "rma-data-security-63a-19-102",
+        "rma-no-advertising-reference",
+        "dentacor-hygienist-ai-concurrence-diagnosis",
+        "dentacor-58-69-5-enforcement-forborne",
+        "dentacor-informed-consent-no-dentist"
+      ],
+      "only_b": [
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "shared_count": 2,
+      "only_a_count": 6,
+      "only_b_count": 2
+    },
+    {
+      "regulations": [
         "us-ut-oaip-rma-2025-002",
         "us-ut-oaip-rma-2026-001"
       ],
@@ -2142,6 +2409,50 @@
       "only_b": [],
       "shared_count": 8,
       "only_a_count": 0,
+      "only_b_count": 0
+    },
+    {
+      "regulations": [
+        "us-ut-oaip-rma-2025-002",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "only_a": [
+        "rma-end-of-term-report",
+        "rma-data-security-63a-19-102",
+        "rma-no-advertising-reference",
+        "named-prescriber-enforcement-forborne"
+      ],
+      "only_b": [],
+      "shared_count": 4,
+      "only_a_count": 4,
+      "only_b_count": 0
+    },
+    {
+      "regulations": [
+        "us-ut-oaip-rma-2026-001",
+        "us-ut-oaip-rma-2026-002"
+      ],
+      "shared_obligations": [
+        "rma-monthly-report-to-oaip",
+        "rma-hold-harmless-state",
+        "ai-authorized-rx-renewal",
+        "telehealth-compliance-per-proposal"
+      ],
+      "only_a": [
+        "rma-end-of-term-report",
+        "rma-data-security-63a-19-102",
+        "rma-no-advertising-reference",
+        "named-prescriber-enforcement-forborne"
+      ],
+      "only_b": [],
+      "shared_count": 4,
+      "only_a_count": 4,
       "only_b_count": 0
     }
   ]

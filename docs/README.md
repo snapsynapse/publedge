@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/snapsynapse/publedge/actions/workflows/build.yml/badge.svg)](https://github.com/snapsynapse/publedge/actions/workflows/build.yml)
 [![Spec](https://img.shields.io/badge/spec-v0.2.0-blue)](PROTOCOL.md)
-[![Registry](https://img.shields.io/badge/registry-15%20instruments%20%C2%B7%2032%20obligations%20%C2%B7%205%20authorities-informational)](data/examples/instruments/)
+[![Registry](https://img.shields.io/badge/registry-16%20instruments%20%C2%B7%2032%20obligations%20%C2%B7%205%20authorities-informational)](data/examples/instruments/)
 [![Content license: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey)](LICENSE-CC-BY-4.0)
 [![Code license: Apache 2.0](https://img.shields.io/badge/code-Apache%202.0-lightgrey)](LICENSE-APACHE)
 [![Bound to gist](https://img.shields.io/badge/ontology-gist-green)](https://semanticarts.com/gist/)
@@ -201,7 +201,7 @@ See [LICENSE](LICENSE) for the split. Vendored snapshots retain their upstream l
 | Status vocabulary (9 values) + `DEFINITIONS.md` + `/definitions/` page | done |
 | `publedge-source-ingest` skill for authored ingestion | done |
 | Disclaimer & Source Policy at `/reference/disclaimer/` | done |
-| Obligations + mapping curation pass (32 obligations, 13 mappings) | done |
+| Obligations + mapping curation pass (32 obligations, 14 mappings) | done |
 | JSON-LD on top-level pages (home @graph, ItemList indexes, DefinedTermSet, Dataset) | done |
 | Split sitemap index + 7 section sitemaps | done |
 | JSON Feed 1.1 + Atom 1.0 feeds alongside RSS | done |
