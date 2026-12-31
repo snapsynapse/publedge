@@ -1702,9 +1702,9 @@
         "present": 11
       },
       "enforcement_status": {
-        "explicit_unknown": 6,
+        "explicit_unknown": 5,
         "missing": 0,
-        "populated": 5,
+        "populated": 6,
         "present": 11
       },
       "evidence_type": {
@@ -1718,15 +1718,15 @@
         "present": 11
       },
       "lifecycle_status": {
-        "explicit_unknown": 7,
+        "explicit_unknown": 6,
         "missing": 0,
-        "populated": 4,
+        "populated": 5,
         "present": 11
       },
       "operative_status": {
-        "explicit_unknown": 7,
+        "explicit_unknown": 6,
         "missing": 0,
-        "populated": 4,
+        "populated": 5,
         "present": 11
       },
       "projection_basis": {
@@ -1854,9 +1854,9 @@
         "present": 38
       },
       "enforcement_status": {
-        "explicit_unknown": 28,
+        "explicit_unknown": 25,
         "missing": 0,
-        "populated": 10,
+        "populated": 13,
         "present": 38
       },
       "evidence_type": {
@@ -1870,15 +1870,15 @@
         "present": 38
       },
       "lifecycle_status": {
-        "explicit_unknown": 25,
+        "explicit_unknown": 22,
         "missing": 0,
-        "populated": 13,
+        "populated": 16,
         "present": 38
       },
       "operative_status": {
-        "explicit_unknown": 28,
+        "explicit_unknown": 25,
         "missing": 0,
-        "populated": 10,
+        "populated": 13,
         "present": 38
       },
       "projection_basis": {

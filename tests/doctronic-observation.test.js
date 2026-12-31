@@ -125,6 +125,8 @@ test('second term preserves reported dates and phase without borrowing verificat
     const rx = require('../docs/obligation/doctronic-extension-obligations-ai-authorized-rx-renewal.json');
     assert.match(rx.content, /prior written Office approval/);
     assert.equal(rx.verified, undefined);
+    assert.equal(rx.operative_status, 'operative');
+    assert.equal(rx.lifecycle_status, 'in-force');
     const legion = require('../docs/us/utah/oaip/rma/2026-001/record.json').record;
     assert.deepEqual([legion.term_start, legion.term_end], ['2026-12-01', '2027-12-01']);
     assert.equal(legion.effective, null);

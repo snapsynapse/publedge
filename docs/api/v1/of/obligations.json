@@ -5753,9 +5753,9 @@
       "created_by": [
         "https://publedge.org/term/doctronic-extension-obligations.json"
       ],
-      "lifecycle_status": "unknown",
-      "operative_status": "unknown",
-      "enforcement_status": "unknown",
+      "lifecycle_status": "in-force",
+      "operative_status": "operative",
+      "enforcement_status": "enforceable",
       "jurisdiction": {
         "@type": "of:Jurisdiction",
         "territorial_scope": [
@@ -5876,9 +5876,9 @@
       "created_by": [
         "https://publedge.org/term/doctronic-extension-obligations.json"
       ],
-      "lifecycle_status": "unknown",
-      "operative_status": "unknown",
-      "enforcement_status": "unknown",
+      "lifecycle_status": "in-force",
+      "operative_status": "operative",
+      "enforcement_status": "enforceable",
       "jurisdiction": {
         "@type": "of:Jurisdiction",
         "territorial_scope": [
@@ -5999,9 +5999,9 @@
       "created_by": [
         "https://publedge.org/term/doctronic-extension-obligations.json"
       ],
-      "lifecycle_status": "unknown",
-      "operative_status": "unknown",
-      "enforcement_status": "unknown",
+      "lifecycle_status": "in-force",
+      "operative_status": "operative",
+      "enforcement_status": "enforceable",
       "jurisdiction": {
         "@type": "of:Jurisdiction",
         "territorial_scope": [
@@ -6123,9 +6123,9 @@
       "created_by": [
         "https://publedge.org/term/doctronic-extension-obligations.json"
       ],
-      "lifecycle_status": "unknown",
-      "operative_status": "unknown",
-      "enforcement_status": "unknown",
+      "lifecycle_status": "in-force",
+      "operative_status": "operative",
+      "enforcement_status": "enforceable",
       "jurisdiction": {
         "@type": "of:Jurisdiction",
         "territorial_scope": [

@@ -783,7 +783,7 @@ files:
 
   - path: scripts/lib/obligation-first.js
     role: tooling
-    hash: sha256:87d4ec2a64494cfb6ac96559ddea8400afeaca205c9a95c1ec1b6476335dbf54
+    hash: sha256:f34219429949cf9e9717fabbf24d966e2984d5ac91fdeb4b5daa1dfd374a71fd
     note: scripts/lib/obligation-first.js
 
   - path: scripts/lib/temporal-status.js
@@ -1033,12 +1033,12 @@ files:
 
   - path: tests/doctronic-observation.test.js
     role: code
-    hash: sha256:51de8bcb8f1f284614ba6f718c8305006faf8fc65e3d50c1b711e4bcd46f3829
+    hash: sha256:8ed25cbf56add7c63cff9eb61a6095bafd2a2ef6e1f4ec0183a33e0d485212f6
     note: Dated outcomes versus issued-term boundary regression
 
   - path: tests/source-owned-mapping.test.js
     role: code
-    hash: sha256:66312975f32cbd173e1568f5798712566553c47ac3e891ec66fcfc93934804e2
+    hash: sha256:081de885199a9c44d8543796584b740bc92162266efb9a56c5305c9c4b8de24e
     note: Source-owned relationship mapping and parser regressions
 
   - path: tests/of-evidence-inputs.test.js

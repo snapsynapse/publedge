@@ -15,7 +15,13 @@ const text = bytes.toString('utf8');
 
 test('top-level mapping entries have stable units and malformed input fails closed', () => {
     const parsed = parseMappingIndex(text);
-    assert.equal(parsed.length, 13);
+    assert.equal(parsed.length, 14);
+    const secondTerm = parsed.find(row => row.id === 'doctronic-extension-obligations');
+    assert.equal(secondTerm.regulation, 'us-ut-oaip-rma-2026-002');
+    assert.deepEqual(secondTerm.obligations, [
+        'rma-monthly-report-to-oaip', 'rma-hold-harmless-state',
+        'ai-authorized-rx-renewal', 'telehealth-compliance-per-proposal'
+    ]);
     assert.equal(parsed[0].obligations[0], 'disclose-genai-on-first-session');
     const current = admission.nativeSnapshot(FILE, bytes);
     const retargeted = admission.nativeSnapshot(FILE, Buffer.from(text.replace(

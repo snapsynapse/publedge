@@ -495,12 +495,13 @@ function buildObligationRecords(config, data) {
             const termStatus = provision.status || container?.status;
             const draftCreated = ['draft', 'proposed'].includes(normalizeStatus(termStatus));
             // A shared definition may remain operative under another agreement.
-            const supersededRma = container?.type === 'rma' && container.status === 'superseded';
-            const lifecycle = supersededRma ? 'superseded' : draftCreated ? termStatus : primary.lifecycle_status || termStatus;
+            const termControls = container?.type === 'rma' && (container.status === 'superseded' ||
+                (container.supersedes && container.status === 'enforcing' && primary.lifecycle_status === 'operative'));
+            const lifecycle = termControls || draftCreated ? termStatus : primary.lifecycle_status || termStatus;
             // A duty created by an instrument whose present status is unresolved
             // cannot be projected as operative or enforceable from its definition.
             const instrumentUnresolved = container?.status === 'unresolved';
-            const definitionStatusApplies = !draftCreated && !instrumentUnresolved && !supersededRma;
+            const definitionStatusApplies = !draftCreated && !instrumentUnresolved && !termControls;
             records.push(withEvidenceBoundary(compact({
                 '@context': recordContext(config),
                 '@type': obligationType(primary.group),
