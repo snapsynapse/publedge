@@ -58,17 +58,17 @@ files:
 
   - path: data/examples/authorities/colorado-legislature.md
     role: authority
-    hash: sha256:47978720282f317a7e9e3bc8442e483b80b11b9e9c8da0afbbc162c5b7fcdd28
+    hash: sha256:7d6fb84a5cc7dfdb8533c8d5f228c9884ca4a66805f4fd55dace1439736a95de
     note: data/examples/authorities/colorado-legislature.md
 
   - path: data/examples/authorities/utah-legislature.md
     role: authority
-    hash: sha256:627652d3301589e33a0dc71818f096fc34679c08c65b671882c68e1698dff148
+    hash: sha256:ddfd7169b16d043a7e30f5d6dc9a808276e7dc60083e94be745a8758ecb51346
     note: data/examples/authorities/utah-legislature.md
 
   - path: data/examples/authorities/utah-oaip.md
     role: authority
-    hash: sha256:b3e817978af34a55f5b945f5585c74b6b248b82329a62722c3224e5276fd96c3
+    hash: sha256:9ec8237d38cbb5ff0277ec1641db5a773c462791976b38a83c3a3194b46b41f3
     note: data/examples/authorities/utah-oaip.md
 
   - path: .github/workflows/build.yml
@@ -143,12 +143,12 @@ files:
 
   - path: data/examples/instruments/us-co-legislature-statute-2025-sb25b-004.md
     role: instrument
-    hash: sha256:2b88fd7dc1521bfbfd8f7f302955cfaaee379fe43074f0d5d90b865c39ad38cf
+    hash: sha256:d0e4f0f8a9ccfc792453f6bfa74b1fb31ae2845cc53a860dd3fc35a6bdc9b570
     note: data/examples/instruments/us-co-legislature-statute-2025-sb25b-004.md
 
   - path: data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md
     role: instrument
-    hash: sha256:40a7ba2708b6eb5eea01dd63ad167b208cd1c7e2b3ead8ba9526c0dfb2412e53
+    hash: sha256:d9e0a2f7bbca2edc746a6427e2c347ee240fc3b30e7e1a54c34a98f8f259b5b2
     note: data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md
 
   - path: data/examples/instruments/us-ut-legislature-statute-2024-sb149.md
@@ -183,12 +183,12 @@ files:
 
   - path: data/examples/instruments/us-ut-oaip-rma-2024-001.md
     role: instrument
-    hash: sha256:c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18
+    hash: sha256:e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee
     note: data/examples/instruments/us-ut-oaip-rma-2024-001.md
 
   - path: data/examples/instruments/us-ut-oaip-rma-2025-001.md
     role: instrument
-    hash: sha256:cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124
+    hash: sha256:303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f
     note: data/examples/instruments/us-ut-oaip-rma-2025-001.md
 
   - path: data/examples/instruments/us-ut-oaip-rma-2025-002.md
@@ -288,7 +288,7 @@ files:
 
   - path: data/examples/obligations/chatbot-safety-policy-filing.md
     role: obligation
-    hash: sha256:926ce7f92c39b4613ccaea98594d2a43f06982309402d41d5b1a4571842a3066
+    hash: sha256:df87644e2dd9b5e438aba4c03bae32d77a8b3c700381c03914c37ee17e13a5ae
     note: data/examples/obligations/chatbot-safety-policy-filing.md
 
   - path: data/examples/obligations/dentacor-58-69-5-enforcement-forborne.md
@@ -348,7 +348,7 @@ files:
 
   - path: data/examples/obligations/learning-lab-agreement-participation.md
     role: obligation
-    hash: sha256:aa924e1c63baed1db9902a427d2b39fa739116ea870079529c9f472f17cc30f4
+    hash: sha256:330e23aa3812bdf2b3fd38e8687b1ef5854a5e7c9fe0d69abbf34d3825774f96
     note: data/examples/obligations/learning-lab-agreement-participation.md
 
   - path: data/examples/obligations/named-prescriber-enforcement-forborne.md
@@ -358,7 +358,7 @@ files:
 
   - path: data/examples/obligations/rma-data-security-63a-19-102.md
     role: obligation
-    hash: sha256:ba08c0b9e0f6204bb36d4c8333815ae84796b3d62ad85d8349ea66332f9e6c50
+    hash: sha256:987bd5f5106e5d4bf10ad72cbea60c9185c447fb4dc38ca3ae5b543042ed4ee1
     note: data/examples/obligations/rma-data-security-63a-19-102.md
 
   - path: data/examples/obligations/rma-end-of-term-report.md
@@ -383,7 +383,7 @@ files:
 
   - path: data/examples/obligations/rma-no-advertising-reference.md
     role: obligation
-    hash: sha256:c8081587d37f0a37ef53fa6a7fc30500aa964e2055620d266bb58a94b58bdc19
+    hash: sha256:68679ec85c3f3d1d594570b4286783e6d38b56af9df3751e10ef9a2d52eae76c
     note: data/examples/obligations/rma-no-advertising-reference.md
 
   - path: data/examples/obligations/telehealth-compliance-per-proposal.md

@@ -177,26 +177,32 @@
         "https://wikidata.org/wiki/Q515231"
       ],
       "source": "https://leg.colorado.gov/",
-      "evidence_type": "legacy-unreviewed-source-reference",
+      "evidence_type": "reviewed-source-reference",
       "verified": "2026-05-21",
       "asserted_by_adopter": "https://publedge.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "source_review_conflicts": null,
-      "pub:source_review_unresolved": null,
-      "pub:source_review_state": "unknown",
+      "pub:source_review_unresolved": [
+        "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+      ],
+      "pub:source_review_state": "declared",
       "pub:evidence_inputs": [
         {
           "kind": "authority",
           "native_path": "data/examples/authorities/colorado-legislature.md",
-          "native_file_sha256": "47978720282f317a7e9e3bc8442e483b80b11b9e9c8da0afbbc162c5b7fcdd28",
+          "native_file_sha256": "7d6fb84a5cc7dfdb8533c8d5f228c9884ca4a66805f4fd55dace1439736a95de",
           "canonical_unit": null,
-          "canonical_sha256": "c4678d0971c4c40061c5dbb4283730def7b8af4069154b5f9d13f84b4335c33d",
-          "admission_status": "legacy-unreviewed",
-          "review_packet_sha256": null,
-          "retained_primary_sha256": null,
-          "unresolved_review_state": "unknown",
-          "unresolved": null
+          "canonical_sha256": "66e7c7200b6968eb33462fe5004be2a1cb3a8cdefdee78c0b2cb27f8f15e4efc",
+          "admission_status": "reviewed-changes",
+          "review_packet_sha256": "62ef9706ecee96a7c7136e4207124e5810a7ee49940229be5de846f2b7a3ab0c",
+          "retained_primary_sha256": [
+            "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e"
+          ],
+          "unresolved_review_state": "declared",
+          "unresolved": [
+            "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+          ]
         }
       ]
     },
@@ -244,26 +250,32 @@
         "https://wikidata.org/wiki/Q7892726"
       ],
       "source": "https://le.utah.gov/",
-      "evidence_type": "legacy-unreviewed-source-reference",
+      "evidence_type": "reviewed-source-reference",
       "verified": "2026-04-21",
       "asserted_by_adopter": "https://publedge.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "source_review_conflicts": null,
-      "pub:source_review_unresolved": null,
-      "pub:source_review_state": "unknown",
+      "pub:source_review_unresolved": [
+        "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+      ],
+      "pub:source_review_state": "declared",
       "pub:evidence_inputs": [
         {
           "kind": "authority",
           "native_path": "data/examples/authorities/utah-legislature.md",
-          "native_file_sha256": "627652d3301589e33a0dc71818f096fc34679c08c65b671882c68e1698dff148",
+          "native_file_sha256": "ddfd7169b16d043a7e30f5d6dc9a808276e7dc60083e94be745a8758ecb51346",
           "canonical_unit": null,
-          "canonical_sha256": "67c04516fbf4431565d927e42400eacdbc7f6317001392bc58423c889bb5600c",
-          "admission_status": "legacy-unreviewed",
-          "review_packet_sha256": null,
-          "retained_primary_sha256": null,
-          "unresolved_review_state": "unknown",
-          "unresolved": null
+          "canonical_sha256": "1c8d540f073f7a8b800b0c11e29a9913b21e6c50b18cba50f980804210e5c322",
+          "admission_status": "reviewed-changes",
+          "review_packet_sha256": "f96a6e38535eb1303002e7b458531316448cd8dba7d70cfde1a1f487f5c53d60",
+          "retained_primary_sha256": [
+            "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
+          ],
+          "unresolved_review_state": "declared",
+          "unresolved": [
+            "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+          ]
         }
       ]
     },
@@ -315,26 +327,29 @@
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_conflicts": null,
       "pub:source_review_unresolved": [
-        "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported."
+        "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported.",
+        "Nolla Health also appears on the register outside this inventory. No JIA issuance established."
       ],
       "pub:source_review_state": "declared",
       "pub:evidence_inputs": [
         {
           "kind": "authority",
           "native_path": "data/examples/authorities/utah-oaip.md",
-          "native_file_sha256": "b3e817978af34a55f5b945f5585c74b6b248b82329a62722c3224e5276fd96c3",
+          "native_file_sha256": "9ec8237d38cbb5ff0277ec1641db5a773c462791976b38a83c3a3194b46b41f3",
           "canonical_unit": null,
-          "canonical_sha256": "b4f832e3ff71c473181e1b4a26290e94f39d6797586df36d5652a3e7187ef87c",
+          "canonical_sha256": "fc76636483ee66eff249bb8f2749fab6e571763d61f45d12ee6ed338bf0ad08c",
           "admission_status": "reviewed-changes",
-          "review_packet_sha256": "77dcf02fc531c72ea2a81df47ee4d3e6ee0736a1a4eab3c7579ef0d3fd89ada3",
+          "review_packet_sha256": "cc1cbc07a54ea9a0e10f846432abfb425da1e0505738392e499c73ccd129845d",
           "retained_primary_sha256": [
+            "639f19ea3a4b559894f32da3142be916fbd98e3b9fe5791edb9a05d80a6d61ad",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13",
             "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
           "unresolved_review_state": "declared",
           "unresolved": [
-            "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported."
+            "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported.",
+            "Nolla Health also appears on the register outside this inventory. No JIA issuance established."
           ]
         }
       ]

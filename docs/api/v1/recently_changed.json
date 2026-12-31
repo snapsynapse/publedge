@@ -1,7 +1,7 @@
 {
   "meta": {
     "generated": "2026-12-30T00:00:00.000Z",
-    "count": 3,
+    "count": 7,
     "window_days": 30
   },
   "items": [
@@ -21,6 +21,23 @@
       "intended_authority": null,
       "status": "enforcing",
       "editorial_status": "draft"
+    },
+    {
+      "record_id": "us-ut-oaip-rma-2024-001",
+      "title": "Utah OAIP × ElizaChat — Teen Mental-Health App RMA (2024)",
+      "url": "https://publedge.org/us/utah/oaip/rma/2024-001/",
+      "change_type": "updated",
+      "created": "2026-04-19",
+      "modified": "2026-12-30",
+      "last_verified": "2026-09-23",
+      "jurisdiction": "us-ut",
+      "authority": "utah-oaip",
+      "type": "rma",
+      "source": "demonstration-remap",
+      "author_or_proponent": null,
+      "intended_authority": null,
+      "status": "expired",
+      "editorial_status": "published"
     },
     {
       "record_id": "us-ut-oaip-rma-2025-002",
@@ -54,6 +71,57 @@
       "author_or_proponent": null,
       "intended_authority": null,
       "status": "enforcing",
+      "editorial_status": "published"
+    },
+    {
+      "record_id": "us-co-legislature-statute-2025-sb25b-004",
+      "title": "Colorado SB 25B-004 (2025) — Increase Transparency for Algorithmic Systems (Colorado AI Act Effective-Date Delay)",
+      "url": "https://publedge.org/us/colorado/legislature/statute/2025-001/",
+      "change_type": "updated",
+      "created": "2026-05-21",
+      "modified": "2026-12-30",
+      "last_verified": "2026-09-05",
+      "jurisdiction": "us-co",
+      "authority": "colorado-legislature",
+      "type": "statute",
+      "source": "authoritative-reference",
+      "author_or_proponent": null,
+      "intended_authority": null,
+      "status": "enforcing",
+      "editorial_status": "published"
+    },
+    {
+      "record_id": "us-co-legislature-statute-2026-sb26-189",
+      "title": "Colorado SB 26-189 (2026) — Automated Decision-Making Technology (ADMT) Act",
+      "url": "https://publedge.org/us/colorado/legislature/statute/2026-001/",
+      "change_type": "updated",
+      "created": "2026-05-21",
+      "modified": "2026-12-30",
+      "last_verified": "2026-07-25",
+      "jurisdiction": "us-co",
+      "authority": "colorado-legislature",
+      "type": "statute",
+      "source": "authoritative-reference",
+      "author_or_proponent": null,
+      "intended_authority": null,
+      "status": "enacted",
+      "editorial_status": "published"
+    },
+    {
+      "record_id": "us-ut-oaip-rma-2025-001",
+      "title": "Utah OAIP × Dentacor — AI-Assisted Dental Radiograph Diagnosis RMA (2025)",
+      "url": "https://publedge.org/us/utah/oaip/rma/2025-001/",
+      "change_type": "updated",
+      "created": "2026-04-19",
+      "modified": "2026-12-30",
+      "last_verified": "2026-07-25",
+      "jurisdiction": "us-ut",
+      "authority": "utah-oaip",
+      "type": "rma",
+      "source": "demonstration-remap",
+      "author_or_proponent": null,
+      "intended_authority": null,
+      "status": "expired",
       "editorial_status": "published"
     }
   ]

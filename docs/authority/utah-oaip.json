@@ -46,26 +46,29 @@
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_conflicts": null,
   "pub:source_review_unresolved": [
-    "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported."
+    "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported.",
+    "Nolla Health also appears on the register outside this inventory. No JIA issuance established."
   ],
   "pub:source_review_state": "declared",
   "pub:evidence_inputs": [
     {
       "kind": "authority",
       "native_path": "data/examples/authorities/utah-oaip.md",
-      "native_file_sha256": "b3e817978af34a55f5b945f5585c74b6b248b82329a62722c3224e5276fd96c3",
+      "native_file_sha256": "9ec8237d38cbb5ff0277ec1641db5a773c462791976b38a83c3a3194b46b41f3",
       "canonical_unit": null,
-      "canonical_sha256": "b4f832e3ff71c473181e1b4a26290e94f39d6797586df36d5652a3e7187ef87c",
+      "canonical_sha256": "fc76636483ee66eff249bb8f2749fab6e571763d61f45d12ee6ed338bf0ad08c",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "77dcf02fc531c72ea2a81df47ee4d3e6ee0736a1a4eab3c7579ef0d3fd89ada3",
+      "review_packet_sha256": "cc1cbc07a54ea9a0e10f846432abfb425da1e0505738392e499c73ccd129845d",
       "retained_primary_sha256": [
+        "639f19ea3a4b559894f32da3142be916fbd98e3b9fe5791edb9a05d80a6d61ad",
         "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
         "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13",
         "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
-        "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported."
+        "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported.",
+        "Nolla Health also appears on the register outside this inventory. No JIA issuance established."
       ]
     }
   ]

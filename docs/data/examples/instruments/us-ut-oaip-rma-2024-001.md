@@ -74,7 +74,7 @@ disclaimer: ""
 last_verified: 2026-09-23
 schema: https://publedge.org/schema/instrument.schema.json
 created: 2026-04-19
-modified: 2026-09-23
+modified: 2026-12-30
 ---
 
 ## Summary
@@ -133,7 +133,7 @@ Requesting-party-only. Mitigation runs to ElizaChat, Inc. It expressly does not 
 - Mitigation is event-triggered and time-bounded (30-day cure), not a blanket pre-authorization.
 - The Schedule A cure procedure's immediate incident report and Section VI.I.3's 24-hour harm report have different triggers and clocks.
 - Cure-period forbearance depends on good-faith efforts to follow the curing procedure; remediation and nonrecurrence are also good-faith-effort duties.
-- `status: expired` records the initial 12-month term end. OAIP's Authorized AI Pilots page, retrieved 2026-09-24 (UTC), lists ElizaChat as Expired with term November 18, 2024 – November 18, 2025. No retained source shows an extension request or decision under the Agreement Extension section, a termination, a replacement, or which rollout phases OAIP approved.
+- `status: expired` records the initial 12-month term end. OAIP's Authorized AI Pilots page, checked again December 30, 2026, lists ElizaChat as Expired with term November 18, 2024 – November 18, 2025. No retained source shows an extension request or decision under the Agreement Extension section, a termination, a replacement, or which rollout phases OAIP approved.
 - Does not bar individual user, parent/guardian, or third-party claims.
 
 ## Sources

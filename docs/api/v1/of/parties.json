@@ -188,28 +188,31 @@
       "source_review_conflicts": null,
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "pub:source_review_state": "declared",
       "pub:evidence_inputs": [
         {
           "kind": "instrument",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "canonical_unit": null,
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "admission_status": "reviewed-changes",
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
           "unresolved_review_state": "declared",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ]
         }
       ]
@@ -260,28 +263,31 @@
       "source_review_conflicts": null,
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "pub:source_review_state": "declared",
       "pub:evidence_inputs": [
         {
           "kind": "instrument",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "canonical_unit": null,
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "admission_status": "reviewed-changes",
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
           "unresolved_review_state": "declared",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ]
         }
       ]
@@ -332,28 +338,31 @@
       "source_review_conflicts": null,
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "pub:source_review_state": "declared",
       "pub:evidence_inputs": [
         {
           "kind": "instrument",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "canonical_unit": null,
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "admission_status": "reviewed-changes",
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
           "unresolved_review_state": "declared",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ]
         }
       ]
@@ -407,23 +416,25 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "pub:source_review_state": "declared",
       "pub:evidence_inputs": [
         {
           "kind": "instrument",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "canonical_unit": null,
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "admission_status": "reviewed-changes",
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
           "unresolved_review_state": "declared",
           "unresolved": [
@@ -431,7 +442,8 @@
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ]
         }
       ]
@@ -485,23 +497,25 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "pub:source_review_state": "declared",
       "pub:evidence_inputs": [
         {
           "kind": "instrument",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "canonical_unit": null,
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "admission_status": "reviewed-changes",
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
           "unresolved_review_state": "declared",
           "unresolved": [
@@ -509,7 +523,8 @@
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ]
         }
       ]
@@ -563,23 +578,25 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "pub:source_review_state": "declared",
       "pub:evidence_inputs": [
         {
           "kind": "instrument",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "canonical_unit": null,
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "admission_status": "reviewed-changes",
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
           "unresolved_review_state": "declared",
           "unresolved": [
@@ -587,7 +604,8 @@
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ]
         }
       ]

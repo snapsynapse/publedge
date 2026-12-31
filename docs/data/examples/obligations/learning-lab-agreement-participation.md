@@ -6,7 +6,7 @@ group: permission
 status: draft
 lifecycle_status: operative
 last_verified: 2026-04-21
-modified: 2026-09-23
+modified: 2026-12-30
 search_terms:
   - learning lab
   - regulatory mitigation
@@ -23,18 +23,20 @@ A participant, the Office and a relevant agency or eligible governmental entity 
 
 ## What Counts
 
-- Demonstrated technical capability to operate the proposed AI use
-- Financial resources sufficient to meet obligations during testing
-- Potential substantial consumer benefits that may outweigh identified risks
-- Documented risk-monitoring plan covering the agreement scope
-- Scope appropriately limited to the statute, use case, and deployment period
-- Executed agreement stating scope limits, safeguards, mitigations granted, required consumer disclosures, and reporting requirements
-- Submission to OAIP regular audits while the agreement is in effect, with agreement reporting requirements to comply with those audits (the annual Nov 30 report is OAIP's duty to the Legislature, not a participant duty)
+- Technical expertise and capability to responsibly develop, implement, and use or supervise use of the proposed technology
+- Sufficient financial resources to meet obligations during testing
+- Potential substantial consumer benefits that may outweigh identified risks from mitigated enforcement of regulations
+- An effective plan to monitor and minimize identified risks from testing
+- Scale, scope, and duration of testing appropriately limited based on risk assessments
+
+The agreement itself must specify applicable limits, safeguards, any mitigation granted, any required consumer disclosures, and reporting requirements for Office audits (§13-72-401).
+
+- Submission to OAIP regular audits while the agreement is in effect, with agreement reporting requirements to comply with those audits (the annual report due before November 30 is OAIP's duty to the Legislature, not a participant duty)
 
 ## What Does Not Count
 
 - Broad regulatory waivers not tied to a specified statute or use case
-- Agreements without scope limits, safeguards, or consumer disclosures
+- Agreements without scope limits, safeguards, or applicable required disclosures
 - Term exceeding thirty-six months in aggregate (§13-72-403)
 - Using or deploying AI technology that violates legal or regulatory requirements or the agreement terms (possible immediate removal and all applicable civil and criminal penalties)
 

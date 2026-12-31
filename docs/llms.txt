@@ -39,7 +39,7 @@ Weekly checks flag overdue records and temporal inconsistencies for human review
 - [Pay-To-Pay Fee Prohibited Without Express Authorization](https://publedge.org/primary/cfpb-pay-to-pay-fee-prohibited/): withdrawn; 1 legal instruments support this
 - [Unbundled Advice Fee Does Not Trigger CTA Registration](https://publedge.org/primary/cftc-unbundled-fee-not-cta-trigger/): operative; 1 legal instruments support this
 - [Mental Health Chatbot — No Third-Party Data Sharing](https://publedge.org/primary/chatbot-data-no-third-party-sharing/): operative; 1 legal instruments support this
-- [Mental Health Chatbot — File 15-Element Safety Policy](https://publedge.org/primary/chatbot-safety-policy-filing/): operative; 1 legal instruments support this
+- [Mental Health Chatbot — Safety Policy Filing for the Affirmative Defense](https://publedge.org/primary/chatbot-safety-policy-filing/): operative; 1 legal instruments support this
 - [Dentacor — §58-69-5 Enforcement Forborne](https://publedge.org/primary/dentacor-58-69-5-enforcement-forborne/): expired; 1 legal instruments support this
 - [Dentacor — Hygienist + AI Concurrence Diagnosis](https://publedge.org/primary/dentacor-hygienist-ai-concurrence-diagnosis/): expired; 1 legal instruments support this
 - [Dentacor — Informed Consent Disclosing Absence Of Dentist](https://publedge.org/primary/dentacor-informed-consent-no-dentist/): expired; 1 legal instruments support this

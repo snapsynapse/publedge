@@ -1,12 +1,12 @@
 ---
 "@type": "https://w3id.org/semanticarts/ns/ontology/gist/Requirement"
 id: chatbot-safety-policy-filing
-name: Mental Health Chatbot — File 15-Element Safety Policy
+name: Mental Health Chatbot — Safety Policy Filing for the Affirmative Defense
 group: requirement
 status: draft
 lifecycle_status: operative
 last_verified: 2026-04-21
-modified: 2026-09-23
+modified: 2026-12-30
 search_terms:
   - chatbot
   - mental health

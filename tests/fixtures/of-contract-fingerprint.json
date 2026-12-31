@@ -1220,15 +1220,15 @@
         "present": 5
       },
       "pub:source_review_state": {
-        "explicit_unknown": 4,
+        "explicit_unknown": 2,
         "missing": 0,
-        "populated": 1,
+        "populated": 3,
         "present": 5
       },
       "pub:source_review_unresolved": {
         "missing": 0,
-        "null": 4,
-        "populated": 1,
+        "null": 2,
+        "populated": 3,
         "present": 5
       },
       "sameAs": {
@@ -1334,15 +1334,15 @@
         "present": 15
       },
       "pub:source_review_state": {
-        "explicit_unknown": 2,
+        "explicit_unknown": 1,
         "missing": 0,
-        "populated": 13,
+        "populated": 14,
         "present": 15
       },
       "pub:source_review_unresolved": {
         "missing": 0,
-        "null": 2,
-        "populated": 13,
+        "null": 1,
+        "populated": 14,
         "present": 15
       },
       "resulting_instrument": {
@@ -1511,15 +1511,15 @@
         "present": 16
       },
       "pub:source_review_state": {
-        "explicit_unknown": 2,
+        "explicit_unknown": 1,
         "missing": 0,
-        "populated": 14,
+        "populated": 15,
         "present": 16
       },
       "pub:source_review_unresolved": {
         "missing": 0,
-        "null": 2,
-        "populated": 14,
+        "null": 1,
+        "populated": 15,
         "present": 16
       },
       "pub:status": {
@@ -2594,50 +2594,62 @@
       "source_review_conflicts": null
     },
     "https://publedge.org/authority/colorado-legislature.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
+      "evidence_type": "reviewed-source-reference",
       "projection_basis": "native-record-projection",
       "pub:evidence_inputs": [
         {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "c4678d0971c4c40061c5dbb4283730def7b8af4069154b5f9d13f84b4335c33d",
+          "admission_status": "reviewed-changes",
+          "canonical_sha256": "66e7c7200b6968eb33462fe5004be2a1cb3a8cdefdee78c0b2cb27f8f15e4efc",
           "canonical_unit": null,
           "kind": "authority",
-          "native_file_sha256": "47978720282f317a7e9e3bc8442e483b80b11b9e9c8da0afbbc162c5b7fcdd28",
+          "native_file_sha256": "7d6fb84a5cc7dfdb8533c8d5f228c9884ca4a66805f4fd55dace1439736a95de",
           "native_path": "data/examples/authorities/colorado-legislature.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
+          "retained_primary_sha256": [
+            "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e"
+          ],
+          "review_packet_sha256": "62ef9706ecee96a7c7136e4207124e5810a7ee49940229be5de846f2b7a3ab0c",
+          "unresolved": [
+            "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+          ],
+          "unresolved_review_state": "declared"
         }
       ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
+      "pub:source_review_state": "declared",
+      "pub:source_review_unresolved": [
+        "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+      ],
       "source": "https://leg.colorado.gov/",
       "source_review_conflicts": null
     },
     "https://publedge.org/authority/utah-legislature.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
+      "evidence_type": "reviewed-source-reference",
       "projection_basis": "native-record-projection",
       "pub:evidence_inputs": [
         {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "67c04516fbf4431565d927e42400eacdbc7f6317001392bc58423c889bb5600c",
+          "admission_status": "reviewed-changes",
+          "canonical_sha256": "1c8d540f073f7a8b800b0c11e29a9913b21e6c50b18cba50f980804210e5c322",
           "canonical_unit": null,
           "kind": "authority",
-          "native_file_sha256": "627652d3301589e33a0dc71818f096fc34679c08c65b671882c68e1698dff148",
+          "native_file_sha256": "ddfd7169b16d043a7e30f5d6dc9a808276e7dc60083e94be745a8758ecb51346",
           "native_path": "data/examples/authorities/utah-legislature.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
+          "retained_primary_sha256": [
+            "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
+          ],
+          "review_packet_sha256": "f96a6e38535eb1303002e7b458531316448cd8dba7d70cfde1a1f487f5c53d60",
+          "unresolved": [
+            "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+          ],
+          "unresolved_review_state": "declared"
         }
       ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
+      "pub:source_review_state": "declared",
+      "pub:source_review_unresolved": [
+        "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+      ],
       "source": "https://le.utah.gov/",
       "source_review_conflicts": null
     },
@@ -2649,26 +2661,29 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "b4f832e3ff71c473181e1b4a26290e94f39d6797586df36d5652a3e7187ef87c",
+          "canonical_sha256": "fc76636483ee66eff249bb8f2749fab6e571763d61f45d12ee6ed338bf0ad08c",
           "canonical_unit": null,
           "kind": "authority",
-          "native_file_sha256": "b3e817978af34a55f5b945f5585c74b6b248b82329a62722c3224e5276fd96c3",
+          "native_file_sha256": "9ec8237d38cbb5ff0277ec1641db5a773c462791976b38a83c3a3194b46b41f3",
           "native_path": "data/examples/authorities/utah-oaip.md",
           "retained_primary_sha256": [
+            "639f19ea3a4b559894f32da3142be916fbd98e3b9fe5791edb9a05d80a6d61ad",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13",
             "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "77dcf02fc531c72ea2a81df47ee4d3e6ee0736a1a4eab3c7579ef0d3fd89ada3",
+          "review_packet_sha256": "cc1cbc07a54ea9a0e10f846432abfb425da1e0505738392e499c73ccd129845d",
           "unresolved": [
-            "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported."
+            "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported.",
+            "Nolla Health also appears on the register outside this inventory. No JIA issuance established."
           ],
           "unresolved_review_state": "declared"
         }
       ],
       "pub:source_review_state": "declared",
       "pub:source_review_unresolved": [
-        "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported."
+        "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported.",
+        "Nolla Health also appears on the register outside this inventory. No JIA issuance established."
       ],
       "source": "https://commerce.utah.gov/ai/",
       "source_review_conflicts": null
@@ -2768,26 +2783,32 @@
       "source_review_conflicts": null
     },
     "https://publedge.org/determination/us-co-legislature-statute-2025-sb25b-004-issuance.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
+      "evidence_type": "reviewed-source-reference",
       "projection_basis": "native-record-projection",
       "pub:evidence_inputs": [
         {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "476f32b764611017efa8dd9d2ee1f82813adf3ad64c50163df30b87ab84530dd",
+          "admission_status": "reviewed-changes",
+          "canonical_sha256": "c551e1c9492e82fa53c29fc886d227d9c957d29af6c71607703637ea2519817d",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "2b88fd7dc1521bfbfd8f7f302955cfaaee379fe43074f0d5d90b865c39ad38cf",
+          "native_file_sha256": "d0e4f0f8a9ccfc792453f6bfa74b1fb31ae2845cc53a860dd3fc35a6bdc9b570",
           "native_path": "data/examples/instruments/us-co-legislature-statute-2025-sb25b-004.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
+          "retained_primary_sha256": [
+            "07e8f48f3d0bcd319c6cd9bc2e6778e22616cce365ac5681331a348929f23ff9"
+          ],
+          "review_packet_sha256": "c02512a023b0624adc270a844d15d4f84468febc90b1dae4c68f830fadf13e91",
+          "unresolved": [
+            "OCR joins deleted and inserted dates. No inference of actual enforcement."
+          ],
+          "unresolved_review_state": "declared"
         }
       ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
+      "pub:source_review_state": "declared",
+      "pub:source_review_unresolved": [
+        "OCR joins deleted and inserted dates. No inference of actual enforcement."
+      ],
       "source": "https://leg.colorado.gov/bills/sb25b-004",
       "source_citation": "Colorado SB 25B-004 (2025 First Extraordinary Session), Governor Signed August 28, 2025",
       "source_review_conflicts": null
@@ -2800,17 +2821,17 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "4bff05590ae6990d0f8215689e84c08c2d25a2c0f63b688671eeae13c7ed40b8",
+          "canonical_sha256": "785b5881e33147aeb640ae0a39bf1a80b1ab42c2d6a3749564c76a93f0d854d9",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "40a7ba2708b6eb5eea01dd63ad167b208cd1c7e2b3ead8ba9526c0dfb2412e53",
+          "native_file_sha256": "d9e0a2f7bbca2edc746a6427e2c347ee240fc3b30e7e1a54c34a98f8f259b5b2",
           "native_path": "data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md",
           "retained_primary_sha256": [
-            "84dc8b58ee8b467eb35f8f5c776c87df878103cb2176abb93dfcb9e805c55b2a",
+            "11c2254966186a8ad4820d6d09d1038ff40b57635e07bc665d6ecf64494bd04d",
             "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e",
-            "a5def6ed00750b6f2634ba15ae15a6e1c1160b7ef97cd4c3b3673223f2fa6206"
+            "a038875669da81eb9432f3b369b22bc14ee84eedc5fc4c2795967b7a7b9f7a0d"
           ],
-          "review_packet_sha256": "af4c09ad6924e91e44b9c9f97b28d6449e3804bc23e7e4556ea3d90fb7e33ca8",
+          "review_packet_sha256": "60705798d7744416d7e7c96a174dc5b6d8732e039df849075ec3c3b206509629",
           "unresolved": [
             "The exact introduction date is not accepted by this review. The native 2026-Q1 row remains unchanged; May1 is only a report/prompt lead in the reviewed holdings, not a retained primary history disposition.",
             "Whether or when predecessor SB24-205 duties became operative or ceased remains unresolved. Section5 qualified timing is not complete predecessor operative/enforcement history.",
@@ -2820,7 +2841,8 @@
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-            "Final rules/current docket, replacement effect history."
+            "Final rules/current docket, replacement effect history.",
+            "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
           ],
           "unresolved_review_state": "declared"
         }
@@ -2835,7 +2857,8 @@
         "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-        "Final rules/current docket, replacement effect history."
+        "Final rules/current docket, replacement effect history.",
+        "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
       ],
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
@@ -3071,21 +3094,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         }
@@ -3093,7 +3118,8 @@
       "pub:source_review_state": "declared",
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/elizachat/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
@@ -3107,24 +3133,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         }
@@ -3135,7 +3163,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
@@ -3368,26 +3397,32 @@
       "source_review_conflicts": null
     },
     "https://publedge.org/instrument/us-co-legislature-statute-2025-sb25b-004.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
+      "evidence_type": "reviewed-source-reference",
       "projection_basis": "native-record-projection",
       "pub:evidence_inputs": [
         {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "476f32b764611017efa8dd9d2ee1f82813adf3ad64c50163df30b87ab84530dd",
+          "admission_status": "reviewed-changes",
+          "canonical_sha256": "c551e1c9492e82fa53c29fc886d227d9c957d29af6c71607703637ea2519817d",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "2b88fd7dc1521bfbfd8f7f302955cfaaee379fe43074f0d5d90b865c39ad38cf",
+          "native_file_sha256": "d0e4f0f8a9ccfc792453f6bfa74b1fb31ae2845cc53a860dd3fc35a6bdc9b570",
           "native_path": "data/examples/instruments/us-co-legislature-statute-2025-sb25b-004.md",
-          "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
+          "retained_primary_sha256": [
+            "07e8f48f3d0bcd319c6cd9bc2e6778e22616cce365ac5681331a348929f23ff9"
+          ],
+          "review_packet_sha256": "c02512a023b0624adc270a844d15d4f84468febc90b1dae4c68f830fadf13e91",
+          "unresolved": [
+            "OCR joins deleted and inserted dates. No inference of actual enforcement."
+          ],
+          "unresolved_review_state": "declared"
         }
       ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
+      "pub:source_review_state": "declared",
+      "pub:source_review_unresolved": [
+        "OCR joins deleted and inserted dates. No inference of actual enforcement."
+      ],
       "source": "https://leg.colorado.gov/bills/sb25b-004",
       "source_citation": "Colorado SB 25B-004 (2025 First Extraordinary Session), Governor Signed August 28, 2025",
       "source_review_conflicts": null
@@ -3400,17 +3435,17 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "4bff05590ae6990d0f8215689e84c08c2d25a2c0f63b688671eeae13c7ed40b8",
+          "canonical_sha256": "785b5881e33147aeb640ae0a39bf1a80b1ab42c2d6a3749564c76a93f0d854d9",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "40a7ba2708b6eb5eea01dd63ad167b208cd1c7e2b3ead8ba9526c0dfb2412e53",
+          "native_file_sha256": "d9e0a2f7bbca2edc746a6427e2c347ee240fc3b30e7e1a54c34a98f8f259b5b2",
           "native_path": "data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md",
           "retained_primary_sha256": [
-            "84dc8b58ee8b467eb35f8f5c776c87df878103cb2176abb93dfcb9e805c55b2a",
+            "11c2254966186a8ad4820d6d09d1038ff40b57635e07bc665d6ecf64494bd04d",
             "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e",
-            "a5def6ed00750b6f2634ba15ae15a6e1c1160b7ef97cd4c3b3673223f2fa6206"
+            "a038875669da81eb9432f3b369b22bc14ee84eedc5fc4c2795967b7a7b9f7a0d"
           ],
-          "review_packet_sha256": "af4c09ad6924e91e44b9c9f97b28d6449e3804bc23e7e4556ea3d90fb7e33ca8",
+          "review_packet_sha256": "60705798d7744416d7e7c96a174dc5b6d8732e039df849075ec3c3b206509629",
           "unresolved": [
             "The exact introduction date is not accepted by this review. The native 2026-Q1 row remains unchanged; May1 is only a report/prompt lead in the reviewed holdings, not a retained primary history disposition.",
             "Whether or when predecessor SB24-205 duties became operative or ceased remains unresolved. Section5 qualified timing is not complete predecessor operative/enforcement history.",
@@ -3420,7 +3455,8 @@
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-            "Final rules/current docket, replacement effect history."
+            "Final rules/current docket, replacement effect history.",
+            "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
           ],
           "unresolved_review_state": "declared"
         }
@@ -3435,7 +3471,8 @@
         "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-        "Final rules/current docket, replacement effect history."
+        "Final rules/current docket, replacement effect history.",
+        "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
       ],
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
@@ -3705,21 +3742,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         }
@@ -3727,7 +3766,8 @@
       "pub:source_review_state": "declared",
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/elizachat/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
@@ -3741,24 +3781,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         }
@@ -3769,7 +3811,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
@@ -4027,24 +4070,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -4086,7 +4131,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
@@ -4101,24 +4147,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -4153,7 +4201,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
@@ -4168,24 +4217,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -4220,7 +4271,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
@@ -4235,24 +4287,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -4270,20 +4324,22 @@
         },
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "f63f3914963fe30710b9979d00cfbb4f0dae8127e68dcf5696f999a3b3d83403",
+          "canonical_sha256": "c2a6e26660de9ad4355a2675ba3719227ea77febce11dfd506eadab4d4e16b03",
           "canonical_unit": null,
           "kind": "obligation-definition",
-          "native_file_sha256": "ba08c0b9e0f6204bb36d4c8333815ae84796b3d62ad85d8349ea66332f9e6c50",
+          "native_file_sha256": "987bd5f5106e5d4bf10ad72cbea60c9185c447fb4dc38ca3ae5b543042ed4ee1",
           "native_path": "data/examples/obligations/rma-data-security-63a-19-102.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+            "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
           ],
-          "review_packet_sha256": "e9c32b1f9c5f169ba1dc1dafcd0e68829eeef80d1182852793a57217711bd47e",
+          "review_packet_sha256": "377ba1964dace6a51760d2bed4d2f2f470d4fbe593f1f267c4eb99c498653119",
           "unresolved": [
-            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+            "No determination of actual compliance or independent statutory coverage."
           ],
           "unresolved_review_state": "declared"
         }
@@ -4295,7 +4351,9 @@
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
         "Evidence that testing plan accepted and exact first operational date are outstanding.",
-        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+        "The register does not establish private notices, approvals or deployment.",
+        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+        "No determination of actual compliance or independent statutory coverage."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
@@ -4310,24 +4368,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -4371,6 +4431,7 @@
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
         "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment.",
         "No separate statutory deadline or permission to extend the filing period established here.",
         "Human verification remains due."
       ],
@@ -4387,24 +4448,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -4449,6 +4512,7 @@
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
         "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment.",
         "Survival and defense obligations are undetermined.",
         "Human verification remains due."
       ],
@@ -4465,24 +4529,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -4526,6 +4592,7 @@
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
         "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment.",
         "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
@@ -4541,24 +4608,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -4576,20 +4645,22 @@
         },
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "187cc94c842f430ff3eb4598282577ea9f592a86dd47f8c78112f3a1b4549fc5",
+          "canonical_sha256": "98767b47aff1ff767351abe2db5f8efc05bc13a7be543d10b6c2cec3be046082",
           "canonical_unit": null,
           "kind": "obligation-definition",
-          "native_file_sha256": "c8081587d37f0a37ef53fa6a7fc30500aa964e2055620d266bb58a94b58bdc19",
+          "native_file_sha256": "68679ec85c3f3d1d594570b4286783e6d38b56af9df3751e10ef9a2d52eae76c",
           "native_path": "data/examples/obligations/rma-no-advertising-reference.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+            "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
           ],
-          "review_packet_sha256": "6a047b5a5dcd9755c88f3aadd58b05d9ce555ef9d84d0d7d6306a9fd7d8ac5c5",
+          "review_packet_sha256": "92b826919ecc6b7d0e987604ebbaa46908bc6c38a5de73d3ca9a6ad0e0c3ba66",
           "unresolved": [
-            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+            "No determination of actual compliance or independent statutory coverage."
           ],
           "unresolved_review_state": "declared"
         }
@@ -4601,7 +4672,9 @@
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
         "Evidence that testing plan accepted and exact first operational date are outstanding.",
-        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+        "The register does not establish private notices, approvals or deployment.",
+        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+        "No determination of actual compliance or independent statutory coverage."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
@@ -5131,20 +5204,22 @@
         },
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "f63f3914963fe30710b9979d00cfbb4f0dae8127e68dcf5696f999a3b3d83403",
+          "canonical_sha256": "c2a6e26660de9ad4355a2675ba3719227ea77febce11dfd506eadab4d4e16b03",
           "canonical_unit": null,
           "kind": "obligation-definition",
-          "native_file_sha256": "ba08c0b9e0f6204bb36d4c8333815ae84796b3d62ad85d8349ea66332f9e6c50",
+          "native_file_sha256": "987bd5f5106e5d4bf10ad72cbea60c9185c447fb4dc38ca3ae5b543042ed4ee1",
           "native_path": "data/examples/obligations/rma-data-security-63a-19-102.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+            "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
           ],
-          "review_packet_sha256": "e9c32b1f9c5f169ba1dc1dafcd0e68829eeef80d1182852793a57217711bd47e",
+          "review_packet_sha256": "377ba1964dace6a51760d2bed4d2f2f470d4fbe593f1f267c4eb99c498653119",
           "unresolved": [
-            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+            "No determination of actual compliance or independent statutory coverage."
           ],
           "unresolved_review_state": "declared"
         }
@@ -5163,7 +5238,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "November1dated source observation: one robots and one canonical register200; selected Doctronic card equalsOct26,stillActive+initialOct24,2025-Oct24,2026term. No attributable extension/denial/termination/new-interval decision orqualifying link supplied by selected scope; actual present legal status remains unresolved and the existing temporal finding remains.",
         "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported.",
-        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+        "No determination of actual compliance or independent statutory coverage."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/doctronic/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
@@ -5501,20 +5577,22 @@
         },
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "187cc94c842f430ff3eb4598282577ea9f592a86dd47f8c78112f3a1b4549fc5",
+          "canonical_sha256": "98767b47aff1ff767351abe2db5f8efc05bc13a7be543d10b6c2cec3be046082",
           "canonical_unit": null,
           "kind": "obligation-definition",
-          "native_file_sha256": "c8081587d37f0a37ef53fa6a7fc30500aa964e2055620d266bb58a94b58bdc19",
+          "native_file_sha256": "68679ec85c3f3d1d594570b4286783e6d38b56af9df3751e10ef9a2d52eae76c",
           "native_path": "data/examples/obligations/rma-no-advertising-reference.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+            "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
           ],
-          "review_packet_sha256": "6a047b5a5dcd9755c88f3aadd58b05d9ce555ef9d84d0d7d6306a9fd7d8ac5c5",
+          "review_packet_sha256": "92b826919ecc6b7d0e987604ebbaa46908bc6c38a5de73d3ca9a6ad0e0c3ba66",
           "unresolved": [
-            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+            "No determination of actual compliance or independent statutory coverage."
           ],
           "unresolved_review_state": "declared"
         }
@@ -5533,7 +5611,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "November1dated source observation: one robots and one canonical register200; selected Doctronic card equalsOct26,stillActive+initialOct24,2025-Oct24,2026term. No attributable extension/denial/termination/new-interval decision orqualifying link supplied by selected scope; actual present legal status remains unresolved and the existing temporal finding remains.",
         "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported.",
-        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+        "No determination of actual compliance or independent statutory coverage."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/doctronic/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
@@ -5638,21 +5717,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -5690,6 +5771,7 @@
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
         "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment.",
         "Actual approvals and implementation are outside the scope of these clauses.",
         "Human verification remains due."
       ],
@@ -5706,21 +5788,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -5758,6 +5842,7 @@
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
         "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment.",
         "The later statutory succession of Utah Code 13-2-12(4) was not verified in this review.",
         "This agent review does not renew last_verified or authenticate human review."
       ],
@@ -5774,21 +5859,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -5806,20 +5893,22 @@
         },
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "f63f3914963fe30710b9979d00cfbb4f0dae8127e68dcf5696f999a3b3d83403",
+          "canonical_sha256": "c2a6e26660de9ad4355a2675ba3719227ea77febce11dfd506eadab4d4e16b03",
           "canonical_unit": null,
           "kind": "obligation-definition",
-          "native_file_sha256": "ba08c0b9e0f6204bb36d4c8333815ae84796b3d62ad85d8349ea66332f9e6c50",
+          "native_file_sha256": "987bd5f5106e5d4bf10ad72cbea60c9185c447fb4dc38ca3ae5b543042ed4ee1",
           "native_path": "data/examples/obligations/rma-data-security-63a-19-102.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+            "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
           ],
-          "review_packet_sha256": "e9c32b1f9c5f169ba1dc1dafcd0e68829eeef80d1182852793a57217711bd47e",
+          "review_packet_sha256": "377ba1964dace6a51760d2bed4d2f2f470d4fbe593f1f267c4eb99c498653119",
           "unresolved": [
-            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+            "No determination of actual compliance or independent statutory coverage."
           ],
           "unresolved_review_state": "declared"
         }
@@ -5828,7 +5917,9 @@
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
         "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
-        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+        "The register does not establish private notices, approvals or deployment.",
+        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+        "No determination of actual compliance or independent statutory coverage."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/elizachat/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
@@ -5843,21 +5934,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -5898,6 +5991,7 @@
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
         "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment.",
         "No separate statutory deadline or permission to extend the filing period established here.",
         "Human verification remains due."
       ],
@@ -5914,21 +6008,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -5970,6 +6066,7 @@
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
         "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment.",
         "Survival and defense obligations are undetermined.",
         "Human verification remains due."
       ],
@@ -5986,21 +6083,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -6038,6 +6137,7 @@
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
         "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment.",
         "No inference about other pilots or the treatment of particular incidents.",
         "Human verification remains due."
       ],
@@ -6054,21 +6154,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -6109,6 +6211,7 @@
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
         "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment.",
         "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/elizachat/",
@@ -6124,21 +6227,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -6156,20 +6261,22 @@
         },
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "187cc94c842f430ff3eb4598282577ea9f592a86dd47f8c78112f3a1b4549fc5",
+          "canonical_sha256": "98767b47aff1ff767351abe2db5f8efc05bc13a7be543d10b6c2cec3be046082",
           "canonical_unit": null,
           "kind": "obligation-definition",
-          "native_file_sha256": "c8081587d37f0a37ef53fa6a7fc30500aa964e2055620d266bb58a94b58bdc19",
+          "native_file_sha256": "68679ec85c3f3d1d594570b4286783e6d38b56af9df3751e10ef9a2d52eae76c",
           "native_path": "data/examples/obligations/rma-no-advertising-reference.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+            "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
           ],
-          "review_packet_sha256": "6a047b5a5dcd9755c88f3aadd58b05d9ce555ef9d84d0d7d6306a9fd7d8ac5c5",
+          "review_packet_sha256": "92b826919ecc6b7d0e987604ebbaa46908bc6c38a5de73d3ca9a6ad0e0c3ba66",
           "unresolved": [
-            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+            "No determination of actual compliance or independent statutory coverage."
           ],
           "unresolved_review_state": "declared"
         }
@@ -6178,7 +6285,9 @@
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
         "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
-        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+        "The register does not establish private notices, approvals or deployment.",
+        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+        "No determination of actual compliance or independent statutory coverage."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/elizachat/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
@@ -6229,19 +6338,20 @@
         },
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "a4eac297e847e63529871f2ec65fde7962d099c29b9c145f5d3f5494197b5a45",
+          "canonical_sha256": "19746d8c1b5317e4381b4c464e3de6b2786a5160332d2a66b44e20db3107cbf9",
           "canonical_unit": null,
           "kind": "obligation-definition",
-          "native_file_sha256": "aa924e1c63baed1db9902a427d2b39fa739116ea870079529c9f472f17cc30f4",
+          "native_file_sha256": "330e23aa3812bdf2b3fd38e8687b1ef5854a5e7c9fe0d69abbf34d3825774f96",
           "native_path": "data/examples/obligations/learning-lab-agreement-participation.md",
           "retained_primary_sha256": [
             "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211",
             "ff63235de104d04eae4fbf0359e4473800f24e45a94a69e3c4c8cd38608f60b0"
           ],
-          "review_packet_sha256": "f3f263cbc87e0120a0757b01c9fc11e03e61e09eaf3f7306a40cc7e61726491c",
+          "review_packet_sha256": "af1a023f1d437f0de54b6be469dbbda5d0e638337948e44226bdb90dd3ca9c7b",
           "unresolved": [
             "Prongs (a), (d) and (e) in What Counts remain paraphrases and were not re-worded; \"limited to the statute, use case, and deployment period\" is not statutory wording for prong (e) (scale, scope, and duration of testing limited based on risk assessments).",
-            "This agent review does not renew last_verified or authenticate human currentness review."
+            "This agent review does not renew last_verified or authenticate human currentness review.",
+            "Eligibility alone confers no admission or waiver."
           ],
           "unresolved_review_state": "declared"
         }
@@ -6254,7 +6364,8 @@
         "The commerce.utah.gov/ai/learning-lab/ link (404 on 2026-09-24 per ops/evidence/utah-overdue-dispositions-2026-09-23.json url_checks) was replaced with the retrieved OAIP home page; a dedicated current Learning Lab page needs human confirmation.",
         "amends (us-ut-legislature-statute-2024-sb149) is unchanged; HB 320 amends and renumbers sections SB 149 enacted, so the source does not contradict it.",
         "Prongs (a), (d) and (e) in What Counts remain paraphrases and were not re-worded; \"limited to the statute, use case, and deployment period\" is not statutory wording for prong (e) (scale, scope, and duration of testing limited based on risk assessments).",
-        "This agent review does not renew last_verified or authenticate human currentness review."
+        "This agent review does not renew last_verified or authenticate human currentness review.",
+        "Eligibility alone confers no admission or waiver."
       ],
       "source": "https://le.utah.gov/~2026/bills/static/HB0320.html",
       "source_citation": "Utah HB 320 (2026 General Session)",
@@ -6425,18 +6536,19 @@
         },
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "ba1facfe4b4274c2be9551a415246ce1ce26893555011114157835277c98fcb9",
+          "canonical_sha256": "fed2abc17f913338c11559db1b75b8a71420958d89a5ce893f3d144b8f5e441f",
           "canonical_unit": null,
           "kind": "obligation-definition",
-          "native_file_sha256": "926ce7f92c39b4613ccaea98594d2a43f06982309402d41d5b1a4571842a3066",
+          "native_file_sha256": "df87644e2dd9b5e438aba4c03bae32d77a8b3c700381c03914c37ee17e13a5ae",
           "native_path": "data/examples/obligations/chatbot-safety-policy-filing.md",
           "retained_primary_sha256": [
             "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
           ],
-          "review_packet_sha256": "16858b62701ee470ac7ee01bf9a0ff90f302fca04242dacd946f2ba09ee4ec18",
+          "review_packet_sha256": "36d730b39149e5b1a8877ba9145ff381c131778f8d0c1628f694c255dd8dfe2d",
           "unresolved": [
             "The record name (\"File 15-Element Safety Policy\"), group (requirement) and @type Requirement still frame the item as a requirement; the statute makes the policy a condition of an affirmative defense. These schema-level fields were left for a human decision.",
-            "This agent review does not renew last_verified or authenticate human currentness review."
+            "This agent review does not renew last_verified or authenticate human currentness review.",
+            "Requirement classification applies only within the defense."
           ],
           "unresolved_review_state": "declared"
         }
@@ -6456,7 +6568,8 @@
         "SB226 current-codification locator/identity gap remains outside this HB452-only tranche; no new acceptance of its unchanged general-disclosure clauses.",
         "Prior unresolved strings are retained verbatim as dated historical review evidence. This packet addresses only selected Chapter77 and Division13-2-102 locator coverage; it does not establish the full renumbering history, current division rules, complete incorporated-definition or later-amendment coverage, bill status/votes, annual reports, criminal/principal/foreseeability/third-party assertions, or human legal acceptance.",
         "The record name (\"File 15-Element Safety Policy\"), group (requirement) and @type Requirement still frame the item as a requirement; the statute makes the policy a condition of an affirmative defense. These schema-level fields were left for a human decision.",
-        "This agent review does not renew last_verified or authenticate human currentness review."
+        "This agent review does not renew last_verified or authenticate human currentness review.",
+        "Requirement classification applies only within the defense."
       ],
       "source": "https://le.utah.gov/~2025/bills/static/HB0452.html",
       "source_citation": "Utah HB 452 (2025 General Session)",
@@ -6777,20 +6890,22 @@
         },
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "f63f3914963fe30710b9979d00cfbb4f0dae8127e68dcf5696f999a3b3d83403",
+          "canonical_sha256": "c2a6e26660de9ad4355a2675ba3719227ea77febce11dfd506eadab4d4e16b03",
           "canonical_unit": null,
           "kind": "obligation-definition",
-          "native_file_sha256": "ba08c0b9e0f6204bb36d4c8333815ae84796b3d62ad85d8349ea66332f9e6c50",
+          "native_file_sha256": "987bd5f5106e5d4bf10ad72cbea60c9185c447fb4dc38ca3ae5b543042ed4ee1",
           "native_path": "data/examples/obligations/rma-data-security-63a-19-102.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+            "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
           ],
-          "review_packet_sha256": "e9c32b1f9c5f169ba1dc1dafcd0e68829eeef80d1182852793a57217711bd47e",
+          "review_packet_sha256": "377ba1964dace6a51760d2bed4d2f2f470d4fbe593f1f267c4eb99c498653119",
           "unresolved": [
-            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+            "No determination of actual compliance or independent statutory coverage."
           ],
           "unresolved_review_state": "declared"
         }
@@ -6802,7 +6917,8 @@
         "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained.",
         "The December register supersedes the earlier not-started observation. The written commencement notice was not reviewed.",
         "No written commencement date or status finding.",
-        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+        "No determination of actual compliance or independent statutory coverage."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
@@ -7099,20 +7215,22 @@
         },
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "187cc94c842f430ff3eb4598282577ea9f592a86dd47f8c78112f3a1b4549fc5",
+          "canonical_sha256": "98767b47aff1ff767351abe2db5f8efc05bc13a7be543d10b6c2cec3be046082",
           "canonical_unit": null,
           "kind": "obligation-definition",
-          "native_file_sha256": "c8081587d37f0a37ef53fa6a7fc30500aa964e2055620d266bb58a94b58bdc19",
+          "native_file_sha256": "68679ec85c3f3d1d594570b4286783e6d38b56af9df3751e10ef9a2d52eae76c",
           "native_path": "data/examples/obligations/rma-no-advertising-reference.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+            "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+            "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
           ],
-          "review_packet_sha256": "6a047b5a5dcd9755c88f3aadd58b05d9ce555ef9d84d0d7d6306a9fd7d8ac5c5",
+          "review_packet_sha256": "92b826919ecc6b7d0e987604ebbaa46908bc6c38a5de73d3ca9a6ad0e0c3ba66",
           "unresolved": [
-            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+            "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+            "No determination of actual compliance or independent statutory coverage."
           ],
           "unresolved_review_state": "declared"
         }
@@ -7124,7 +7242,8 @@
         "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained.",
         "The December register supersedes the earlier not-started observation. The written commencement notice was not reviewed.",
         "No written commencement date or status finding.",
-        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+        "No determination of actual compliance or independent statutory coverage."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
@@ -7368,19 +7487,20 @@
         },
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "a4eac297e847e63529871f2ec65fde7962d099c29b9c145f5d3f5494197b5a45",
+          "canonical_sha256": "19746d8c1b5317e4381b4c464e3de6b2786a5160332d2a66b44e20db3107cbf9",
           "canonical_unit": null,
           "kind": "obligation-definition",
-          "native_file_sha256": "aa924e1c63baed1db9902a427d2b39fa739116ea870079529c9f472f17cc30f4",
+          "native_file_sha256": "330e23aa3812bdf2b3fd38e8687b1ef5854a5e7c9fe0d69abbf34d3825774f96",
           "native_path": "data/examples/obligations/learning-lab-agreement-participation.md",
           "retained_primary_sha256": [
             "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211",
             "ff63235de104d04eae4fbf0359e4473800f24e45a94a69e3c4c8cd38608f60b0"
           ],
-          "review_packet_sha256": "f3f263cbc87e0120a0757b01c9fc11e03e61e09eaf3f7306a40cc7e61726491c",
+          "review_packet_sha256": "af1a023f1d437f0de54b6be469dbbda5d0e638337948e44226bdb90dd3ca9c7b",
           "unresolved": [
             "Prongs (a), (d) and (e) in What Counts remain paraphrases and were not re-worded; \"limited to the statute, use case, and deployment period\" is not statutory wording for prong (e) (scale, scope, and duration of testing limited based on risk assessments).",
-            "This agent review does not renew last_verified or authenticate human currentness review."
+            "This agent review does not renew last_verified or authenticate human currentness review.",
+            "Eligibility alone confers no admission or waiver."
           ],
           "unresolved_review_state": "declared"
         }
@@ -7400,7 +7520,8 @@
         "SB226 current-codification locator/identity gap remains outside this HB452-only tranche; no new acceptance of its unchanged general-disclosure clauses.",
         "Prior unresolved strings are retained verbatim as dated historical review evidence. This packet addresses only selected Chapter77 and Division13-2-102 locator coverage; it does not establish the full renumbering history, current division rules, complete incorporated-definition or later-amendment coverage, bill status/votes, annual reports, criminal/principal/foreseeability/third-party assertions, or human legal acceptance.",
         "Prongs (a), (d) and (e) in What Counts remain paraphrases and were not re-worded; \"limited to the statute, use case, and deployment period\" is not statutory wording for prong (e) (scale, scope, and duration of testing limited based on risk assessments).",
-        "This agent review does not renew last_verified or authenticate human currentness review."
+        "This agent review does not renew last_verified or authenticate human currentness review.",
+        "Eligibility alone confers no admission or waiver."
       ],
       "source": "https://le.utah.gov/~2024/bills/static/SB0149.html",
       "source_citation": "Utah SB 149 (2024 General Session), Governor Signed March 13, 2024",
@@ -7953,17 +8074,17 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "4bff05590ae6990d0f8215689e84c08c2d25a2c0f63b688671eeae13c7ed40b8",
+          "canonical_sha256": "785b5881e33147aeb640ae0a39bf1a80b1ab42c2d6a3749564c76a93f0d854d9",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "40a7ba2708b6eb5eea01dd63ad167b208cd1c7e2b3ead8ba9526c0dfb2412e53",
+          "native_file_sha256": "d9e0a2f7bbca2edc746a6427e2c347ee240fc3b30e7e1a54c34a98f8f259b5b2",
           "native_path": "data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md",
           "retained_primary_sha256": [
-            "84dc8b58ee8b467eb35f8f5c776c87df878103cb2176abb93dfcb9e805c55b2a",
+            "11c2254966186a8ad4820d6d09d1038ff40b57635e07bc665d6ecf64494bd04d",
             "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e",
-            "a5def6ed00750b6f2634ba15ae15a6e1c1160b7ef97cd4c3b3673223f2fa6206"
+            "a038875669da81eb9432f3b369b22bc14ee84eedc5fc4c2795967b7a7b9f7a0d"
           ],
-          "review_packet_sha256": "af4c09ad6924e91e44b9c9f97b28d6449e3804bc23e7e4556ea3d90fb7e33ca8",
+          "review_packet_sha256": "60705798d7744416d7e7c96a174dc5b6d8732e039df849075ec3c3b206509629",
           "unresolved": [
             "The exact introduction date is not accepted by this review. The native 2026-Q1 row remains unchanged; May1 is only a report/prompt lead in the reviewed holdings, not a retained primary history disposition.",
             "Whether or when predecessor SB24-205 duties became operative or ceased remains unresolved. Section5 qualified timing is not complete predecessor operative/enforcement history.",
@@ -7973,7 +8094,8 @@
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-            "Final rules/current docket, replacement effect history."
+            "Final rules/current docket, replacement effect history.",
+            "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
           ],
           "unresolved_review_state": "declared"
         },
@@ -8014,7 +8136,8 @@
         "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-        "Final rules/current docket, replacement effect history."
+        "Final rules/current docket, replacement effect history.",
+        "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
       ],
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
@@ -8029,17 +8152,17 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "4bff05590ae6990d0f8215689e84c08c2d25a2c0f63b688671eeae13c7ed40b8",
+          "canonical_sha256": "785b5881e33147aeb640ae0a39bf1a80b1ab42c2d6a3749564c76a93f0d854d9",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "40a7ba2708b6eb5eea01dd63ad167b208cd1c7e2b3ead8ba9526c0dfb2412e53",
+          "native_file_sha256": "d9e0a2f7bbca2edc746a6427e2c347ee240fc3b30e7e1a54c34a98f8f259b5b2",
           "native_path": "data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md",
           "retained_primary_sha256": [
-            "84dc8b58ee8b467eb35f8f5c776c87df878103cb2176abb93dfcb9e805c55b2a",
+            "11c2254966186a8ad4820d6d09d1038ff40b57635e07bc665d6ecf64494bd04d",
             "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e",
-            "a5def6ed00750b6f2634ba15ae15a6e1c1160b7ef97cd4c3b3673223f2fa6206"
+            "a038875669da81eb9432f3b369b22bc14ee84eedc5fc4c2795967b7a7b9f7a0d"
           ],
-          "review_packet_sha256": "af4c09ad6924e91e44b9c9f97b28d6449e3804bc23e7e4556ea3d90fb7e33ca8",
+          "review_packet_sha256": "60705798d7744416d7e7c96a174dc5b6d8732e039df849075ec3c3b206509629",
           "unresolved": [
             "The exact introduction date is not accepted by this review. The native 2026-Q1 row remains unchanged; May1 is only a report/prompt lead in the reviewed holdings, not a retained primary history disposition.",
             "Whether or when predecessor SB24-205 duties became operative or ceased remains unresolved. Section5 qualified timing is not complete predecessor operative/enforcement history.",
@@ -8049,7 +8172,8 @@
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-            "Final rules/current docket, replacement effect history."
+            "Final rules/current docket, replacement effect history.",
+            "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
           ],
           "unresolved_review_state": "declared"
         },
@@ -8090,7 +8214,8 @@
         "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-        "Final rules/current docket, replacement effect history."
+        "Final rules/current docket, replacement effect history.",
+        "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
       ],
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
@@ -8105,17 +8230,17 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "4bff05590ae6990d0f8215689e84c08c2d25a2c0f63b688671eeae13c7ed40b8",
+          "canonical_sha256": "785b5881e33147aeb640ae0a39bf1a80b1ab42c2d6a3749564c76a93f0d854d9",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "40a7ba2708b6eb5eea01dd63ad167b208cd1c7e2b3ead8ba9526c0dfb2412e53",
+          "native_file_sha256": "d9e0a2f7bbca2edc746a6427e2c347ee240fc3b30e7e1a54c34a98f8f259b5b2",
           "native_path": "data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md",
           "retained_primary_sha256": [
-            "84dc8b58ee8b467eb35f8f5c776c87df878103cb2176abb93dfcb9e805c55b2a",
+            "11c2254966186a8ad4820d6d09d1038ff40b57635e07bc665d6ecf64494bd04d",
             "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e",
-            "a5def6ed00750b6f2634ba15ae15a6e1c1160b7ef97cd4c3b3673223f2fa6206"
+            "a038875669da81eb9432f3b369b22bc14ee84eedc5fc4c2795967b7a7b9f7a0d"
           ],
-          "review_packet_sha256": "af4c09ad6924e91e44b9c9f97b28d6449e3804bc23e7e4556ea3d90fb7e33ca8",
+          "review_packet_sha256": "60705798d7744416d7e7c96a174dc5b6d8732e039df849075ec3c3b206509629",
           "unresolved": [
             "The exact introduction date is not accepted by this review. The native 2026-Q1 row remains unchanged; May1 is only a report/prompt lead in the reviewed holdings, not a retained primary history disposition.",
             "Whether or when predecessor SB24-205 duties became operative or ceased remains unresolved. Section5 qualified timing is not complete predecessor operative/enforcement history.",
@@ -8125,7 +8250,8 @@
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-            "Final rules/current docket, replacement effect history."
+            "Final rules/current docket, replacement effect history.",
+            "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
           ],
           "unresolved_review_state": "declared"
         },
@@ -8166,7 +8292,8 @@
         "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-        "Final rules/current docket, replacement effect history."
+        "Final rules/current docket, replacement effect history.",
+        "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
       ],
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
@@ -8181,17 +8308,17 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "4bff05590ae6990d0f8215689e84c08c2d25a2c0f63b688671eeae13c7ed40b8",
+          "canonical_sha256": "785b5881e33147aeb640ae0a39bf1a80b1ab42c2d6a3749564c76a93f0d854d9",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "40a7ba2708b6eb5eea01dd63ad167b208cd1c7e2b3ead8ba9526c0dfb2412e53",
+          "native_file_sha256": "d9e0a2f7bbca2edc746a6427e2c347ee240fc3b30e7e1a54c34a98f8f259b5b2",
           "native_path": "data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md",
           "retained_primary_sha256": [
-            "84dc8b58ee8b467eb35f8f5c776c87df878103cb2176abb93dfcb9e805c55b2a",
+            "11c2254966186a8ad4820d6d09d1038ff40b57635e07bc665d6ecf64494bd04d",
             "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e",
-            "a5def6ed00750b6f2634ba15ae15a6e1c1160b7ef97cd4c3b3673223f2fa6206"
+            "a038875669da81eb9432f3b369b22bc14ee84eedc5fc4c2795967b7a7b9f7a0d"
           ],
-          "review_packet_sha256": "af4c09ad6924e91e44b9c9f97b28d6449e3804bc23e7e4556ea3d90fb7e33ca8",
+          "review_packet_sha256": "60705798d7744416d7e7c96a174dc5b6d8732e039df849075ec3c3b206509629",
           "unresolved": [
             "The exact introduction date is not accepted by this review. The native 2026-Q1 row remains unchanged; May1 is only a report/prompt lead in the reviewed holdings, not a retained primary history disposition.",
             "Whether or when predecessor SB24-205 duties became operative or ceased remains unresolved. Section5 qualified timing is not complete predecessor operative/enforcement history.",
@@ -8201,7 +8328,8 @@
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-            "Final rules/current docket, replacement effect history."
+            "Final rules/current docket, replacement effect history.",
+            "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
           ],
           "unresolved_review_state": "declared"
         },
@@ -8242,7 +8370,8 @@
         "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-        "Final rules/current docket, replacement effect history."
+        "Final rules/current docket, replacement effect history.",
+        "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
       ],
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
@@ -8257,17 +8386,17 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "4bff05590ae6990d0f8215689e84c08c2d25a2c0f63b688671eeae13c7ed40b8",
+          "canonical_sha256": "785b5881e33147aeb640ae0a39bf1a80b1ab42c2d6a3749564c76a93f0d854d9",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "40a7ba2708b6eb5eea01dd63ad167b208cd1c7e2b3ead8ba9526c0dfb2412e53",
+          "native_file_sha256": "d9e0a2f7bbca2edc746a6427e2c347ee240fc3b30e7e1a54c34a98f8f259b5b2",
           "native_path": "data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md",
           "retained_primary_sha256": [
-            "84dc8b58ee8b467eb35f8f5c776c87df878103cb2176abb93dfcb9e805c55b2a",
+            "11c2254966186a8ad4820d6d09d1038ff40b57635e07bc665d6ecf64494bd04d",
             "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e",
-            "a5def6ed00750b6f2634ba15ae15a6e1c1160b7ef97cd4c3b3673223f2fa6206"
+            "a038875669da81eb9432f3b369b22bc14ee84eedc5fc4c2795967b7a7b9f7a0d"
           ],
-          "review_packet_sha256": "af4c09ad6924e91e44b9c9f97b28d6449e3804bc23e7e4556ea3d90fb7e33ca8",
+          "review_packet_sha256": "60705798d7744416d7e7c96a174dc5b6d8732e039df849075ec3c3b206509629",
           "unresolved": [
             "The exact introduction date is not accepted by this review. The native 2026-Q1 row remains unchanged; May1 is only a report/prompt lead in the reviewed holdings, not a retained primary history disposition.",
             "Whether or when predecessor SB24-205 duties became operative or ceased remains unresolved. Section5 qualified timing is not complete predecessor operative/enforcement history.",
@@ -8277,7 +8406,8 @@
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-            "Final rules/current docket, replacement effect history."
+            "Final rules/current docket, replacement effect history.",
+            "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
           ],
           "unresolved_review_state": "declared"
         },
@@ -8318,7 +8448,8 @@
         "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-        "Final rules/current docket, replacement effect history."
+        "Final rules/current docket, replacement effect history.",
+        "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
       ],
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
@@ -8333,17 +8464,17 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "4bff05590ae6990d0f8215689e84c08c2d25a2c0f63b688671eeae13c7ed40b8",
+          "canonical_sha256": "785b5881e33147aeb640ae0a39bf1a80b1ab42c2d6a3749564c76a93f0d854d9",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "40a7ba2708b6eb5eea01dd63ad167b208cd1c7e2b3ead8ba9526c0dfb2412e53",
+          "native_file_sha256": "d9e0a2f7bbca2edc746a6427e2c347ee240fc3b30e7e1a54c34a98f8f259b5b2",
           "native_path": "data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md",
           "retained_primary_sha256": [
-            "84dc8b58ee8b467eb35f8f5c776c87df878103cb2176abb93dfcb9e805c55b2a",
+            "11c2254966186a8ad4820d6d09d1038ff40b57635e07bc665d6ecf64494bd04d",
             "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e",
-            "a5def6ed00750b6f2634ba15ae15a6e1c1160b7ef97cd4c3b3673223f2fa6206"
+            "a038875669da81eb9432f3b369b22bc14ee84eedc5fc4c2795967b7a7b9f7a0d"
           ],
-          "review_packet_sha256": "af4c09ad6924e91e44b9c9f97b28d6449e3804bc23e7e4556ea3d90fb7e33ca8",
+          "review_packet_sha256": "60705798d7744416d7e7c96a174dc5b6d8732e039df849075ec3c3b206509629",
           "unresolved": [
             "The exact introduction date is not accepted by this review. The native 2026-Q1 row remains unchanged; May1 is only a report/prompt lead in the reviewed holdings, not a retained primary history disposition.",
             "Whether or when predecessor SB24-205 duties became operative or ceased remains unresolved. Section5 qualified timing is not complete predecessor operative/enforcement history.",
@@ -8353,7 +8484,8 @@
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-            "Final rules/current docket, replacement effect history."
+            "Final rules/current docket, replacement effect history.",
+            "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
           ],
           "unresolved_review_state": "declared"
         },
@@ -8394,7 +8526,8 @@
         "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-        "Final rules/current docket, replacement effect history."
+        "Final rules/current docket, replacement effect history.",
+        "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
       ],
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
@@ -8571,21 +8704,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         }
@@ -8593,7 +8728,8 @@
       "pub:source_review_state": "declared",
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/elizachat/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
@@ -8607,21 +8743,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         }
@@ -8629,7 +8767,8 @@
       "pub:source_review_state": "declared",
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/elizachat/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
@@ -8643,21 +8782,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         }
@@ -8665,7 +8806,8 @@
       "pub:source_review_state": "declared",
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/elizachat/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
@@ -8679,24 +8821,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         }
@@ -8707,7 +8851,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
@@ -8721,24 +8866,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         }
@@ -8749,7 +8896,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
@@ -8763,24 +8911,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         }
@@ -8791,7 +8941,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
@@ -9325,24 +9476,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+          "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+          "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
           "retained_primary_sha256": [
             "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
             "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
             "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+            "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+          "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
           "unresolved": [
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
             "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-            "Evidence that testing plan accepted and exact first operational date are outstanding."
+            "Evidence that testing plan accepted and exact first operational date are outstanding.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -9365,7 +9518,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief/authorized-ai-pilots/dentacor/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
@@ -9502,21 +9656,23 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+          "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+          "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
           "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
           "retained_primary_sha256": [
             "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
             "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
             "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+            "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+            "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
           ],
-          "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+          "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
           "unresolved": [
             "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+            "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+            "The register does not establish private notices, approvals or deployment."
           ],
           "unresolved_review_state": "declared"
         },
@@ -9536,7 +9692,8 @@
       "pub:source_review_state": "known-and-unknown",
       "pub:source_review_unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment."
       ],
       "source": "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/elizachat/",
       "source_citation": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
@@ -9960,17 +10117,17 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "4bff05590ae6990d0f8215689e84c08c2d25a2c0f63b688671eeae13c7ed40b8",
+          "canonical_sha256": "785b5881e33147aeb640ae0a39bf1a80b1ab42c2d6a3749564c76a93f0d854d9",
           "canonical_unit": null,
           "kind": "instrument",
-          "native_file_sha256": "40a7ba2708b6eb5eea01dd63ad167b208cd1c7e2b3ead8ba9526c0dfb2412e53",
+          "native_file_sha256": "d9e0a2f7bbca2edc746a6427e2c347ee240fc3b30e7e1a54c34a98f8f259b5b2",
           "native_path": "data/examples/instruments/us-co-legislature-statute-2026-sb26-189.md",
           "retained_primary_sha256": [
-            "84dc8b58ee8b467eb35f8f5c776c87df878103cb2176abb93dfcb9e805c55b2a",
+            "11c2254966186a8ad4820d6d09d1038ff40b57635e07bc665d6ecf64494bd04d",
             "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e",
-            "a5def6ed00750b6f2634ba15ae15a6e1c1160b7ef97cd4c3b3673223f2fa6206"
+            "a038875669da81eb9432f3b369b22bc14ee84eedc5fc4c2795967b7a7b9f7a0d"
           ],
-          "review_packet_sha256": "af4c09ad6924e91e44b9c9f97b28d6449e3804bc23e7e4556ea3d90fb7e33ca8",
+          "review_packet_sha256": "60705798d7744416d7e7c96a174dc5b6d8732e039df849075ec3c3b206509629",
           "unresolved": [
             "The exact introduction date is not accepted by this review. The native 2026-Q1 row remains unchanged; May1 is only a report/prompt lead in the reviewed holdings, not a retained primary history disposition.",
             "Whether or when predecessor SB24-205 duties became operative or ceased remains unresolved. Section5 qualified timing is not complete predecessor operative/enforcement history.",
@@ -9980,7 +10137,8 @@
             "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
             "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
             "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-            "Final rules/current docket, replacement effect history."
+            "Final rules/current docket, replacement effect history.",
+            "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
           ],
           "unresolved_review_state": "declared"
         },
@@ -10007,7 +10165,8 @@
         "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "The predecessor receipt's statement that the2026-Q1row remained unchanged describes its earlier two-prose-unit scope. This successor changes only that row toUnconfirmed; it does not accept May1,prove another introduction date,close failed access orchange any other timeline/legal date.",
-        "Final rules/current docket, replacement effect history."
+        "Final rules/current docket, replacement effect history.",
+        "Rule 1.1 identifies SB26-189 despite inconsistent docket bill metadata. No conclusion on predecessor litigation."
       ],
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",

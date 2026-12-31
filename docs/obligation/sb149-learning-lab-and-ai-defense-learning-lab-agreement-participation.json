@@ -75,7 +75,8 @@
     "SB226 current-codification locator/identity gap remains outside this HB452-only tranche; no new acceptance of its unchanged general-disclosure clauses.",
     "Prior unresolved strings are retained verbatim as dated historical review evidence. This packet addresses only selected Chapter77 and Division13-2-102 locator coverage; it does not establish the full renumbering history, current division rules, complete incorporated-definition or later-amendment coverage, bill status/votes, annual reports, criminal/principal/foreseeability/third-party assertions, or human legal acceptance.",
     "Prongs (a), (d) and (e) in What Counts remain paraphrases and were not re-worded; \"limited to the statute, use case, and deployment period\" is not statutory wording for prong (e) (scale, scope, and duration of testing limited based on risk assessments).",
-    "This agent review does not renew last_verified or authenticate human currentness review."
+    "This agent review does not renew last_verified or authenticate human currentness review.",
+    "Eligibility alone confers no admission or waiver."
   ],
   "pub:source_review_state": "declared",
   "pub:evidence_inputs": [
@@ -131,11 +132,11 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/learning-lab-agreement-participation.md",
-      "native_file_sha256": "aa924e1c63baed1db9902a427d2b39fa739116ea870079529c9f472f17cc30f4",
+      "native_file_sha256": "330e23aa3812bdf2b3fd38e8687b1ef5854a5e7c9fe0d69abbf34d3825774f96",
       "canonical_unit": null,
-      "canonical_sha256": "a4eac297e847e63529871f2ec65fde7962d099c29b9c145f5d3f5494197b5a45",
+      "canonical_sha256": "19746d8c1b5317e4381b4c464e3de6b2786a5160332d2a66b44e20db3107cbf9",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "f3f263cbc87e0120a0757b01c9fc11e03e61e09eaf3f7306a40cc7e61726491c",
+      "review_packet_sha256": "af1a023f1d437f0de54b6be469dbbda5d0e638337948e44226bdb90dd3ca9c7b",
       "retained_primary_sha256": [
         "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211",
         "ff63235de104d04eae4fbf0359e4473800f24e45a94a69e3c4c8cd38608f60b0"
@@ -143,7 +144,8 @@
       "unresolved_review_state": "declared",
       "unresolved": [
         "Prongs (a), (d) and (e) in What Counts remain paraphrases and were not re-worded; \"limited to the statute, use case, and deployment period\" is not statutory wording for prong (e) (scale, scope, and duration of testing limited based on risk assessments).",
-        "This agent review does not renew last_verified or authenticate human currentness review."
+        "This agent review does not renew last_verified or authenticate human currentness review.",
+        "Eligibility alone confers no admission or waiver."
       ]
     }
   ]

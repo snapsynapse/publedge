@@ -74,7 +74,8 @@
     "SB226 current-codification locator/identity gap remains outside this HB452-only tranche; no new acceptance of its unchanged general-disclosure clauses.",
     "Prior unresolved strings are retained verbatim as dated historical review evidence. This packet addresses only selected Chapter77 and Division13-2-102 locator coverage; it does not establish the full renumbering history, current division rules, complete incorporated-definition or later-amendment coverage, bill status/votes, annual reports, criminal/principal/foreseeability/third-party assertions, or human legal acceptance.",
     "The record name (\"File 15-Element Safety Policy\"), group (requirement) and @type Requirement still frame the item as a requirement; the statute makes the policy a condition of an affirmative defense. These schema-level fields were left for a human decision.",
-    "This agent review does not renew last_verified or authenticate human currentness review."
+    "This agent review does not renew last_verified or authenticate human currentness review.",
+    "Requirement classification applies only within the defense."
   ],
   "pub:source_review_state": "declared",
   "pub:evidence_inputs": [
@@ -134,18 +135,19 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/chatbot-safety-policy-filing.md",
-      "native_file_sha256": "926ce7f92c39b4613ccaea98594d2a43f06982309402d41d5b1a4571842a3066",
+      "native_file_sha256": "df87644e2dd9b5e438aba4c03bae32d77a8b3c700381c03914c37ee17e13a5ae",
       "canonical_unit": null,
-      "canonical_sha256": "ba1facfe4b4274c2be9551a415246ce1ce26893555011114157835277c98fcb9",
+      "canonical_sha256": "fed2abc17f913338c11559db1b75b8a71420958d89a5ce893f3d144b8f5e441f",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "16858b62701ee470ac7ee01bf9a0ff90f302fca04242dacd946f2ba09ee4ec18",
+      "review_packet_sha256": "36d730b39149e5b1a8877ba9145ff381c131778f8d0c1628f694c255dd8dfe2d",
       "retained_primary_sha256": [
         "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
         "The record name (\"File 15-Element Safety Policy\"), group (requirement) and @type Requirement still frame the item as a requirement; the statute makes the policy a condition of an affirmative defense. These schema-level fields were left for a human decision.",
-        "This agent review does not renew last_verified or authenticate human currentness review."
+        "This agent review does not renew last_verified or authenticate human currentness review.",
+        "Requirement classification applies only within the defense."
       ]
     }
   ]

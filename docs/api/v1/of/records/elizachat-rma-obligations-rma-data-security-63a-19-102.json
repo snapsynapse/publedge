@@ -61,28 +61,32 @@
   "pub:source_review_unresolved": [
     "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
     "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
-    "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+    "The register does not establish private notices, approvals or deployment.",
+    "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+    "No determination of actual compliance or independent statutory coverage."
   ],
   "pub:source_review_state": "known-and-unknown",
   "pub:evidence_inputs": [
     {
       "kind": "instrument",
       "native_path": "data/examples/instruments/us-ut-oaip-rma-2024-001.md",
-      "native_file_sha256": "c623da93f7b652f8273c9fbfc5cec5da27e2e21939f25df14955b397dbaaba18",
+      "native_file_sha256": "e70be46e3fbfcd3eec353563e66c26776e68af8ed1847033be89b9449375a0ee",
       "canonical_unit": null,
-      "canonical_sha256": "dc16f4911a1457d822c7b30f08257abbfd613fa398912ef18a8b25f3d750bdaf",
+      "canonical_sha256": "9009cdeac46ddd4ec755d1f0e6f35b5ddcb7461f8c0735aa51e5588322285c4c",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "3cfcfa15a7248efe0fa5a379df4447eeeb143b72bca2d37102a664188a3de623",
+      "review_packet_sha256": "be12ab455e5b9ac4c51c73e97861cdb1be7c820944f36bee9918b68ec5831ad3",
       "retained_primary_sha256": [
         "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
         "602cdd9fd4fcfb3770543bda79f99cb42f02ebc67377345e88a2206105ded8e6",
         "80655c9373edb6aa99613311c0dcc6e7339c50612704df24b1b8e7b0a1c3087c",
-        "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+        "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b",
+        "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
         "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+        "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+        "The register does not establish private notices, approvals or deployment."
       ]
     },
     {
@@ -100,20 +104,22 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/rma-data-security-63a-19-102.md",
-      "native_file_sha256": "ba08c0b9e0f6204bb36d4c8333815ae84796b3d62ad85d8349ea66332f9e6c50",
+      "native_file_sha256": "987bd5f5106e5d4bf10ad72cbea60c9185c447fb4dc38ca3ae5b543042ed4ee1",
       "canonical_unit": null,
-      "canonical_sha256": "f63f3914963fe30710b9979d00cfbb4f0dae8127e68dcf5696f999a3b3d83403",
+      "canonical_sha256": "c2a6e26660de9ad4355a2675ba3719227ea77febce11dfd506eadab4d4e16b03",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "e9c32b1f9c5f169ba1dc1dafcd0e68829eeef80d1182852793a57217711bd47e",
+      "review_packet_sha256": "377ba1964dace6a51760d2bed4d2f2f470d4fbe593f1f267c4eb99c498653119",
       "retained_primary_sha256": [
         "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
         "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+        "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
-        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+        "No determination of actual compliance or independent statutory coverage."
       ]
     }
   ]

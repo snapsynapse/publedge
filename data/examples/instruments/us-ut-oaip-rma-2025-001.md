@@ -73,7 +73,7 @@ disclaimer: ""
 last_verified: 2026-07-25
 schema: https://publedge.org/schema/instrument.schema.json
 created: 2026-04-19
-modified: 2026-07-25
+modified: 2026-12-30
 ---
 
 ## Summary
@@ -82,7 +82,7 @@ A Regulatory Mitigation Agreement enrolling Dentacor, LLC in the Utah AI Learnin
 
 ## Background
 
-Dentacor operates mobile dental hygiene clinics serving shelters, recovery programs, and transitional housing. Executed 2025-05-29 (Dentacor CEO Nathan Wilson), 2025-05-30 (OAIP Director Zachary Boyd), and 2025-05-31 (DOPL Director Mark Steinagel). Effective date is the latter signature date. The initial 12-month mitigation period ended May 31, 2026. Section 13 allowed Dentacor to request one extension of up to 12 months, subject to OAIP approval before the initial term expired; no public signed extension instrument was located as of July 25, 2026. OAIP continues to list Dentacor among its authorized pilots, but the public pilot page does not itself amend the signed term. The Agreement is the first RMA directed at scope-of-practice for a non-prescribing health profession in Utah's AI Learning Laboratory.
+Dentacor operates mobile dental hygiene clinics serving shelters, recovery programs, and transitional housing. Executed 2025-05-29 (Dentacor CEO Nathan Wilson), 2025-05-30 (OAIP Director Zachary Boyd), and 2025-05-31 (DOPL Director Mark Steinagel). Effective date is the latter signature date. The initial 12-month mitigation period ended May 31, 2026. Section 13 allowed Dentacor to request one extension of up to 12 months, subject to OAIP approval before the initial term expired. The Office’s Authorized AI Pilots register lists Dentacor as expired as of the December 30, 2026 check.
 
 ## Question presented
 
@@ -130,7 +130,7 @@ Requesting-party-only. The Agreement confers mitigation only on Dentacor, LLC an
 - Does not supersede HIPAA, FDA requirements, or any other federal law.
 - Terminable at will by either party (§10A) under §13-72-302(7).
 - Failure to meet obligations may nullify the Agreement (§6J).
-- The initial mitigation period ended May 31, 2026. Any continued mitigation would require a separately approved extension under Section 13; none was publicly located as of July 25, 2026.
+- The initial mitigation period ended May 31, 2026. Any continued mitigation would require a separately approved extension under Section 13; the [Office register](https://commerce.utah.gov/ai/regulatory-relief/authorized-pilots/) shows no such extension.
 
 ## Sources
 

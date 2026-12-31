@@ -15,7 +15,7 @@ search_terms:
 
 ## Summary
 
-ElizaChat and Dentacor restrict mentioning participation in advertising or promotional materials unless the Office approves in writing. Doctronic includes media in that restriction. Legion permits publicity consistent with the agreement’s scope and purpose, and requires prior written approval for promotional statements implying Office or State endorsement.
+ElizaChat and Dentacor restrict mentioning participation in advertising or promotional materials unless the Office approves in writing. The initial Doctronic agreement includes media in that restriction. The extension permits in-scope publicity and bars statements implying Office or State endorsement. It expressly allows factual statements. Legion permits publicity consistent with the agreement’s scope and purpose, and requires prior written approval for promotional statements implying Office or State endorsement.
 
 ## What Counts
 
@@ -28,4 +28,4 @@ ElizaChat and Dentacor restrict mentioning participation in advertising or promo
 
 ## Statute Anchors
 
-- ElizaChat VI.D.1, Dentacor §6.D.1, Doctronic §6.D.1 and Legion §6.D.1.
+- ElizaChat VI.D.1, Dentacor §6.D.1, both Doctronic agreements §6.D.1 and Legion §6.D.1.

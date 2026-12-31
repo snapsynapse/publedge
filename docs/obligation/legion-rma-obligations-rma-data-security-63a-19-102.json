@@ -64,7 +64,8 @@
     "The UAC R156-1 link returned HTTP 404 and was removed; no current official Office of Administrative Rules URL was retained.",
     "The December register supersedes the earlier not-started observation. The written commencement notice was not reviewed.",
     "No written commencement date or status finding.",
-    "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+    "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+    "No determination of actual compliance or independent statutory coverage."
   ],
   "pub:source_review_state": "declared",
   "pub:evidence_inputs": [
@@ -110,20 +111,22 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/rma-data-security-63a-19-102.md",
-      "native_file_sha256": "ba08c0b9e0f6204bb36d4c8333815ae84796b3d62ad85d8349ea66332f9e6c50",
+      "native_file_sha256": "987bd5f5106e5d4bf10ad72cbea60c9185c447fb4dc38ca3ae5b543042ed4ee1",
       "canonical_unit": null,
-      "canonical_sha256": "f63f3914963fe30710b9979d00cfbb4f0dae8127e68dcf5696f999a3b3d83403",
+      "canonical_sha256": "c2a6e26660de9ad4355a2675ba3719227ea77febce11dfd506eadab4d4e16b03",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "e9c32b1f9c5f169ba1dc1dafcd0e68829eeef80d1182852793a57217711bd47e",
+      "review_packet_sha256": "377ba1964dace6a51760d2bed4d2f2f470d4fbe593f1f267c4eb99c498653119",
       "retained_primary_sha256": [
         "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
         "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+        "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
-        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+        "No determination of actual compliance or independent statutory coverage."
       ]
     }
   ]

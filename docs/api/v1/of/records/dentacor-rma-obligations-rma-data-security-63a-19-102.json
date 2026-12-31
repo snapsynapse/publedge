@@ -64,23 +64,26 @@
     "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
     "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
     "Evidence that testing plan accepted and exact first operational date are outstanding.",
-    "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+    "The register does not establish private notices, approvals or deployment.",
+    "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+    "No determination of actual compliance or independent statutory coverage."
   ],
   "pub:source_review_state": "known-and-unknown",
   "pub:evidence_inputs": [
     {
       "kind": "instrument",
       "native_path": "data/examples/instruments/us-ut-oaip-rma-2025-001.md",
-      "native_file_sha256": "cea33d4b431ccf9d25c04c389407d68fb2f900fcf16b613be66be6c4d0b8e124",
+      "native_file_sha256": "303bfa003641434c4becab8b0fe862913ea5c39187157b98e5127ccbea50706f",
       "canonical_unit": null,
-      "canonical_sha256": "8c746eaeee8907b93b884059c5d689052690e36feefff0533ecba443667c6333",
+      "canonical_sha256": "fab68cd9a4b6892c9bd4adedad412d6637039002c0342745ad936cd64d9a7078",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "eb3a3bba1407d5708307414b9301c68193211f5954d4dc85f0599aeaa08d521b",
+      "review_packet_sha256": "f6fbccc7f7e84c055f6ce52322a31b8a259511de762c9d2ab46542257a2089b3",
       "retained_primary_sha256": [
         "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
         "a6d20a991f9731e3c0e173e2d21095f00d320fe65358ea2635dbdda3361cc1dc",
         "a906d83a5ea7d6cf6afe6b279acba9b99b38f251cae9896758ac11be630e9a7d",
-        "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617"
+        "c9354f6299bdd94e42134d1b8017ba6e5d4756c70fc61ff1eaf364a495848617",
+        "e0bd813fc151ec12c7cbbd7b0ccf5e23b6072eb00c794d552b3a6f8f3821e370"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
@@ -88,7 +91,8 @@
         "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
         "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
         "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-        "Evidence that testing plan accepted and exact first operational date are outstanding."
+        "Evidence that testing plan accepted and exact first operational date are outstanding.",
+        "The register does not establish private notices, approvals or deployment."
       ]
     },
     {
@@ -106,20 +110,22 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/rma-data-security-63a-19-102.md",
-      "native_file_sha256": "ba08c0b9e0f6204bb36d4c8333815ae84796b3d62ad85d8349ea66332f9e6c50",
+      "native_file_sha256": "987bd5f5106e5d4bf10ad72cbea60c9185c447fb4dc38ca3ae5b543042ed4ee1",
       "canonical_unit": null,
-      "canonical_sha256": "f63f3914963fe30710b9979d00cfbb4f0dae8127e68dcf5696f999a3b3d83403",
+      "canonical_sha256": "c2a6e26660de9ad4355a2675ba3719227ea77febce11dfd506eadab4d4e16b03",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "e9c32b1f9c5f169ba1dc1dafcd0e68829eeef80d1182852793a57217711bd47e",
+      "review_packet_sha256": "377ba1964dace6a51760d2bed4d2f2f470d4fbe593f1f267c4eb99c498653119",
       "retained_primary_sha256": [
         "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
         "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+        "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
-        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments."
+        "Contract-text comparison only. Aggregate legal lifecycle still depends on term and commencement decisions for mapped instruments.",
+        "No determination of actual compliance or independent statutory coverage."
       ]
     }
   ]
