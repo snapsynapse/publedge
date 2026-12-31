@@ -21,16 +21,6 @@
       "https://wikidata.org/wiki/Q3078237"
     ],
     [
-      "https://publedge.org/authority/colorado-legislature.json",
-      "sameAs",
-      "https://wikidata.org/wiki/Q515231"
-    ],
-    [
-      "https://publedge.org/authority/utah-legislature.json",
-      "sameAs",
-      "https://wikidata.org/wiki/Q7892726"
-    ],
-    [
       "https://publedge.org/determination/us-cfpb-ao-2022-001-issuance.json",
       "issuedBy",
       "https://publedge.org/authority/cfpb.json"
@@ -1161,7 +1151,7 @@
       "https://publedge.org/instrument/us-ut-oaip-jia-2026-001.json"
     ]
   ],
-  "exact_edges_sha256": "3495414f9b51efaa5f9280a1e7ab1fed95e128dd4ba4818c6a73b5d8247fe99c",
+  "exact_edges_sha256": "96599587d8e2ae8d6892a15be796d5390206340ecfa68133e4403b49a9abed23",
   "field_coverage": {
     "of:Authority": {
       "@context": {
@@ -1232,9 +1222,9 @@
         "present": 5
       },
       "sameAs": {
-        "missing": 2,
-        "populated": 3,
-        "present": 3
+        "missing": 4,
+        "populated": 1,
+        "present": 1
       },
       "source": {
         "missing": 0,
@@ -2601,24 +2591,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "66e7c7200b6968eb33462fe5004be2a1cb3a8cdefdee78c0b2cb27f8f15e4efc",
+          "canonical_sha256": "efba4ccb2695842df62d8446f2b05bc5800d364371d83fc0784afde5da053ac3",
           "canonical_unit": null,
           "kind": "authority",
-          "native_file_sha256": "7d6fb84a5cc7dfdb8533c8d5f228c9884ca4a66805f4fd55dace1439736a95de",
+          "native_file_sha256": "4e3a1f1031f4f2385370d556b3c0593fc922a2682c66ea7ffb566fd7920d7e9d",
           "native_path": "data/examples/authorities/colorado-legislature.md",
           "retained_primary_sha256": [
             "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e"
           ],
-          "review_packet_sha256": "62ef9706ecee96a7c7136e4207124e5810a7ee49940229be5de846f2b7a3ab0c",
+          "review_packet_sha256": "382f05294ffbc6fd6a1306a3f3972002742109238620886e49bbadd509a4153e",
           "unresolved": [
-            "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+            "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified.",
+            "The official source does not corroborate Q515231. Wikidata returned HTTP 429. No conclusion about the target."
           ],
           "unresolved_review_state": "declared"
         }
       ],
       "pub:source_review_state": "declared",
       "pub:source_review_unresolved": [
-        "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+        "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified.",
+        "The official source does not corroborate Q515231. Wikidata returned HTTP 429. No conclusion about the target."
       ],
       "source": "https://leg.colorado.gov/",
       "source_review_conflicts": null
@@ -2631,24 +2623,26 @@
       "pub:evidence_inputs": [
         {
           "admission_status": "reviewed-changes",
-          "canonical_sha256": "1c8d540f073f7a8b800b0c11e29a9913b21e6c50b18cba50f980804210e5c322",
+          "canonical_sha256": "aac5fab66acb0f4f5ddee05d7f8b09904b53f8f8a2f8854f77dc3a8414e4b450",
           "canonical_unit": null,
           "kind": "authority",
-          "native_file_sha256": "ddfd7169b16d043a7e30f5d6dc9a808276e7dc60083e94be745a8758ecb51346",
+          "native_file_sha256": "c20d6b7dcb8ba29332eab5f1a41b9ad0d49693e880a0f9c0789f179083b6e37d",
           "native_path": "data/examples/authorities/utah-legislature.md",
           "retained_primary_sha256": [
             "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
           ],
-          "review_packet_sha256": "f96a6e38535eb1303002e7b458531316448cd8dba7d70cfde1a1f487f5c53d60",
+          "review_packet_sha256": "5b263474292c2ac5af6d313c6d513bc571b9caf90ed4bc6e1308dd649030c8bd",
           "unresolved": [
-            "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+            "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified.",
+            "Q7892726 labels the 1992 United States presidential election in Connecticut on direct inspection. No replacement asserted."
           ],
           "unresolved_review_state": "declared"
         }
       ],
       "pub:source_review_state": "declared",
       "pub:source_review_unresolved": [
-        "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+        "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified.",
+        "Q7892726 labels the 1992 United States presidential election in Connecticut on direct inspection. No replacement asserted."
       ],
       "source": "https://le.utah.gov/",
       "source_review_conflicts": null
@@ -10471,10 +10465,10 @@
       }
     },
     "sameAs": {
-      "edges": 3,
-      "sources": 3,
+      "edges": 1,
+      "sources": 1,
       "target_hosts": {
-        "wikidata.org": 3
+        "wikidata.org": 1
       }
     },
     "supersedes": {

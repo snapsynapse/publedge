@@ -38,9 +38,6 @@
   "territorial_scope": [
     "us-co"
   ],
-  "sameAs": [
-    "https://wikidata.org/wiki/Q515231"
-  ],
   "source": "https://leg.colorado.gov/",
   "evidence_type": "reviewed-source-reference",
   "verified": "2026-05-21",
@@ -49,24 +46,26 @@
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_conflicts": null,
   "pub:source_review_unresolved": [
-    "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+    "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified.",
+    "The official source does not corroborate Q515231. Wikidata returned HTTP 429. No conclusion about the target."
   ],
   "pub:source_review_state": "declared",
   "pub:evidence_inputs": [
     {
       "kind": "authority",
       "native_path": "data/examples/authorities/colorado-legislature.md",
-      "native_file_sha256": "7d6fb84a5cc7dfdb8533c8d5f228c9884ca4a66805f4fd55dace1439736a95de",
+      "native_file_sha256": "4e3a1f1031f4f2385370d556b3c0593fc922a2682c66ea7ffb566fd7920d7e9d",
       "canonical_unit": null,
-      "canonical_sha256": "66e7c7200b6968eb33462fe5004be2a1cb3a8cdefdee78c0b2cb27f8f15e4efc",
+      "canonical_sha256": "efba4ccb2695842df62d8446f2b05bc5800d364371d83fc0784afde5da053ac3",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "62ef9706ecee96a7c7136e4207124e5810a7ee49940229be5de846f2b7a3ab0c",
+      "review_packet_sha256": "382f05294ffbc6fd6a1306a3f3972002742109238620886e49bbadd509a4153e",
       "retained_primary_sha256": [
         "87a8824f9071c63d2d47b736e414d28e216f5387ef5602484e53127bc94b283e"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
-        "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified."
+        "Inventory limited to PubLedge records. External Wikidata identifiers not independently verified.",
+        "The official source does not corroborate Q515231. Wikidata returned HTTP 429. No conclusion about the target."
       ]
     }
   ]

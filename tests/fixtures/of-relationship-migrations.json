@@ -36,6 +36,68 @@
         "decision": "source-consistency-reviewed",
         "packet_sha256": "da8043ace25dc0b3eb9de424c9930efe91977db6541b6fcdaf7fb7193c59820f"
       }
+    },
+    {
+      "change": {
+        "kind": "top",
+        "subject": "https://publedge.org/authority/utah-legislature.json",
+        "predicate": "sameAs",
+        "old_targets": [
+          "https://wikidata.org/wiki/Q7892726"
+        ],
+        "new_targets": []
+      },
+      "reason": "Q7892726 labels the 1992 United States presidential election in Connecticut on direct inspection. No replacement asserted.",
+      "source_admission": {
+        "path": "data/admission/receipts.json",
+        "pointer": "/records/data~1examples~1authorities~1utah-legislature.md",
+        "sha256": "a4e73348f9a89dcc618a4a62e186bed83eaf695be0763a70a6bbd0f15cad6627",
+        "reviewed_units": [
+          "metadata:wikidata_qid"
+        ],
+        "relationship_unit": "adapter:publedge-legislature-wikidata-withdrawal-v1",
+        "adapter": {
+          "name": "publedge-legislature-wikidata-withdrawal-v1"
+        }
+      },
+      "review": {
+        "actor_type": "agent",
+        "actor": "Codex",
+        "reviewed_at": "2026-12-31T06:15:17.435Z",
+        "decision": "source-consistency-reviewed",
+        "packet_sha256": "dccc8e0470f5d2b1331c6bb36c207d87b179d105dc2544145c58d1ac12010bbb"
+      }
+    },
+    {
+      "change": {
+        "kind": "top",
+        "subject": "https://publedge.org/authority/colorado-legislature.json",
+        "predicate": "sameAs",
+        "old_targets": [
+          "https://wikidata.org/wiki/Q515231"
+        ],
+        "new_targets": []
+      },
+      "reason": "The official source does not corroborate Q515231. Wikidata returned HTTP 429. No conclusion about the target.",
+      "source_admission": {
+        "path": "data/admission/receipts.json",
+        "pointer": "/records/data~1examples~1authorities~1colorado-legislature.md",
+        "sha256": "718366084732c8cbe27117e2d86e84ddabe2ff5672d31bc26cbab06f2738e79c",
+        "reviewed_units": [
+          "metadata:wikidata_qid"
+        ],
+        "relationship_unit": "adapter:publedge-legislature-wikidata-withdrawal-v1",
+        "adapter": {
+          "name": "publedge-legislature-wikidata-withdrawal-v1"
+        }
+      },
+      "review": {
+        "actor_type": "agent",
+        "actor": "Codex",
+        "reviewed_at": "2026-12-31T06:15:17.439Z",
+        "decision": "source-consistency-reviewed",
+        "packet_sha256": "4e1b78895615bc8efee49eb0ef058bd285b73830429710723ce71b33774f7a97"
+      }
     }
   ]
 }
