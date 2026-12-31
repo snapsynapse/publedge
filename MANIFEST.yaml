@@ -78,7 +78,7 @@ files:
 
   - path: .github/workflows/verify.yml
     role: ci
-    hash: sha256:704e9299a424f48456199bc8800ba02c1c7ebab3bd6d8e4612114861491de8da
+    hash: sha256:1909fcd80b53e86d62907abed3531cfa5c0b450ba19688bc7f85d8e3f65b8300
     note: .github/workflows/verify.yml
 
   - path: .github/ISSUE_TEMPLATE/authority_response.md
@@ -943,7 +943,7 @@ files:
 
   - path: ops/MAINTENANCE-PILOT.md
     role: documentation
-    hash: sha256:fe3aef831624dd3b0bcc413965603009d6a271ca0f91320fa558b2706acd2049
+    hash: sha256:b257f61c3f06105cc79e0a0cc4cbc119054bfd348556c417da485e82b5b3f6b0
     note: T10 bounded maintenance pilot
 
   - path: ops/evidence/maintenance-pilot-2026-09-06.json
