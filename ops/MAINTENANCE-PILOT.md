@@ -46,8 +46,8 @@ The initial collector falsely treated ordinary Cloudflare email-protection asset
 
 Valid outputs: `.verification-reports/t10-corrected-replay-2026-09-06/` and `ops/evidence/maintenance-pilot-2026-09-06.json`. There are 12 pending findings: nine overdue record reviews, two authority-page baseline reviews, and one source-access repair. All nine original overdue instruments remain overdue. The wider corpus has not been reverified.
 
-## Weekly workflow and notifications
-The existing Monday 09:00 UTC schedule still runs the age/completeness verifier and temporal evaluator, not the new live collector. A failed check now ends red after evidence upload and issue reporting, even if issue creation succeeds. Setup failures or missing outcomes also fail the final gate. The workflow attempts artifact retention for 14 days; it reports upload outcome rather than assuming an upload succeeded.
+## Manual verification and notifications
+Recurring verification ended December 31, 2026. The earlier Monday schedule is retired. The Verify workflow remains available by manual dispatch. It runs the age/completeness verifier and temporal evaluator without the separate live collector. A manual invocation can update the review issue. Pull-request and push checks remain automatic. A failed check now ends red after evidence upload and issue reporting, even if issue creation succeeds. Setup failures or missing outcomes also fail the final gate. The workflow attempts artifact retention for 14 days; it reports upload outcome rather than assuming an upload succeeded.
 
 The workflow reuses the stable `Knowledge drift detected` issue, migrating a legacy date-titled labeled issue when necessary. It compares a deterministic report marker against both the issue body and comments before posting. Elapsed day counters and runner timing noise do not create new comments; record identity, verification date, cadence and temporal-result changes do. Query failures remain errors. A green age check never auto-closes the issue: human source review is still required.
 
