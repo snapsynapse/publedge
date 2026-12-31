@@ -54,8 +54,8 @@ Give one combined response, for example “Verified the Review rows except 04 an
 
 | No. | Record | Last verified | Decision | Finding and limits |
 |---|---|---|---|---|
-| 32 | [colorado-legislature](../../data/examples/authorities/colorado-legislature.md) `7d6fb84a5cc7` | 2026-05-21 | Hold | Colorado General Assembly, three statutes. Removed comparative ranking. Q515231 unresolved after HTTP 429. Hold identity export pending supported withdrawal. |
-| 33 | [utah-legislature](../../data/examples/authorities/utah-legislature.md) `ddfd7169b16d` | 2026-04-21 | Hold | Utah State Legislature, five statutes. Removed universal codification claim. Withdraw [Q7892726](https://www.wikidata.org/wiki/Q7892726), a Connecticut election. Pinned validator blocks withdrawal until an authority migration is supported. |
+| 32 | [colorado-legislature](../../data/examples/authorities/colorado-legislature.md) `4e3a1f1031f4` | 2026-05-21 | Hold | Colorado General Assembly, three statutes. Removed comparative ranking. Withdrew unconfirmed Q515231 after HTTP 429. Retain the hold pending human review. |
+| 33 | [utah-legislature](../../data/examples/authorities/utah-legislature.md) `c20d6b7dcb8b` | 2026-04-21 | Hold | Utah State Legislature, five statutes. Removed universal codification claim. Withdrew [Q7892726](https://wikidata.org/wiki/Q7892726), a Connecticut election. Retain the hold pending human review. |
 | 34 | [utah-oaip](../../data/examples/authorities/utah-oaip.md) `9ec8237d38cb` | 2026-04-18 | Review | Utah Office of Artificial Intelligence Policy. Five agreements across four indexed pilots and one unissued proposal. Register also lists Nolla Health. |
 
 ## First verification
