@@ -16,22 +16,18 @@ search_terms:
 
 ## Summary
 
-An RMA participant must notify OAIP within 24 hours of any incident that results in harm to the health, safety, or financial well-being of a user of the mitigated technology.
+ElizaChat agreed to notify the Office within 24 hours of any incident that harmed a user’s health, safety or financial well-being. The clock runs from the incident.
 
 ## What Counts
 
-- Harm to user health (physical or mental)
-- Harm to user safety
-- Harm to user financial well-being
-- Notification delivered within 24 hours of the incident occurring
-- Notification delivered regardless of whether the harm was caused by the AI or surrounding product behavior
+- Section VI.I.3 ties notice to harm in any of the three categories. It states no additional materiality threshold.
+- Section XV separately addresses incidents involving licensed professional practice. Its cure procedure requires immediate reporting to the Office.
 
 ## What Does Not Count
 
-- Internal triage that delays notification beyond the 24-hour window
-- Aggregating multiple incidents into a weekly or monthly notification
-- Restricting notification to incidents the participant classifies as material
+- Waiting for a routine report past the 24-hour deadline does not meet the harm notice requirement.
+- The 24-hour window does not authorize delaying an immediate report under the cure procedure.
 
 ## Statute Anchors
 
-- Agreement-specific incident-notification clause (ElizaChat-style 24-hour rule)
+ElizaChat VI.I.3 and XV.B–E, especially XV.E.1.

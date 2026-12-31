@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/dentacor-rma-obligations-rma-hold-harmless-state.json",
   "pub:id": "dentacor-rma-obligations-rma-hold-harmless-state",
   "title": "RMA — Hold Harmless The State",
-  "content": "An RMA participant agrees to hold OAIP, the relevant Division, and their agents, officers, and employees harmless from any claims, liabilities, damages, losses, or expenses arising from the participant's work performed under the mitigation.",
+  "content": "Each participant agrees to hold the Office and the Division, including their agents, officers and employees, harmless from claims, liabilities, damages, losses or expenses arising from the activities specified in its agreement.",
   "created_by": [
     "https://publedge.org/term/dentacor-rma-obligations.json"
   ],
@@ -62,7 +62,9 @@
     "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
     "Dentacor original metadata title is Working Draft. Retained official URL/body identity and selected text/signature appearances do not authenticate signatures,signatory authority,execution,effectiveness,current mitigation,testing-plan acceptance,extension ortermination. Existing legal status/lifecycle/initial dates remain unchanged; no actual extension/termination decision was reviewed.",
     "Notes identifier maintenance only: retained owner-authored native catalog bytes are primary for PubLedge IDs, not primary legal evidence. Other Notes claims and historical numbering are not newly accepted; no conclusion that the older identifiers never existed.",
-    "Evidence that testing plan accepted and exact first operational date are outstanding."
+    "Evidence that testing plan accepted and exact first operational date are outstanding.",
+    "Survival and defense obligations are undetermined.",
+    "Human verification remains due."
   ],
   "pub:source_review_state": "known-and-unknown",
   "pub:evidence_inputs": [
@@ -104,14 +106,22 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/rma-hold-harmless-state.md",
-      "native_file_sha256": "3ce13b00c8cb739e6e84bbf25a198488279879c81176d75cf7e6848241a5417a",
+      "native_file_sha256": "58f1907857cd0ecf9fe7c744cd5531a96aa538da5b66d8f081c689c89309fc0d",
       "canonical_unit": null,
-      "canonical_sha256": "abf73f9a60a182aa59f08000db2e26c79fd499811ca34902383271cdb479a6da",
-      "admission_status": "legacy-unreviewed",
-      "review_packet_sha256": null,
-      "retained_primary_sha256": null,
-      "unresolved_review_state": "unknown",
-      "unresolved": null
+      "canonical_sha256": "bd0011f148434c5f81df397e1667e2041e3a3b6786a914d9215cd8deb00793b8",
+      "admission_status": "reviewed-changes",
+      "review_packet_sha256": "34a1588f45c48acb2ac1e80955b3002f2666f8d553460e344d7e7f4e182453c2",
+      "retained_primary_sha256": [
+        "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
+        "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
+        "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+      ],
+      "unresolved_review_state": "declared",
+      "unresolved": [
+        "Survival and defense obligations are undetermined.",
+        "Human verification remains due."
+      ]
     }
   ]
 }

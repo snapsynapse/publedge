@@ -17,24 +17,18 @@ search_terms:
 
 ## Summary
 
-During the mitigation period, a participant may use its AI technology to authorize the renewal of a verified prescription for a Utah resident and issue such prescriptions to a pharmacist licensed under Utah Code §58-17b. Mitigation applies solely to the renewal workflow described in the Proposal; it does not extend to new prescriptions, other services, or products outside the authorized scope.
+The Doctronic and Legion agreements each permit AI authorization of a Utah resident’s verified prescription renewal during the period specified in §2. Both require a Utah-licensed pharmacist under Utah Code §58-17b. The agreements alone do not establish that either pilot may operate today.
 
 ## What Counts
 
-- Verified existing prescription for a Utah resident
-- AI technology authorizes renewal following the processes in the participant's Proposal
-- Prescription issued to a pharmacist licensed under §58-17b
-- Renewal within the on-formulary medication scope (where applicable under the agreement)
+- Doctronic limits renewals to the Project Overview in Schedule B and medications on the Schedule C formulary.
+- Legion permits authorization and issuance to the pharmacist for renewals described in its Proposal. Section 2 of that Proposal supplies the formulary.
 
 ## What Does Not Count
 
-- First-time prescriptions or new therapeutic orders
-- Prescriptions to non-Utah residents
-- Medications outside the approved formulary
-- Services other than renewal offered on the participant's website or platform
+- New prescriptions, nonresident renewals and medications outside the applicable formulary fall outside these permissions.
+- Neither permission extends to unrelated services. Legion’s separate §16.E addresses conditional enforcement forbearance for certain supporting services.
 
 ## Statute Anchors
 
-- Utah Code §58-17b — Pharmacy licensure
-- Utah Code §26B-4-704 — Telehealth requirements
-- Utah RMAs 2025-002 (Doctronic) §15(A) and 2026-001 (Legion) §16(A)
+Doctronic §§15.A–B, 15.E and 16.B.2 and Legion §§16.A–B, 16.E–G and 17.D.2.

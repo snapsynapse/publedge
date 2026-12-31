@@ -14316,6 +14316,818 @@
           ]
         }
       }
+    },
+    "data/examples/obligations/rma-end-of-term-report.md": {
+      "record_sha256": "64d91f7944bb5f44058a5f81e68172ee8e3b533f166a40d713366bd8f91a9dc3",
+      "baseline_sha256": "586635e7aab5b3e7a2cee4a350077549ae5fe92c5dccf44c55df59ff6ddd9aac",
+      "whole_record": {
+        "before_sha256": "586635e7aab5b3e7a2cee4a350077549ae5fe92c5dccf44c55df59ff6ddd9aac",
+        "after_sha256": "64d91f7944bb5f44058a5f81e68172ee8e3b533f166a40d713366bd8f91a9dc3"
+      },
+      "review": {
+        "actor_type": "agent",
+        "actor": "Codex",
+        "reviewed_at": "2026-12-31T05:26:26.643Z",
+        "decision": "source-consistency-reviewed",
+        "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only. Retained agreements as written. No determination of current effect, extension or participant performance.",
+        "packet_sha256": "99fb61c85fe5e672041567654d50b7037b0b0c95ce44a543705c68ad07663ffe"
+      },
+      "unresolved": [
+        "No separate statutory deadline or permission to extend the filing period established here.",
+        "Human verification remains due."
+      ],
+      "evidence": {
+        "VI.I.4-0": {
+          "snapshot_path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.ocr.txt",
+          "snapshot_sha256": "72c8f0b1255dab74819cc133cc7dc1160c772ed39a2724439fd9b8c775dfc85b",
+          "original": {
+            "path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.pdf",
+            "sha256": "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
+          "document_title": "ElizaChat regulatory mitigation agreement",
+          "document_id": "ElizaChat regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 3b02de08d771cf",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "ELIZACHAT"
+          ],
+          "locator": "VI.I.4",
+          "excerpt": "4. No later than 30 days after the end date of this Agreement, Participant will submit a written report\nto the Office describing an overview of Participant’s demonstration including any incidents of\nharm to users, legal action filed against Participant as a result of the demonstration, and\ncomplaints filed as a result of the demonstration."
+        },
+        "6.G.3-1": {
+          "snapshot_path": "data/admission/sources/currentness-2026-11-24/dentacor-pdf.txt",
+          "snapshot_sha256": "e4472d58e9f819accbb39371cec83786b46faaef895c2f63787ac8c660444d06",
+          "original": {
+            "path": "data/admission/sources/dentacor/retained-2026-10-03/Dentacor-Mitigation-Agreement.pdf",
+            "sha256": "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
+          "document_title": "Dentacor regulatory mitigation agreement",
+          "document_id": "Dentacor regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 066abb3c61caf4",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "DENTACOR"
+          ],
+          "locator": "6.G.3",
+          "excerpt": "    3.​ Not later than 30 days after the end date of this Agreement, Participant will submit a written\n        report to the Office describing an overview of Participant’s demonstration including any incidents\n        of harm, legal action filed against Participant as a result of the demonstration, and complaints\n        filed as a result of the demonstration."
+        },
+        "6.H.3-2": {
+          "snapshot_path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.txt",
+          "snapshot_sha256": "5c3b3a54fd01a88472f6e28a1ae43d88e84f71534387e6c602f77169f8252044",
+          "original": {
+            "path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.pdf",
+            "sha256": "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
+          "document_title": "Doctronic regulatory mitigation agreement",
+          "document_id": "Doctronic regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 a608ae66c362d6",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "DOCTRONIC"
+          ],
+          "locator": "6.H.3",
+          "excerpt": "    3.​ Not later than 30 days after the end date of this Agreement, Participant will submit a written\n        report to the Office describing an overview of Participant’s deployment and user’s use of\n        Participant’s AI technology including any incidents of harm to users, legal action filed against\n        Participant as a result of the demonstration, and complaints filed as a result of the such\n        deployment and use."
+        },
+        "6.H.3-3": {
+          "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+          "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+          "original": {
+            "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+            "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+          "document_title": "Legion Health regulatory mitigation agreement",
+          "document_id": "Legion Health regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "LEGION HEALTH"
+          ],
+          "locator": "6.H.3",
+          "excerpt": "3. Not later than 30 days after the end date of this Agreement, Participant will submit a\nwritten report to the Office describing an overview of Participant’s deployment and user’s\nuse of Participant’s AI technology including any incidents of harm to users, legal action\nfiled against Participant as a result of the demonstration, and complaints filed as a result\nof the such deployment and use."
+        }
+      },
+      "units": {
+        "section:Summary/text": {
+          "before_sha256": "9c00f5fd5324974b46a99180735df1fd427d99f597e7c47c05fc96a42b6de0e7",
+          "after_sha256": "4a2f52644b4a0b9747576979c438109eafd381325147487d93bdce44e36c325f",
+          "candidate_content": "Each of the four agreements requires the participant to submit a written report to the Office no later than 30 days after the agreement’s end date. The required overview and the scope of incident and complaint reporting vary by agreement.",
+          "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
+          "qualifications": {
+            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+            "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.I.4-0",
+            "6.G.3-1",
+            "6.H.3-2",
+            "6.H.3-3"
+          ]
+        },
+        "section:What Counts/text": {
+          "before_sha256": "305a1aae8cc7cef7016462c4deaae53a64b69a20232c6df52794b144adc2a075",
+          "after_sha256": "4a72f3080948a84f643717ccccc865d025eee7b7e24d7c7aaf31b3fcb0e155c1",
+          "candidate_content": "- ElizaChat and Dentacor describe the demonstration and complaints filed as a result of it. ElizaChat specifies harm to users. Dentacor calls for any incidents of harm.\n- Doctronic and Legion describe deployment and users’ use of the AI technology, including harm to users and complaints filed as a result of that deployment and use.\n- All four include legal action filed against the participant as a result of the demonstration.",
+          "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
+          "qualifications": {
+            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+            "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.I.4-0",
+            "6.G.3-1",
+            "6.H.3-2",
+            "6.H.3-3"
+          ]
+        },
+        "section:What Does Not Count/text": {
+          "before_sha256": "4a8d360d19b0efdbd5d383a151b3f37d70dd35c64bc54b17fcf2f35bb2bb5266",
+          "after_sha256": "68614269ecb42f8d4f3dd80d3179536eccb1445b7ad843562f252cfe5daffb1b",
+          "candidate_content": "- A monthly report alone does not establish that the participant met the separate closeout requirements.\n- The clauses do not limit complaints to those filed by users or received during the demonstration.",
+          "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
+          "qualifications": {
+            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+            "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.I.4-0",
+            "6.G.3-1",
+            "6.H.3-2",
+            "6.H.3-3"
+          ]
+        },
+        "section:Statute Anchors/text": {
+          "before_sha256": "7a08a9857b9b9c31254710f3d41f0cdb128ecde722b66a3649ae53886260db92",
+          "after_sha256": "1cccc774d084554b0203824d41a954cbe8545c8056d315804450c3539ea2e63e",
+          "candidate_content": "ElizaChat VI.I.4, Dentacor §6.G.3, Doctronic §6.H.3 and Legion §6.H.3.",
+          "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
+          "qualifications": {
+            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+            "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.I.4-0",
+            "6.G.3-1",
+            "6.H.3-2",
+            "6.H.3-3"
+          ]
+        }
+      }
+    },
+    "data/examples/obligations/rma-hold-harmless-state.md": {
+      "record_sha256": "bd0011f148434c5f81df397e1667e2041e3a3b6786a914d9215cd8deb00793b8",
+      "baseline_sha256": "abf73f9a60a182aa59f08000db2e26c79fd499811ca34902383271cdb479a6da",
+      "whole_record": {
+        "before_sha256": "abf73f9a60a182aa59f08000db2e26c79fd499811ca34902383271cdb479a6da",
+        "after_sha256": "bd0011f148434c5f81df397e1667e2041e3a3b6786a914d9215cd8deb00793b8"
+      },
+      "review": {
+        "actor_type": "agent",
+        "actor": "Codex",
+        "reviewed_at": "2026-12-31T05:26:26.647Z",
+        "decision": "source-consistency-reviewed",
+        "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only. Retained agreements as written. No determination of current effect, extension or participant performance.",
+        "packet_sha256": "34a1588f45c48acb2ac1e80955b3002f2666f8d553460e344d7e7f4e182453c2"
+      },
+      "unresolved": [
+        "Survival and defense obligations are undetermined.",
+        "Human verification remains due."
+      ],
+      "evidence": {
+        "VIII-0": {
+          "snapshot_path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.ocr.txt",
+          "snapshot_sha256": "72c8f0b1255dab74819cc133cc7dc1160c772ed39a2724439fd9b8c775dfc85b",
+          "original": {
+            "path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.pdf",
+            "sha256": "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
+          "document_title": "ElizaChat regulatory mitigation agreement",
+          "document_id": "ElizaChat regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 3b02de08d771cf",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "ELIZACHAT"
+          ],
+          "locator": "VIII",
+          "excerpt": "VIII. Indemnification\n\nParticipant agrees to hold the Office and the Division, including their agents, officers, and employees\nharniless from any claims, fiabilities, damages, losses, or expenses arising from Participant’s work that\nstems from the mitigation granted in this Agreement."
+        },
+        "8-1": {
+          "snapshot_path": "data/admission/sources/currentness-2026-11-24/dentacor-pdf.txt",
+          "snapshot_sha256": "e4472d58e9f819accbb39371cec83786b46faaef895c2f63787ac8c660444d06",
+          "original": {
+            "path": "data/admission/sources/dentacor/retained-2026-10-03/Dentacor-Mitigation-Agreement.pdf",
+            "sha256": "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
+          "document_title": "Dentacor regulatory mitigation agreement",
+          "document_id": "Dentacor regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 066abb3c61caf4",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "DENTACOR"
+          ],
+          "locator": "8",
+          "excerpt": "Section 8. Indemnification\n\nParticipant agrees to hold the Office and the Division, including their agents, officers, and employees\nharmless from any claims, liabilities, damages, losses, or expenses arising from Participant’s work that\nstems from the mitigation granted in this Agreement."
+        },
+        "8-2": {
+          "snapshot_path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.txt",
+          "snapshot_sha256": "5c3b3a54fd01a88472f6e28a1ae43d88e84f71534387e6c602f77169f8252044",
+          "original": {
+            "path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.pdf",
+            "sha256": "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
+          "document_title": "Doctronic regulatory mitigation agreement",
+          "document_id": "Doctronic regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 a608ae66c362d6",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "DOCTRONIC"
+          ],
+          "locator": "8",
+          "excerpt": "Section 8. Indemnification\n\nParticipant agrees to hold the Office and the Division, including their agents, officers, and employees\nharmless from any claims, liabilities, damages, losses, or expenses arising from Participant’s work that\nstems from the mitigation granted in this Agreement."
+        },
+        "8-3": {
+          "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+          "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+          "original": {
+            "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+            "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+          "document_title": "Legion Health regulatory mitigation agreement",
+          "document_id": "Legion Health regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "LEGION HEALTH"
+          ],
+          "locator": "8",
+          "excerpt": "Section 8. Indemnification\n\nParticipant agrees to hold the Office and the Division, including their agents, officers, and\nemployees harmless from any claims, liabilities, damages, losses, or expenses arising from the\nservices and technology provided by Participant under its Proposal and enabled by the mitigation\ngranted in this Agreement."
+        }
+      },
+      "units": {
+        "section:Summary/text": {
+          "before_sha256": "27219efb899e414bea3aa87807dbd5d26611fd3053918e914a3fe804dad17360",
+          "after_sha256": "9489dd6a4b40e4cc42aa8ab292d27ee897507ffa7b66b784c3c930af500801b9",
+          "candidate_content": "Each participant agrees to hold the Office and the Division, including their agents, officers and employees, harmless from claims, liabilities, damages, losses or expenses arising from the activities specified in its agreement.",
+          "reason": "Identify the covered activities and correct the generic article reference. Preserve the distinct Legion Proposal condition.",
+          "qualifications": {
+            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+            "exceptions": "Survival and defense obligations are undetermined.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VIII-0",
+            "8-1",
+            "8-2",
+            "8-3"
+          ]
+        },
+        "section:What Counts/text": {
+          "before_sha256": "92dc375f41c1af3f537da3be876c292e273cac2539e372a31e791dd91695efae",
+          "after_sha256": "968663a6d838ddb5bd5dda6c26f4fb1e0b28ad576a48ea79e5ccaa90696c38d4",
+          "candidate_content": "- ElizaChat, Dentacor and Doctronic cover participant work stemming from the mitigation granted in the agreement.\n- Legion covers services and technology the participant provides under its Proposal and that the mitigation enables.",
+          "reason": "Identify the covered activities and correct the generic article reference. Preserve the distinct Legion Proposal condition.",
+          "qualifications": {
+            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+            "exceptions": "Survival and defense obligations are undetermined.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VIII-0",
+            "8-1",
+            "8-2",
+            "8-3"
+          ]
+        },
+        "section:What Does Not Count/text": {
+          "before_sha256": "c7dc4439252473a27e13f9cca9f13be4ebf277de5dcf9dcbcf7fa2218048e42d",
+          "after_sha256": "d1c645cbf3c286d695da40f3a4820a72589ab8fac7ef4da8c4bc3c08da4dd3e9",
+          "candidate_content": "- The clauses do not cover every participant activity merely because it occurred during the agreement term.\n- These clauses alone do not establish a separate duty to defend or how long the obligation survives termination.",
+          "reason": "Identify the covered activities and correct the generic article reference. Preserve the distinct Legion Proposal condition.",
+          "qualifications": {
+            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+            "exceptions": "Survival and defense obligations are undetermined.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VIII-0",
+            "8-1",
+            "8-2",
+            "8-3"
+          ]
+        },
+        "section:Statute Anchors/text": {
+          "before_sha256": "507cc6e81cef02e5dd6c324579998a76d012e97539529abc827f068b70280a45",
+          "after_sha256": "bcbb1ff2809f02ce806cc15dfd8691f6be82d38d9b931c1ea654b9d5ab75852c",
+          "candidate_content": "ElizaChat VIII, Dentacor §8, Doctronic §8 and Legion §8.",
+          "reason": "Identify the covered activities and correct the generic article reference. Preserve the distinct Legion Proposal condition.",
+          "qualifications": {
+            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+            "exceptions": "Survival and defense obligations are undetermined.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VIII-0",
+            "8-1",
+            "8-2",
+            "8-3"
+          ]
+        }
+      }
+    },
+    "data/examples/obligations/rma-incident-notification-24hr.md": {
+      "record_sha256": "ebaacecd472c71f6758bc5340eb3e1ff47bba9e69a145d2fa8d17c2717876d18",
+      "baseline_sha256": "49ae196fc64f3061908578f4bd9ca00d798ab1bab9739d509d0fac83b4f7a6cc",
+      "whole_record": {
+        "before_sha256": "49ae196fc64f3061908578f4bd9ca00d798ab1bab9739d509d0fac83b4f7a6cc",
+        "after_sha256": "ebaacecd472c71f6758bc5340eb3e1ff47bba9e69a145d2fa8d17c2717876d18"
+      },
+      "review": {
+        "actor_type": "agent",
+        "actor": "Codex",
+        "reviewed_at": "2026-12-31T05:26:26.652Z",
+        "decision": "source-consistency-reviewed",
+        "scope": "ElizaChat only. Retained agreements as written. No determination of current effect, extension or participant performance.",
+        "packet_sha256": "84f1a45139b3caa781ed4ed44183c90c746e277b712ce89657a16f7357ba8113"
+      },
+      "unresolved": [
+        "No inference about other pilots or the treatment of particular incidents.",
+        "Human verification remains due."
+      ],
+      "evidence": {
+        "VI.I.3-0": {
+          "snapshot_path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.ocr.txt",
+          "snapshot_sha256": "72c8f0b1255dab74819cc133cc7dc1160c772ed39a2724439fd9b8c775dfc85b",
+          "original": {
+            "path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.pdf",
+            "sha256": "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
+          "document_title": "ElizaChat regulatory mitigation agreement",
+          "document_id": "ElizaChat regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 3b02de08d771cf",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "ELIZACHAT"
+          ],
+          "locator": "VI.I.3",
+          "excerpt": "3. Participant will notify the Office of any incidents that result in harm to the health, safety or\nfinancial well-being of a user within 24 hours of such incident ocewring."
+        },
+        "XV.B–E-0": {
+          "snapshot_path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.ocr.txt",
+          "snapshot_sha256": "72c8f0b1255dab74819cc133cc7dc1160c772ed39a2724439fd9b8c775dfc85b",
+          "original": {
+            "path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.pdf",
+            "sha256": "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
+          "document_title": "ElizaChat regulatory mitigation agreement",
+          "document_id": "ElizaChat regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 3b02de08d771cf",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "ELIZACHAT"
+          ],
+          "locator": "XV.B–E",
+          "excerpt": "B. Participant shall abide by approved procedures in the Testing Plan to identify and prevent the\nElizaChat app from engaging in the practice of mental health therapy or any other licensed professional\npractice. If the Office or the Division determines that the ElizaChat app has engaged in the practice of\nmental health therapy with student users as defined in Utah Code §§ 58-60-102(17) and 58-61-102(8) or\nother licensed professional practice, it shall constitute an incident pursuant to this agreement.\n\nC Ifan incident occurs, the Division will forgo any enforcement action for unlawful or unprofessional\nconduct as defined in Utah Code § 58-1-501(1) and (2), respectively, and any administrative penalties for\nengaging in the practice of mental health therapy as defined in Utah Code §§ 58-60-102(17) and\n58-61-102(8) as it relates to the incident during a 30-day cure period outlined in Section XV(D-E).\n\nD. Participant shall have 30 days to cure any incidents that occur during the demonstration period, During\nthe cure period the Division will forgo any enforcement action for unlawful or unprofessional conduct as\ndefined in Utah Code § 58-1-501(1) and (2), respectively, and any administrative penalties for engaging in\nthe practice of mental health therapy, so long as Participant makes a good faith effort to follow the curing\nprocedure detailed in Section XV(E).\n\nE. The curing procedure for engaging in an incident as defined in Section XV(C) is as follows:\n1. Participant shall immediately report any activity constituting an incident to the Office. Reports\nshall include:\na. Notifying the Office of the action constituting an incident.\nNotifying the Office of the user(s) involved in the incident.\nNotifying the Office of any harm suffered by the user(s) as a result of the incident.\nNotifying the user(s) involved in the incident of the action constituting an incident.\nMaking a good faith effort to remediate the incident and any harm resulting from the\nincident.\nf. Making a good faith effort to avoid repeat incidents."
+        }
+      },
+      "units": {
+        "section:Summary/text": {
+          "before_sha256": "d877854be9865c99973bbe1889a2fee6d811f74546a99cff39ede41e2692af47",
+          "after_sha256": "1737430ae3c001208b9c7f8031960788bcb836cf7ed66eb1dbc9ccceac14a552",
+          "candidate_content": "ElizaChat agreed to notify the Office within 24 hours of any incident that harmed a user’s health, safety or financial well-being. The clock runs from the incident.",
+          "reason": "Distinguish the harm notice from the immediate cure report and remove unsupported causal assumptions.",
+          "qualifications": {
+            "scope": "ElizaChat only.",
+            "exceptions": "No inference about other pilots or the treatment of particular incidents.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.I.3-0",
+            "XV.B–E-0"
+          ]
+        },
+        "section:What Counts/text": {
+          "before_sha256": "c31e64cbf99b85d7e163d86a784b4fa24bfe2f7a8b1db35a0d77b2d6fc95d3e3",
+          "after_sha256": "e31c8d01c7c45c523ba3d8f6ea2cdb3fe72829a7bcc90f7753c8afe872ad663c",
+          "candidate_content": "- Section VI.I.3 ties notice to harm in any of the three categories. It states no additional materiality threshold.\n- Section XV separately addresses incidents involving licensed professional practice. Its cure procedure requires immediate reporting to the Office.",
+          "reason": "Distinguish the harm notice from the immediate cure report and remove unsupported causal assumptions.",
+          "qualifications": {
+            "scope": "ElizaChat only.",
+            "exceptions": "No inference about other pilots or the treatment of particular incidents.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.I.3-0",
+            "XV.B–E-0"
+          ]
+        },
+        "section:What Does Not Count/text": {
+          "before_sha256": "0d24401410d609be11738bb9d90468d1f8e3b88975def417415409575821136b",
+          "after_sha256": "1dbba47965144cf0f55bf16d99e5b4317ba4bee059896583f7c6bfb9c5d15be4",
+          "candidate_content": "- Waiting for a routine report past the 24-hour deadline does not meet the harm notice requirement.\n- The 24-hour window does not authorize delaying an immediate report under the cure procedure.",
+          "reason": "Distinguish the harm notice from the immediate cure report and remove unsupported causal assumptions.",
+          "qualifications": {
+            "scope": "ElizaChat only.",
+            "exceptions": "No inference about other pilots or the treatment of particular incidents.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.I.3-0",
+            "XV.B–E-0"
+          ]
+        },
+        "section:Statute Anchors/text": {
+          "before_sha256": "92945fb61f972e3d3f60be74946d21b182cb851d85e0208ae424c8353d4f8ac8",
+          "after_sha256": "1908d4a719f07e834d071228fa32c5894328d6243d401fe06677c381596b6c44",
+          "candidate_content": "ElizaChat VI.I.3 and XV.B–E, especially XV.E.1.",
+          "reason": "Distinguish the harm notice from the immediate cure report and remove unsupported causal assumptions.",
+          "qualifications": {
+            "scope": "ElizaChat only.",
+            "exceptions": "No inference about other pilots or the treatment of particular incidents.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.I.3-0",
+            "XV.B–E-0"
+          ]
+        }
+      }
+    },
+    "data/examples/obligations/elizachat-phased-rollout.md": {
+      "record_sha256": "df0d9725f4e575872b8673c5b96dece018cfa9c8c5e67bb3558902b7cf9ad051",
+      "baseline_sha256": "62ef1fdd7d6fe154098fc34e66fe094407bfbaa744ed316d998b1e405879377f",
+      "whole_record": {
+        "before_sha256": "62ef1fdd7d6fe154098fc34e66fe094407bfbaa744ed316d998b1e405879377f",
+        "after_sha256": "df0d9725f4e575872b8673c5b96dece018cfa9c8c5e67bb3558902b7cf9ad051"
+      },
+      "review": {
+        "actor_type": "agent",
+        "actor": "Codex",
+        "reviewed_at": "2026-12-31T05:27:20.012Z",
+        "decision": "source-consistency-reviewed",
+        "scope": "ElizaChat only. Retained agreements as written. No determination of current effect, extension or participant performance.",
+        "packet_sha256": "f1f0e1d6372ae63cfcc8e34c11e18c13ae8a634f3f13a12ddf74c383322564b1"
+      },
+      "unresolved": [
+        "Actual approvals and implementation are outside the scope of these clauses.",
+        "Human verification remains due."
+      ],
+      "evidence": {
+        "VI.H-0": {
+          "snapshot_path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.ocr.txt",
+          "snapshot_sha256": "72c8f0b1255dab74819cc133cc7dc1160c772ed39a2724439fd9b8c775dfc85b",
+          "original": {
+            "path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.pdf",
+            "sha256": "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
+          "document_title": "ElizaChat regulatory mitigation agreement",
+          "document_id": "ElizaChat regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 3b02de08d771cf",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "ELIZACHAT"
+          ],
+          "locator": "VI.H",
+          "excerpt": "H. Phased roll-out\n\nParticipant agrees to a three-phased rollout of the ElizaChat app. This agreement shall commence with\nPhase One and each subsequent phase shal! occur only upon written approval from the Office. During\nPhase One, Participant shall give the Office user access to the ElizaChat app as part of a “trusted tester”\nstudy prior to releasing the ElizaChat app to any student users, During Phase Two, Participant shall select\na group of student users, the size and location of which shall be reviewed by the Office to further test the\nElizaChat app. During Phase Three, Participant may offer access to the ElizaChat app to all students in\nUtah school districts."
+        },
+        "XV.A-0": {
+          "snapshot_path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.ocr.txt",
+          "snapshot_sha256": "72c8f0b1255dab74819cc133cc7dc1160c772ed39a2724439fd9b8c775dfc85b",
+          "original": {
+            "path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.pdf",
+            "sha256": "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
+          "document_title": "ElizaChat regulatory mitigation agreement",
+          "document_id": "ElizaChat regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 3b02de08d771cf",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "ELIZACHAT"
+          ],
+          "locator": "XV.A",
+          "excerpt": "A. During the Demonstration Period described in section Il, Participant may, with permission from\nparticipating school districts, make the ElizaChat app available to students in accordance with the rollout\nschedule described in Section VI(H)."
+        }
+      },
+      "units": {
+        "section:Summary/text": {
+          "before_sha256": "fc8db550af9c3c823d6aac4bacfedd4123dab9741854deb90573d0c74a414ed7",
+          "after_sha256": "454c0e551048b56b6d461063d0aae87e1d93671ead70cb7d8463ad9058f6708c",
+          "candidate_content": "The ElizaChat agreement began with Phase One. Each later phase required written approval from the Office. Participating school districts also had to grant permission for student access.",
+          "reason": "Separate permission from required rollout and distinguish Office approval from district permission.",
+          "qualifications": {
+            "scope": "ElizaChat only.",
+            "exceptions": "Actual approvals and implementation are outside the scope of these clauses.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.H-0",
+            "XV.A-0"
+          ]
+        },
+        "section:What Counts/text": {
+          "before_sha256": "c012669601c189bf6378f30042611294a2f2c3e6983d61f0a2b089469cc1c0f2",
+          "after_sha256": "e0dbb47a93bfa4c282e6ecd579bec8101543a8bc5a8aef5ed12e6047b63443ea",
+          "candidate_content": "- In Phase One, ElizaChat had to give the Office trusted-tester access before releasing the app to any students.\n- In Phase Two, ElizaChat selected a student group. The Office reviewed its size and location.\n- In Phase Three, ElizaChat could offer access to all students in Utah school districts.",
+          "reason": "Separate permission from required rollout and distinguish Office approval from district permission.",
+          "qualifications": {
+            "scope": "ElizaChat only.",
+            "exceptions": "Actual approvals and implementation are outside the scope of these clauses.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.H-0",
+            "XV.A-0"
+          ]
+        },
+        "section:What Does Not Count/text": {
+          "before_sha256": "d21d82e28ce79d3af107db650d5ffebb05e2519ef889219c81df8d26feca5e78",
+          "after_sha256": "6ab2f5e55a2facd8e0753fabe26f508017f83bd444627d9a23660e7009cf9a5e",
+          "candidate_content": "- Elapsed time alone did not authorize a phase transition.\n- Permission to offer access in Phase Three did not require statewide deployment or establish that deployment occurred.",
+          "reason": "Separate permission from required rollout and distinguish Office approval from district permission.",
+          "qualifications": {
+            "scope": "ElizaChat only.",
+            "exceptions": "Actual approvals and implementation are outside the scope of these clauses.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.H-0",
+            "XV.A-0"
+          ]
+        },
+        "section:Statute Anchors/text": {
+          "before_sha256": "3e3fa3674362f5276ec7ada4d6009ccba8382b6b96a4782cba141dff67b741e4",
+          "after_sha256": "f4c68b7b4d2e240971e329179a06e02731bc481afdc39bb50fefa32732a1e200",
+          "candidate_content": "ElizaChat VI.H and XV.A.",
+          "reason": "Separate permission from required rollout and distinguish Office approval from district permission.",
+          "qualifications": {
+            "scope": "ElizaChat only.",
+            "exceptions": "Actual approvals and implementation are outside the scope of these clauses.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "VI.H-0",
+            "XV.A-0"
+          ]
+        }
+      }
+    },
+    "data/examples/obligations/ai-authorized-rx-renewal.md": {
+      "record_sha256": "e8b476d3192d53cc348b3c7d67a4959b2fb57e524f360949cf03b6d3879ee10d",
+      "baseline_sha256": "c191a4f4d9f8b79aaab2af65ff46a9e6fa4bc4b59fd114bbc8743da572049692",
+      "whole_record": {
+        "before_sha256": "c191a4f4d9f8b79aaab2af65ff46a9e6fa4bc4b59fd114bbc8743da572049692",
+        "after_sha256": "e8b476d3192d53cc348b3c7d67a4959b2fb57e524f360949cf03b6d3879ee10d"
+      },
+      "review": {
+        "actor_type": "agent",
+        "actor": "Codex",
+        "reviewed_at": "2026-12-31T05:27:20.020Z",
+        "decision": "source-consistency-reviewed",
+        "scope": "Doctronic and Legion only. Retained agreements as written. No determination of current effect, extension or participant performance.",
+        "packet_sha256": "73bc8f8efef4c5c5b2e42fe1d83971f90caa72d214a36e040b08006d73d0074f"
+      },
+      "unresolved": [
+        "No finding on commencement, renewal, subsequent amendments, approved phases or currently eligible medications.",
+        "Human verification remains due."
+      ],
+      "evidence": {
+        "15.A–B-2": {
+          "snapshot_path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.txt",
+          "snapshot_sha256": "5c3b3a54fd01a88472f6e28a1ae43d88e84f71534387e6c602f77169f8252044",
+          "original": {
+            "path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.pdf",
+            "sha256": "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
+          "document_title": "Doctronic regulatory mitigation agreement",
+          "document_id": "Doctronic regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 a608ae66c362d6",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "DOCTRONIC"
+          ],
+          "locator": "15.A–B",
+          "excerpt": "A. During the period described in section 2, Participant may, using its artificial intelligence technology,\nauthorize the renewal of a Utah resident’s verified prescription to a pharmacist licensed in the state under\nUtah Code § 58-17b.\n\nB. The Division will forgo any enforcement action for unlawful conduct, as defined in Utah Code §\n58-1-501(1) and administrative rule UAC R156-1-501(2)(b) during the period specified in section 2 solely\nfor the use of Participant’s artificial intelligence technology to authorize the renewal of prescriptions as\ndescribed in the Project Overview provisions of Participant’s Proposal in Schedule B, so long as\nParticipant abides by the terms of this Agreement. This only applies to enforcement related to actions"
+        },
+        "15.E-2": {
+          "snapshot_path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.txt",
+          "snapshot_sha256": "5c3b3a54fd01a88472f6e28a1ae43d88e84f71534387e6c602f77169f8252044",
+          "original": {
+            "path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.pdf",
+            "sha256": "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
+          "document_title": "Doctronic regulatory mitigation agreement",
+          "document_id": "Doctronic regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 a608ae66c362d6",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "DOCTRONIC"
+          ],
+          "locator": "15.E",
+          "excerpt": "E. Nothing in this agreement applies to any other services offered by Participant on the Doctronic website\nor through any other manner other than the renewal of prescriptions as described in the Project Overview\nprovisions of Participant’s Proposal in Schedule B, nor does it provide any exemption to, stay of\nenforcement of, or other mitigation from, any other provision of law related to such additional services."
+        },
+        "16.B.2-2": {
+          "snapshot_path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.txt",
+          "snapshot_sha256": "5c3b3a54fd01a88472f6e28a1ae43d88e84f71534387e6c602f77169f8252044",
+          "original": {
+            "path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.pdf",
+            "sha256": "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
+          "document_title": "Doctronic regulatory mitigation agreement",
+          "document_id": "Doctronic regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 a608ae66c362d6",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "DOCTRONIC"
+          ],
+          "locator": "16.B.2",
+          "excerpt": "B. Participant shall abide by the procedures and safety protocols in the Schedule B and ensure that:\n\n    1.​ Any health care provider, as defined in 45 CFR § 160.103, who interacts directly with an\n        individual residing in the State of Utah through a telehealth service, as defined in Utah Code §\n        26B-4-704(1)(h) is a provider, as defined in Utah Code § 26B-4-704(1)(f).\n    2.​ Participant does not utilize its artificial intelligence technology to authorize renewals of any\n        medications not listed on the formulary and attached below as Schedule C."
+        },
+        "16.A–B-3": {
+          "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+          "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+          "original": {
+            "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+            "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+          "document_title": "Legion Health regulatory mitigation agreement",
+          "document_id": "Legion Health regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "LEGION HEALTH"
+          ],
+          "locator": "16.A–B",
+          "excerpt": "A. During the participation period described in Section 2 of this Agreement, Participant may,\nusing its artificial intelligence technology, authorize the renewal of a Utah resident’s verified\nprescription and issue such prescriptions to a pharmacist licensed in the state under Utah Code §\n58-17b.\n\nB. The Division will forgo any enforcement action for unlawful conduct, as defined in Utah\nCode § 58-1-501(1) and administrative rule UAC R156-1-501(2)(b), in connection with the\nservices and/or technology provided by Participant hereunder during the period specified in\nsection 2 solely for the use of Participant’s artificial intelligence technology to authorize the\nrenewal of prescriptions as described in the Proposal, so long as Participant abides by the terms\nof this Agreement. This only applies to enforcement related to actions authorized by this"
+        },
+        "16.E–G-3": {
+          "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+          "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+          "original": {
+            "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+            "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+          "document_title": "Legion Health regulatory mitigation agreement",
+          "document_id": "Legion Health regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "LEGION HEALTH"
+          ],
+          "locator": "16.E–G",
+          "excerpt": "E. The Division will forgo enforcement of the following provisions against any affiliated\nprofessional entity or provider employed or contracted by Participant who (1) abides by the\nterms of this Agreement and of any agreement the entity or provider has with Participant; (2) acts\nin reliance on Participant's artificial intelligence technology to render clinical guidance,\nconsultation, health education, care coordination, or other similar supportive services; and (3)\ndoes not interact directly with a patient or other health care provider:\n\n1. Utah Code §§ 58-1-501(1)(a)(@),(d), and (f) and (2)(a)(i) and (a)(xiii) and\nadministrative rule UAC R156-1-501(2)(b), for unlawful or unprofessional conduct\nrelating to actions authorized by this Agreement; and\n\n2. Provisions relating to unlawful or unprofessional conduct in Utah Code §§\n58-31b-501-503, 58-60-109-111, 58-61-501-503, 58-67-501-503, 58-68-501-503, and\n58-70a-502-504, for unlawful or unprofessional conduct relating to actions authorized by\nthis Agreement.\n\nF. Nothing in this agreement applies to any other services offered by Participant on the Legion\nwebsite or through any other manner other than the renewal of prescriptions as described in the\nProposal, nor does it provide any exemption to, stay of enforcement of, or other mitigation from,\nany other provision of law related to such additional services.\n\nG. For the avoidance of doubt the mitigation described in Section 16 only applies to enforcement\nrelated to actions authorized by this Agreement and does not preclude enforcement actions for\nother unlawful or unprofessional conduct."
+        },
+        "17.D.2-3": {
+          "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+          "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+          "original": {
+            "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+            "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+          "document_title": "Legion Health regulatory mitigation agreement",
+          "document_id": "Legion Health regulatory mitigation agreement",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "LEGION HEALTH"
+          ],
+          "locator": "17.D.2",
+          "excerpt": "D. Participant shall abide by the procedures and safety protocols in the Proposal and ensure that:\n1. Any health care provider, as defined in 45 CFR § 160.103, who interacts directly with\nan individual residing in the State of Utah through a telehealth service, as defined in Utah\n\nCode § 26B-4-704(1)(h) is a provider, as defined in Utah Code § 26B-4-704(1)(f).\n\n2. Participant does not utilize its artificial intelligence technology to authorize renewals\nof any medications not listed on the formulary in section 2 of the Proposal."
+        }
+      },
+      "units": {
+        "section:Summary/text": {
+          "before_sha256": "0fd859819677b3ea628cfc9c0f0ebe2ee679303611edf378b648c97babed820f",
+          "after_sha256": "1b80dd40e7a0987fc9e3a65f255664c71fa72e9d7858a4e22bf52a0de289458b",
+          "candidate_content": "The Doctronic and Legion agreements each permit AI authorization of a Utah resident’s verified prescription renewal during the period specified in §2. Both require a Utah-licensed pharmacist under Utah Code §58-17b. The agreements alone do not establish that either pilot may operate today.",
+          "reason": "Identify both mandatory formulary limits and preserve the distinct issuance and supporting-services terms.",
+          "qualifications": {
+            "scope": "Doctronic and Legion only.",
+            "exceptions": "No finding on commencement, renewal, subsequent amendments, approved phases or currently eligible medications.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "15.A–B-2",
+            "15.E-2",
+            "16.B.2-2",
+            "16.A–B-3",
+            "16.E–G-3",
+            "17.D.2-3"
+          ]
+        },
+        "section:What Counts/text": {
+          "before_sha256": "f314eaf0a8d1212a5cb46ca1d13ab61b6a41ab01280b443c5908635d1eec02bc",
+          "after_sha256": "964b150406cdf8d5d8c5b089b8c94563e0e7c3f9fa72b45a02e0952fcc18046d",
+          "candidate_content": "- Doctronic limits renewals to the Project Overview in Schedule B and medications on the Schedule C formulary.\n- Legion permits authorization and issuance to the pharmacist for renewals described in its Proposal. Section 2 of that Proposal supplies the formulary.",
+          "reason": "Identify both mandatory formulary limits and preserve the distinct issuance and supporting-services terms.",
+          "qualifications": {
+            "scope": "Doctronic and Legion only.",
+            "exceptions": "No finding on commencement, renewal, subsequent amendments, approved phases or currently eligible medications.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "15.A–B-2",
+            "15.E-2",
+            "16.B.2-2",
+            "16.A–B-3",
+            "16.E–G-3",
+            "17.D.2-3"
+          ]
+        },
+        "section:What Does Not Count/text": {
+          "before_sha256": "12818c0b39f0dd0506da4ac0516a92d87f0aa31f58f224f872310a3080923563",
+          "after_sha256": "dc94a1d7cd3b940c808e08dc1bc9428da98e30b1da50bd35c98bf5e081066c39",
+          "candidate_content": "- New prescriptions, nonresident renewals and medications outside the applicable formulary fall outside these permissions.\n- Neither permission extends to unrelated services. Legion’s separate §16.E addresses conditional enforcement forbearance for certain supporting services.",
+          "reason": "Identify both mandatory formulary limits and preserve the distinct issuance and supporting-services terms.",
+          "qualifications": {
+            "scope": "Doctronic and Legion only.",
+            "exceptions": "No finding on commencement, renewal, subsequent amendments, approved phases or currently eligible medications.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "15.A–B-2",
+            "15.E-2",
+            "16.B.2-2",
+            "16.A–B-3",
+            "16.E–G-3",
+            "17.D.2-3"
+          ]
+        },
+        "section:Statute Anchors/text": {
+          "before_sha256": "2ad78f049ac3e7fbff3f986efc1d54770e1f52dc81138227148a7a9963b12bd4",
+          "after_sha256": "4fa6087af395f4cc0cf86958777c5d936d434ad2b1d42270b8dab8273f8f517d",
+          "candidate_content": "Doctronic §§15.A–B, 15.E and 16.B.2 and Legion §§16.A–B, 16.E–G and 17.D.2.",
+          "reason": "Identify both mandatory formulary limits and preserve the distinct issuance and supporting-services terms.",
+          "qualifications": {
+            "scope": "Doctronic and Legion only.",
+            "exceptions": "No finding on commencement, renewal, subsequent amendments, approved phases or currently eligible medications.",
+            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+          },
+          "evidence": [
+            "15.A–B-2",
+            "15.E-2",
+            "16.B.2-2",
+            "16.A–B-3",
+            "16.E–G-3",
+            "17.D.2-3"
+          ]
+        }
+      }
     }
   }
 }

@@ -15,21 +15,19 @@ search_terms:
 
 ## Summary
 
-ElizaChat must be released in three sequential phases — OAIP trusted-tester cohort, OAIP-reviewed limited student cohort, and full Utah-district student availability — with written OAIP approval required before advancing to each subsequent phase.
+The ElizaChat agreement began with Phase One. Each later phase required written approval from the Office. Participating school districts also had to grant permission for student access.
 
 ## What Counts
 
-- Phase 1: OAIP users only, operating as trusted testers before any student access
-- Phase 2: OAIP-reviewed limited group of student users (size and location reviewed by the Office)
-- Phase 3: General availability to students across Utah school districts
-- Written OAIP approval before each phase transition
+- In Phase One, ElizaChat had to give the Office trusted-tester access before releasing the app to any students.
+- In Phase Two, ElizaChat selected a student group. The Office reviewed its size and location.
+- In Phase Three, ElizaChat could offer access to all students in Utah school districts.
 
 ## What Does Not Count
 
-- Rolling directly to Phase 2 or 3 without completing Phase 1
-- Phase transitions implied by elapsed time rather than OAIP written approval
-- Expansions of user population within a phase without OAIP review
+- Elapsed time alone did not authorize a phase transition.
+- Permission to offer access in Phase Three did not require statewide deployment or establish that deployment occurred.
 
 ## Statute Anchors
 
-- Utah RMA 2024-001 Section VI.H — Phased roll-out
+ElizaChat VI.H and XV.A.

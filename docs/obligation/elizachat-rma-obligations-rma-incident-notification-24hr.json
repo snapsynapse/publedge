@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/elizachat-rma-obligations-rma-incident-notification-24hr.json",
   "pub:id": "elizachat-rma-obligations-rma-incident-notification-24hr",
   "title": "RMA — 24-Hour Incident Notification",
-  "content": "An RMA participant must notify OAIP within 24 hours of any incident that results in harm to the health, safety, or financial well-being of a user of the mitigated technology.",
+  "content": "ElizaChat agreed to notify the Office within 24 hours of any incident that harmed a user’s health, safety or financial well-being. The clock runs from the incident.",
   "created_by": [
     "https://publedge.org/term/elizachat-rma-obligations.json"
   ],
@@ -61,7 +61,9 @@
   "source_review_conflicts": null,
   "pub:source_review_unresolved": [
     "No retained source shows an extension request or decision, a termination, a replacement, or which rollout phases OAIP approved.",
-    "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed."
+    "Expired status rests on the initial 12-month term and the OAIP register entry retrieved 2026-09-24; no expiry notice was reviewed.",
+    "No inference about other pilots or the treatment of particular incidents.",
+    "Human verification remains due."
   ],
   "pub:source_review_state": "known-and-unknown",
   "pub:evidence_inputs": [
@@ -100,14 +102,19 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/rma-incident-notification-24hr.md",
-      "native_file_sha256": "71225c15b25daadc963ff150a3d7c8f7440ddcf79786aacaf2c6e941edcdbe3a",
+      "native_file_sha256": "e4383fbdfa3c2ec192332825bfae365cc528dba2b2602f3918b107781c3d005d",
       "canonical_unit": null,
-      "canonical_sha256": "49ae196fc64f3061908578f4bd9ca00d798ab1bab9739d509d0fac83b4f7a6cc",
-      "admission_status": "legacy-unreviewed",
-      "review_packet_sha256": null,
-      "retained_primary_sha256": null,
-      "unresolved_review_state": "unknown",
-      "unresolved": null
+      "canonical_sha256": "ebaacecd472c71f6758bc5340eb3e1ff47bba9e69a145d2fa8d17c2717876d18",
+      "admission_status": "reviewed-changes",
+      "review_packet_sha256": "84f1a45139b3caa781ed4ed44183c90c746e277b712ce89657a16f7357ba8113",
+      "retained_primary_sha256": [
+        "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c"
+      ],
+      "unresolved_review_state": "declared",
+      "unresolved": [
+        "No inference about other pilots or the treatment of particular incidents.",
+        "Human verification remains due."
+      ]
     }
   ]
 }

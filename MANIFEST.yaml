@@ -258,7 +258,7 @@ files:
 
   - path: data/examples/obligations/ai-authorized-rx-renewal.md
     role: obligation
-    hash: sha256:1c1c958c5b4e5748a1f7c5ed6ca48e9b0d5bb2690f34b88bad37b6ec014df492
+    hash: sha256:8c501ccdd2f0348b193b03ebd1c407643ba20fcd3c88e9cf893d73ed270fe782
     note: data/examples/obligations/ai-authorized-rx-renewal.md
 
   - path: data/examples/obligations/ai-defense-elimination.md
@@ -318,7 +318,7 @@ files:
 
   - path: data/examples/obligations/elizachat-phased-rollout.md
     role: obligation
-    hash: sha256:13cde226a2cf2eac0ab39fcef192fbf2df234a03169eaccc1d0f230b52290963
+    hash: sha256:45ef9092779fc066eb1e69f30d92b6ca3f3363d50e081282f7a179457f7a66dd
     note: data/examples/obligations/elizachat-phased-rollout.md
 
   - path: data/examples/obligations/elizachat-pre-access-disclosure-bundle.md
@@ -358,17 +358,17 @@ files:
 
   - path: data/examples/obligations/rma-end-of-term-report.md
     role: obligation
-    hash: sha256:89e3fab13db9f25e91739c403d61e49a4ea156e9981f5f90308b803ad96ff48d
+    hash: sha256:8cee0f6b0dbdca10ffe22fa27cf53820ba8ec6de120522216cfcb6484657a0c3
     note: data/examples/obligations/rma-end-of-term-report.md
 
   - path: data/examples/obligations/rma-hold-harmless-state.md
     role: obligation
-    hash: sha256:3ce13b00c8cb739e6e84bbf25a198488279879c81176d75cf7e6848241a5417a
+    hash: sha256:58f1907857cd0ecf9fe7c744cd5531a96aa538da5b66d8f081c689c89309fc0d
     note: data/examples/obligations/rma-hold-harmless-state.md
 
   - path: data/examples/obligations/rma-incident-notification-24hr.md
     role: obligation
-    hash: sha256:71225c15b25daadc963ff150a3d7c8f7440ddcf79786aacaf2c6e941edcdbe3a
+    hash: sha256:e4383fbdfa3c2ec192332825bfae365cc528dba2b2602f3918b107781c3d005d
     note: data/examples/obligations/rma-incident-notification-24hr.md
 
   - path: data/examples/obligations/rma-monthly-report-to-oaip.md
@@ -1183,6 +1183,11 @@ files:
     role: evidence
     hash: sha256:25b945b6450a190cfb760d0f34d7001ac939a2de9b805af138f1dcaf664806b7
     note: Dated clarification of Colorado SB 26-189 and Utah HB 320 legislative dates
+
+  - path: ops/evidence/issue-29-review-2026-12-30.md
+    role: evidence
+    hash: sha256:754bc4d11fe48603d92ee5d2fa4a710c1013b81301a1c2fe838b859bf32be450
+    note: Issue 29 overdue records and outstanding human review decisions
 
   - path: ops/evidence/sb332-qualification-successors-2026-12-30.md
     role: evidence

@@ -14,19 +14,18 @@ search_terms:
 
 ## Summary
 
-An RMA participant agrees to hold OAIP, the relevant Division, and their agents, officers, and employees harmless from any claims, liabilities, damages, losses, or expenses arising from the participant's work performed under the mitigation.
+Each participant agrees to hold the Office and the Division, including their agents, officers and employees, harmless from claims, liabilities, damages, losses or expenses arising from the activities specified in its agreement.
 
 ## What Counts
 
-- Full indemnification of the Office, the Division, and their agents/officers/employees
-- Coverage of claims, damages, losses, and expenses stemming from participant activity under the agreement
-- Continued indemnification through the agreement term and for acts committed during that term
+- ElizaChat, Dentacor and Doctronic cover participant work stemming from the mitigation granted in the agreement.
+- Legion covers services and technology the participant provides under its Proposal and that the mitigation enables.
 
 ## What Does Not Count
 
-- Indemnification limited only to negligence or willful acts
-- Carve-outs for claims arising from participant-controlled activities
+- The clauses do not cover every participant activity merely because it occurred during the agreement term.
+- These clauses alone do not establish a separate duty to defend or how long the obligation survives termination.
 
 ## Statute Anchors
 
-- Agreement-specific indemnification section (standard Article VIII/IX clause)
+ElizaChat VIII, Dentacor §8, Doctronic §8 and Legion §8.

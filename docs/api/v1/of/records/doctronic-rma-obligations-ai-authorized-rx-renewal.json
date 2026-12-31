@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/doctronic-rma-obligations-ai-authorized-rx-renewal.json",
   "pub:id": "doctronic-rma-obligations-ai-authorized-rx-renewal",
   "title": "AI-Authorized Prescription Renewal (Utah Pilot)",
-  "content": "During the mitigation period, a participant may use its AI technology to authorize the renewal of a verified prescription for a Utah resident and issue such prescriptions to a pharmacist licensed under Utah Code §58-17b. Mitigation applies solely to the renewal workflow described in the Proposal; it does not extend to new prescriptions, other services, or products outside the authorized scope.",
+  "content": "The Doctronic and Legion agreements each permit AI authorization of a Utah resident’s verified prescription renewal during the period specified in §2. Both require a Utah-licensed pharmacist under Utah Code §58-17b. The agreements alone do not establish that either pilot may operate today.",
   "created_by": [
     "https://publedge.org/term/doctronic-rma-obligations.json"
   ],
@@ -71,7 +71,9 @@
     "The current FAQ describes a general program allowance of up to two extensions; original Agreement Section 13 permits a single extension request. No new codification bridge, instrument amendment or extension decision was reviewed, and the source-specific wording remains distinct.",
     "This agent source-consistency candidate does not renew human Verified/Checked/last_verified or certify whole-record/current legal effect.",
     "Unchanged parts of a reviewed unit are retained,not blanket source/legal acceptance; lineage preserves prior accepted units and human reviews.",
-    "November1dated source observation: one robots and one canonical register200; selected Doctronic card equalsOct26,stillActive+initialOct24,2025-Oct24,2026term. No attributable extension/denial/termination/new-interval decision orqualifying link supplied by selected scope; actual present legal status remains unresolved and the existing temporal finding remains."
+    "November1dated source observation: one robots and one canonical register200; selected Doctronic card equalsOct26,stillActive+initialOct24,2025-Oct24,2026term. No attributable extension/denial/termination/new-interval decision orqualifying link supplied by selected scope; actual present legal status remains unresolved and the existing temporal finding remains.",
+    "No finding on commencement, renewal, subsequent amendments, approved phases or currently eligible medications.",
+    "Human verification remains due."
   ],
   "pub:source_review_state": "known-and-unknown",
   "pub:evidence_inputs": [
@@ -127,14 +129,20 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/ai-authorized-rx-renewal.md",
-      "native_file_sha256": "1c1c958c5b4e5748a1f7c5ed6ca48e9b0d5bb2690f34b88bad37b6ec014df492",
+      "native_file_sha256": "8c501ccdd2f0348b193b03ebd1c407643ba20fcd3c88e9cf893d73ed270fe782",
       "canonical_unit": null,
-      "canonical_sha256": "c191a4f4d9f8b79aaab2af65ff46a9e6fa4bc4b59fd114bbc8743da572049692",
-      "admission_status": "legacy-unreviewed",
-      "review_packet_sha256": null,
-      "retained_primary_sha256": null,
-      "unresolved_review_state": "unknown",
-      "unresolved": null
+      "canonical_sha256": "e8b476d3192d53cc348b3c7d67a4959b2fb57e524f360949cf03b6d3879ee10d",
+      "admission_status": "reviewed-changes",
+      "review_packet_sha256": "73bc8f8efef4c5c5b2e42fe1d83971f90caa72d214a36e040b08006d73d0074f",
+      "retained_primary_sha256": [
+        "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+      ],
+      "unresolved_review_state": "declared",
+      "unresolved": [
+        "No finding on commencement, renewal, subsequent amendments, approved phases or currently eligible medications.",
+        "Human verification remains due."
+      ]
     }
   ]
 }
