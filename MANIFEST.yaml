@@ -153,7 +153,7 @@ files:
 
   - path: data/examples/instruments/us-ut-legislature-statute-2024-sb149.md
     role: instrument
-    hash: sha256:6fb9a910496ef034a5b8b241d8859688cb39d2370fd3321b07649b32e3f49e2e
+    hash: sha256:78cf14505fbaca1ff08c41f131dd74d834cb0c7aabd277b32c06ffe601591c04
     note: data/examples/instruments/us-ut-legislature-statute-2024-sb149.md
 
   - path: data/examples/instruments/us-ut-legislature-statute-2025-hb452.md
@@ -353,7 +353,7 @@ files:
 
   - path: data/examples/obligations/named-prescriber-enforcement-forborne.md
     role: obligation
-    hash: sha256:a387cda4d9c8ae0c04a890f5cb8f665334ded7bf384cdab2048006bcd0818164
+    hash: sha256:df1bde2aa129992169d7fb7a2e8e67f63df4a166ebb54f6ae9637a2be552a6b2
     note: data/examples/obligations/named-prescriber-enforcement-forborne.md
 
   - path: data/examples/obligations/rma-data-security-63a-19-102.md
@@ -363,7 +363,7 @@ files:
 
   - path: data/examples/obligations/rma-end-of-term-report.md
     role: obligation
-    hash: sha256:8cee0f6b0dbdca10ffe22fa27cf53820ba8ec6de120522216cfcb6484657a0c3
+    hash: sha256:eb12cb52a79d3038878c9d4976b76c0be68fe05c2cd9c350aff3eb72eba0a3ed
     note: data/examples/obligations/rma-end-of-term-report.md
 
   - path: data/examples/obligations/rma-hold-harmless-state.md

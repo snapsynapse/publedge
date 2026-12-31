@@ -94,14 +94,9 @@
         "notes": "Office of AI Policy operational, §76-2-107 criminal mirror, §13-2-12 disclosure"
       },
       {
-        "milestone": "Boyd appointed",
-        "date": "2024-04-30",
-        "notes": "First Director, Office of AI Policy (unconfirmed: not in the enrolled bill or bill status page)"
-      },
-      {
         "milestone": "Amended by SB 226",
         "date": "2025-05-07",
-        "notes": "§13-2-12 repealed; disclosure moved to Chapter 75"
+        "notes": "§13-2-12 repealed. The enrolled disclosure provisions use Chapter 75 and the Utah Code uses Chapter 77."
       },
       {
         "milestone": "HB 452 effective",
@@ -133,7 +128,7 @@
       "https://le.utah.gov/~2024/bills/static/SB0149.html"
     ],
     "dateCreated": "2026-04-21",
-    "dateModified": "2026-09-23",
+    "dateModified": "2026-12-30",
     "datePublished": "2024-05-01",
     "author": {
       "@type": "https://w3id.org/semanticarts/ns/ontology/gist/SubCountryGovernment",

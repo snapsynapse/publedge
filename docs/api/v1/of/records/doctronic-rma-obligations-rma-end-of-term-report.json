@@ -26,7 +26,7 @@
   "@id": "https://publedge.org/obligation/doctronic-rma-obligations-rma-end-of-term-report.json",
   "pub:id": "doctronic-rma-obligations-rma-end-of-term-report",
   "title": "RMA — 30-Day End-Of-Term Report",
-  "content": "Each of the four agreements requires the participant to submit a written report to the Office no later than 30 days after the agreement’s end date. The required overview and the scope of incident and complaint reporting vary by agreement.",
+  "content": "ElizaChat, Dentacor, the initial Doctronic agreement and Legion each require the participant to submit a written report to the Office no later than 30 days after the agreement’s end date. The required overview and the scope of incident and complaint reporting vary by agreement.",
   "created_by": [
     "https://publedge.org/term/doctronic-rma-obligations.json"
   ],
@@ -72,7 +72,8 @@
     "November1dated source observation: one robots and one canonical register200; selected Doctronic card equalsOct26,stillActive+initialOct24,2025-Oct24,2026term. No attributable extension/denial/termination/new-interval decision orqualifying link supplied by selected scope; actual present legal status remains unresolved and the existing temporal finding remains.",
     "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported.",
     "No separate statutory deadline or permission to extend the filing period established here.",
-    "Human verification remains due."
+    "Human verification remains due.",
+    "Extension §20.E.4 uses a pre-expiry deadline. No conclusion about performance."
   ],
   "pub:source_review_state": "known-and-unknown",
   "pub:evidence_inputs": [
@@ -123,21 +124,23 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/rma-end-of-term-report.md",
-      "native_file_sha256": "8cee0f6b0dbdca10ffe22fa27cf53820ba8ec6de120522216cfcb6484657a0c3",
+      "native_file_sha256": "eb12cb52a79d3038878c9d4976b76c0be68fe05c2cd9c350aff3eb72eba0a3ed",
       "canonical_unit": null,
-      "canonical_sha256": "64d91f7944bb5f44058a5f81e68172ee8e3b533f166a40d713366bd8f91a9dc3",
+      "canonical_sha256": "ed738af0a3499a0a1bbf709a601c409a40170a3afcbe780ec76b2c131ca13807",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "99fb61c85fe5e672041567654d50b7037b0b0c95ce44a543705c68ad07663ffe",
+      "review_packet_sha256": "544d140b2d9bcac74fa6a74fd52b1a0e34907b6a32a879345760eabcc2bab2b7",
       "retained_primary_sha256": [
         "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be",
         "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c",
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+        "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
         "No separate statutory deadline or permission to extend the filing period established here.",
-        "Human verification remains due."
+        "Human verification remains due.",
+        "Extension §20.E.4 uses a pre-expiry deadline. No conclusion about performance."
       ]
     }
   ]

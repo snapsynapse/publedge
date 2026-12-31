@@ -6,7 +6,7 @@ group: permission
 status: draft
 lifecycle_status: operative
 last_verified: 2026-04-21
-modified: 2026-09-23
+modified: 2026-12-30
 search_terms:
   - named prescriber
   - enforcement forbearance
@@ -18,7 +18,9 @@ search_terms:
 
 ## Summary
 
-DOPL forgoes unlawful-conduct and unprofessional-conduct enforcement under §58-1-501(1)-(2) and related professional-licensing provisions against any provider who (1) acts solely as the named prescriber for AI-authorized renewals and (2) does not interact directly with a patient or other provider. Legion §16(D) adds a condition that the provider abides by the agreement and any agreement with the participant; Doctronic §15(D) states no such condition. The covered chapter provisions differ by agreement. Forbearance applies only to conduct authorized by the agreement.
+The initial Doctronic agreement (§15.D) covers providers employed or contracted by the participant. Legion (§16.D) includes affiliated professional entities or providers employed or contracted by the participant. In both cases the prescriber must rely on the participant’s AI solely as the named prescriber for renewals and have no direct interaction with a patient or other health care provider. Legion also requires compliance with the agreement and any agreement with the participant.
+
+Doctronic’s original clause cites §58-1-501(1) and (2). Legion limits that reference to (1)(a)(i), (d), (f) and (2)(a)(i), (a)(xiii). The Division’s forbearance extends only to the listed provisions and covered conduct. This mapping excludes the Doctronic extension and Legion’s separate supporting-services clause.
 
 ## What Counts
 

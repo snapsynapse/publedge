@@ -15,7 +15,7 @@ search_terms:
 
 ## Summary
 
-Each of the four agreements requires the participant to submit a written report to the Office no later than 30 days after the agreement’s end date. The required overview and the scope of incident and complaint reporting vary by agreement.
+ElizaChat, Dentacor, the initial Doctronic agreement and Legion each require the participant to submit a written report to the Office no later than 30 days after the agreement’s end date. The required overview and the scope of incident and complaint reporting vary by agreement.
 
 ## What Counts
 

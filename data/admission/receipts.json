@@ -3201,48 +3201,594 @@
       }
     },
     "data/examples/instruments/us-ut-legislature-statute-2024-sb149.md": {
-      "record_sha256": "c1aca07ba833a22c5029c1afa612bd5aff05a91c2a2e3d30309c12a4ba792235",
-      "baseline_sha256": "0fe5646a650e116e792630ba398902c7d089dffd51cbea531b6d2370fbb02cef",
+      "record_sha256": "2e1c3db72ef204f87f93632442390829e21ca03d78799122445f3a4d0a5b300c",
+      "baseline_sha256": "c1aca07ba833a22c5029c1afa612bd5aff05a91c2a2e3d30309c12a4ba792235",
       "whole_record": {
-        "before_sha256": "0fe5646a650e116e792630ba398902c7d089dffd51cbea531b6d2370fbb02cef",
-        "after_sha256": "c1aca07ba833a22c5029c1afa612bd5aff05a91c2a2e3d30309c12a4ba792235"
+        "before_sha256": "c1aca07ba833a22c5029c1afa612bd5aff05a91c2a2e3d30309c12a4ba792235",
+        "after_sha256": "2e1c3db72ef204f87f93632442390829e21ca03d78799122445f3a4d0a5b300c"
+      },
+      "supersedes": {
+        "packet_sha256": "4638f21fae0dfa0223ba78a611e37ad1d1c900807b53ff46a89832c0ba759e74",
+        "reason": "Separate enrolled and codified disclosure chapters and remove the unsupported appointment milestone.",
+        "receipt": {
+          "record_sha256": "c1aca07ba833a22c5029c1afa612bd5aff05a91c2a2e3d30309c12a4ba792235",
+          "baseline_sha256": "0fe5646a650e116e792630ba398902c7d089dffd51cbea531b6d2370fbb02cef",
+          "whole_record": {
+            "before_sha256": "0fe5646a650e116e792630ba398902c7d089dffd51cbea531b6d2370fbb02cef",
+            "after_sha256": "c1aca07ba833a22c5029c1afa612bd5aff05a91c2a2e3d30309c12a4ba792235"
+          },
+          "review": {
+            "actor_type": "human",
+            "actor": "Sam Rogers",
+            "reviewed_at": "2026-09-24T02:36:37Z",
+            "decision": "source-consistency-reviewed",
+            "human_approved": true,
+            "scope": "Human review and approval by Sam Rogers, attested in the Claude Code session on 2026-09-23, of source-consistency corrections prepared by an agent (Claude). Renews last_verified to 2026-09-23 on that basis. Agent preparation scope: Correct SB 149 Timeline introduction and Senate vote rows from the retained bill status page; mark the Boyd appointment row unconfirmed; recast the HB 452 row and bullet as a related, non-amending chapter; fix the civil/criminal locators, add the Chapter 70/72 numbering note, correct the prior 24-month term ceiling and the 2025-05-01 sunset from-date; replace the dead OAIP Learning Lab link with the retrieved OAIP home page; set modified. Earlier Talking Point review carried forward unchanged. Agent source-consistency correction only; does not renew last_verified, Verified rows, legal status or legal currentness.",
+            "packet_sha256": "4638f21fae0dfa0223ba78a611e37ad1d1c900807b53ff46a89832c0ba759e74"
+          },
+          "unresolved": [
+            "Boyd appointment date (2024-04-30) is not in the SB 149 enrolled copy or the retained bill status page; the row is kept but marked unconfirmed.",
+            "amended_by still lists us-ut-legislature-statute-2025-hb452 although HB 452 amends no section SB 149 enacted (it amends 13-2-1 and enacts Chapter 72a and 58-60-118). The schema relation was left for a human decision; the body text now states the non-amending relation.",
+            "The commerce.utah.gov/ai/learning-lab/ link (404 on 2026-09-24 per ops/evidence/utah-overdue-dispositions-2026-09-23.json url_checks) was replaced with the retrieved OAIP home page; whether a dedicated current Learning Lab page exists needs human confirmation.",
+            "That SB 149 is Laws of Utah 2024, Chapter 186 is inferred from HB 320 amendment citations, not stated in the SB 149 enrolled copy."
+          ],
+          "evidence": {
+            "sb149": {
+              "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
+              "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
+              "original": {
+                "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
+                "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
+              },
+              "acquisition": "retained_snapshot",
+              "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
+              "document_id": "Utah SB 149 (2024)",
+              "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2024 General Session enrolled copy",
+              "locator": "Long title and enacted Artificial Intelligence Policy Act provisions",
+              "excerpt": "creates the Office of Artificial Intelligence Policy (office) and a regulatory AI analysis",
+              "identity_excerpts": [
+                "ARTIFICIAL INTELLIGENCE AMENDMENTS"
+              ]
+            },
+            "sb226": {
+              "snapshot_path": "data/admission/sources/utah-sb226/SB0226-enrolled.txt",
+              "snapshot_sha256": "088cb7315787b8f1a2c999ab3cdf9527b10eae034d032c7912ad6530441f08d7",
+              "original": {
+                "path": "data/admission/sources/utah-sb226/SB0226-enrolled.pdf",
+                "sha256": "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8"
+              },
+              "acquisition": "retained_snapshot",
+              "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf",
+              "document_id": "Utah SB 226 (2025)",
+              "document_title": "Enrolled Copy S.B. 226 Artificial Intelligence Consumer Protection Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2025 General Session enrolled copy",
+              "locator": "Sections 13-75-103 and 13-75-104",
+              "excerpt": "13-75-103 (Effective 05/07/25). Required disclosures.",
+              "identity_excerpts": [
+                "Artificial Intelligence Consumer Protection Amendments"
+              ]
+            },
+            "hb452": {
+              "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
+              "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
+              "original": {
+                "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
+                "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
+              },
+              "acquisition": "retained_snapshot",
+              "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
+              "document_id": "Utah HB 452 (2025)",
+              "document_title": "Enrolled Copy H.B. 452 Artificial Intelligence Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2025 General Session enrolled copy",
+              "locator": "Chapter 72a enactment",
+              "excerpt": "13-72a-203 . Disclosure requirements.",
+              "identity_excerpts": [
+                "Artificial Intelligence Amendments"
+              ]
+            },
+            "sb332": {
+              "snapshot_path": "data/admission/sources/utah-sb332/SB0332-enrolled.txt",
+              "snapshot_sha256": "2db8a28ce75c50fd5e19b4db5453a1d7b61e6c515243466ff4927e17c0d5cc0a",
+              "original": {
+                "path": "data/admission/sources/utah-sb332/SB0332-enrolled.pdf",
+                "sha256": "40fc7c8eb86e26fe4c8529dec31ee94c740ab9bb221640fb1ee7dab0d7301884"
+              },
+              "acquisition": "retained_snapshot",
+              "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0332.pdf",
+              "document_id": "Utah SB 332 (2025)",
+              "document_title": "Enrolled Copy S.B. 332 Artificial Intelligence Revisions",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2025 General Session enrolled copy",
+              "locator": "Section 63I-2-213 repeal date",
+              "excerpt": "extends the repeal date of the Artificial Intelligence Policy Act to July 1, 2027.",
+              "identity_excerpts": [
+                "Artificial Intelligence Revisions"
+              ]
+            },
+            "hb320": {
+              "snapshot_path": "data/admission/sources/utah-hb320/HB0320-enrolled.txt",
+              "snapshot_sha256": "5887b8a936ee0f8c13ceafc678cf0467464b7609841870c0cf3f613f0b5b8310",
+              "original": {
+                "path": "data/admission/sources/utah-hb320/HB0320-enrolled.pdf",
+                "sha256": "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
+              },
+              "acquisition": "retained_snapshot",
+              "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf",
+              "document_id": "Utah HB 320 (2026)",
+              "document_title": "Enrolled Copy H.B. 320 Office of Artificial Intelligence Policy Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2026 General Session enrolled copy",
+              "locator": "Sections 13-72-401 through 13-72-403",
+              "excerpt": "The office may grant up to two extensions for any regulatory mitigation or joint",
+              "identity_excerpts": [
+                "Office of Artificial Intelligence Policy Amendments"
+              ]
+            },
+            "status_introduced": {
+              "official_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
+              "snapshot_path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.txt",
+              "snapshot_sha256": "0a4bbd42f4970021907e36ba30bde7d7ba9a7b5000a611dde7d2f83b94b72e99",
+              "original": {
+                "path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.html",
+                "sha256": "02db4dfb7fcc9c536f4aa7e006458da3ed0ba3567a7cc4478db9e3d5c3195514"
+              },
+              "acquisition": "primary_retrieval",
+              "retrieval": {
+                "http_status": 200,
+                "retrieved_at": "2026-09-24T02:10:40Z",
+                "final_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
+                "content_type": "text/html",
+                "redirects": 0,
+                "bytes": 48574,
+                "server_last_modified": "Tue, 01 Jul 2025 16:05:38 GMT"
+              },
+              "document_id": "Utah SB 149 (2024) bill status page",
+              "document_title": "S.B. 149 Artificial Intelligence Amendments (bill status)",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "official bill status page",
+              "version": "le.utah.gov static status page retrieved 2026-09-24",
+              "locator": "Bill Status / Votes rows dated 1/25/2024 and 1/26/2024",
+              "excerpt": "1/26/2024\nSenate/ 1st reading (Introduced)\nSenate Rules Committee",
+              "identity_excerpts": [
+                "S.B. 149 Artificial Intelligence Amendments",
+                "2024 General Session"
+              ]
+            },
+            "status_numbered": {
+              "official_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
+              "snapshot_path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.txt",
+              "snapshot_sha256": "0a4bbd42f4970021907e36ba30bde7d7ba9a7b5000a611dde7d2f83b94b72e99",
+              "original": {
+                "path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.html",
+                "sha256": "02db4dfb7fcc9c536f4aa7e006458da3ed0ba3567a7cc4478db9e3d5c3195514"
+              },
+              "acquisition": "primary_retrieval",
+              "retrieval": {
+                "http_status": 200,
+                "retrieved_at": "2026-09-24T02:10:40Z",
+                "final_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
+                "content_type": "text/html",
+                "redirects": 0,
+                "bytes": 48574,
+                "server_last_modified": "Tue, 01 Jul 2025 16:05:38 GMT"
+              },
+              "document_id": "Utah SB 149 (2024) bill status page",
+              "document_title": "S.B. 149 Artificial Intelligence Amendments (bill status)",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "official bill status page",
+              "version": "le.utah.gov static status page retrieved 2026-09-24",
+              "locator": "Bill Status / Votes row dated 1/25/2024",
+              "excerpt": "1/25/2024\nNumbered Bill Publicly Distributed",
+              "identity_excerpts": [
+                "S.B. 149 Artificial Intelligence Amendments",
+                "2024 General Session"
+              ]
+            },
+            "status_senate_2nd": {
+              "official_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
+              "snapshot_path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.txt",
+              "snapshot_sha256": "0a4bbd42f4970021907e36ba30bde7d7ba9a7b5000a611dde7d2f83b94b72e99",
+              "original": {
+                "path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.html",
+                "sha256": "02db4dfb7fcc9c536f4aa7e006458da3ed0ba3567a7cc4478db9e3d5c3195514"
+              },
+              "acquisition": "primary_retrieval",
+              "retrieval": {
+                "http_status": 200,
+                "retrieved_at": "2026-09-24T02:10:40Z",
+                "final_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
+                "content_type": "text/html",
+                "redirects": 0,
+                "bytes": 48574,
+                "server_last_modified": "Tue, 01 Jul 2025 16:05:38 GMT"
+              },
+              "document_id": "Utah SB 149 (2024) bill status page",
+              "document_title": "S.B. 149 Artificial Intelligence Amendments (bill status)",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "official bill status page",
+              "version": "le.utah.gov static status page retrieved 2026-09-24",
+              "locator": "Bill Status / Votes row 2/12/2024 (2:37:26 PM)",
+              "excerpt": "2/12/2024 (2:37:26 PM)\nSenate/ passed 2nd reading\nSenate 3rd Reading Calendar\n22 0 7",
+              "identity_excerpts": [
+                "S.B. 149 Artificial Intelligence Amendments",
+                "2024 General Session"
+              ]
+            },
+            "status_senate_3rd": {
+              "official_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
+              "snapshot_path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.txt",
+              "snapshot_sha256": "0a4bbd42f4970021907e36ba30bde7d7ba9a7b5000a611dde7d2f83b94b72e99",
+              "original": {
+                "path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.html",
+                "sha256": "02db4dfb7fcc9c536f4aa7e006458da3ed0ba3567a7cc4478db9e3d5c3195514"
+              },
+              "acquisition": "primary_retrieval",
+              "retrieval": {
+                "http_status": 200,
+                "retrieved_at": "2026-09-24T02:10:40Z",
+                "final_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
+                "content_type": "text/html",
+                "redirects": 0,
+                "bytes": 48574,
+                "server_last_modified": "Tue, 01 Jul 2025 16:05:38 GMT"
+              },
+              "document_id": "Utah SB 149 (2024) bill status page",
+              "document_title": "S.B. 149 Artificial Intelligence Amendments (bill status)",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "official bill status page",
+              "version": "le.utah.gov static status page retrieved 2026-09-24",
+              "locator": "Bill Status / Votes row 2/13/2024 (11:50:33 AM)",
+              "excerpt": "2/13/2024 (11:50:33 AM)\nSenate/ passed 3rd reading\nClerk of the House\n26 0 3",
+              "identity_excerpts": [
+                "S.B. 149 Artificial Intelligence Amendments",
+                "2024 General Session"
+              ]
+            },
+            "sb149_civil": {
+              "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
+              "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
+              "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
+              "original": {
+                "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
+                "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
+              },
+              "acquisition": "retained_snapshot",
+              "document_id": "Utah SB 149 (2024)",
+              "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2024 General Session enrolled copy",
+              "locator": "Section 1, Utah Code 13-2-12(2), p3 lines 65-66",
+              "excerpt": "(2) It is not a defense to the violation of any statute administered and enforced by the\n66        division, as described in Section 13-2-1, that generative artificial intelligence:",
+              "identity_excerpts": [
+                "ARTIFICIAL INTELLIGENCE AMENDMENTS"
+              ]
+            },
+            "sb149_chapter70": {
+              "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
+              "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
+              "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
+              "original": {
+                "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
+                "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
+              },
+              "acquisition": "retained_snapshot",
+              "document_id": "Utah SB 149 (2024)",
+              "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2024 General Session enrolled copy",
+              "locator": "Section 11, Utah Code 63I-2-213(3), p18 line 583",
+              "excerpt": "(3) Title 13, Chapter 70, Artificial Intelligence Act, is repealed on May 1, 2025.",
+              "identity_excerpts": [
+                "ARTIFICIAL INTELLIGENCE AMENDMENTS"
+              ]
+            },
+            "sb149_single_extension": {
+              "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
+              "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
+              "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
+              "original": {
+                "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
+                "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
+              },
+              "acquisition": "retained_snapshot",
+              "document_id": "Utah SB 149 (2024)",
+              "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2024 General Session enrolled copy",
+              "locator": "Section 10, Utah Code 13-70-305(2), p18 line 574",
+              "excerpt": "A participant may request a single 12-month extension for participation in the learning",
+              "identity_excerpts": [
+                "ARTIFICIAL INTELLIGENCE AMENDMENTS"
+              ]
+            },
+            "sb332_repeal": {
+              "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0332.pdf",
+              "snapshot_path": "data/admission/sources/utah-sb332/SB0332-enrolled.txt",
+              "snapshot_sha256": "2db8a28ce75c50fd5e19b4db5453a1d7b61e6c515243466ff4927e17c0d5cc0a",
+              "original": {
+                "path": "data/admission/sources/utah-sb332/SB0332-enrolled.pdf",
+                "sha256": "40fc7c8eb86e26fe4c8529dec31ee94c740ab9bb221640fb1ee7dab0d7301884"
+              },
+              "acquisition": "retained_snapshot",
+              "document_id": "Utah SB 332 (2025)",
+              "document_title": "Enrolled Copy S.B. 332 Artificial Intelligence Revisions",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2025 General Session enrolled copy",
+              "locator": "Section 1, Utah Code 63I-2-213(5), p2 lines 30-31",
+              "excerpt": "(5) Title 13, Chapter 72, Artificial Intelligence Policy Act, is repealed [May] July 1, [2025]",
+              "identity_excerpts": [
+                "Artificial Intelligence Revisions"
+              ]
+            },
+            "sb226_repeal": {
+              "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf",
+              "snapshot_path": "data/admission/sources/utah-sb226/SB0226-enrolled.txt",
+              "snapshot_sha256": "088cb7315787b8f1a2c999ab3cdf9527b10eae034d032c7912ad6530441f08d7",
+              "original": {
+                "path": "data/admission/sources/utah-sb226/SB0226-enrolled.pdf",
+                "sha256": "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8"
+              },
+              "acquisition": "retained_snapshot",
+              "document_id": "Utah SB 226 (2025)",
+              "document_title": "Enrolled Copy S.B. 226 Artificial Intelligence Consumer Protection Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2025 General Session enrolled copy",
+              "locator": "Section 7, Utah Code 63I-2-213(5), p6 lines 181-182",
+              "excerpt": "(5) Title 13, Chapter 72, Artificial Intelligence Policy Act, is repealed [May 1, 2025] July 1,",
+              "identity_excerpts": [
+                "Artificial Intelligence Consumer Protection Amendments"
+              ]
+            },
+            "hb320_codified": {
+              "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf",
+              "snapshot_path": "data/admission/sources/utah-hb320/HB0320-enrolled.txt",
+              "snapshot_sha256": "5887b8a936ee0f8c13ceafc678cf0467464b7609841870c0cf3f613f0b5b8310",
+              "original": {
+                "path": "data/admission/sources/utah-hb320/HB0320-enrolled.pdf",
+                "sha256": "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
+              },
+              "acquisition": "retained_snapshot",
+              "document_id": "Utah HB 320 (2026)",
+              "document_title": "Enrolled Copy H.B. 320 Office of Artificial Intelligence Policy Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2026 General Session enrolled copy",
+              "locator": "Utah Code Sections Affected, p1 line 20",
+              "excerpt": "13-72-101, as enacted by Laws of Utah 2024, Chapter 186",
+              "identity_excerpts": [
+                "Office of Artificial Intelligence Policy Amendments"
+              ]
+            },
+            "hb320_two_extensions": {
+              "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf",
+              "snapshot_path": "data/admission/sources/utah-hb320/HB0320-enrolled.txt",
+              "snapshot_sha256": "5887b8a936ee0f8c13ceafc678cf0467464b7609841870c0cf3f613f0b5b8310",
+              "original": {
+                "path": "data/admission/sources/utah-hb320/HB0320-enrolled.pdf",
+                "sha256": "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
+              },
+              "acquisition": "retained_snapshot",
+              "document_id": "Utah HB 320 (2026)",
+              "document_title": "Enrolled Copy H.B. 320 Office of Artificial Intelligence Policy Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2026 General Session enrolled copy",
+              "locator": "Section 6, Utah Code 13-72-403(4), p8 lines 244-245",
+              "excerpt": "The office may grant up to two extensions for any regulatory mitigation or joint",
+              "identity_excerpts": [
+                "Office of Artificial Intelligence Policy Amendments"
+              ]
+            },
+            "hb452_sections_affected": {
+              "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
+              "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
+              "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
+              "original": {
+                "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
+                "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
+              },
+              "acquisition": "retained_snapshot",
+              "document_id": "Utah HB 452 (2025)",
+              "document_title": "Enrolled Copy H.B. 452 Artificial Intelligence Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2025 General Session enrolled copy",
+              "locator": "Utah Code Sections Affected, p1 lines 23-26",
+              "excerpt": "AMENDS:\n24        13-2-1, as last amended by Laws of Utah 2024, Chapter 132\n25    ENACTS:\n26        13-72a-101, Utah Code Annotated 1953",
+              "identity_excerpts": [
+                "Artificial Intelligence Amendments"
+              ]
+            },
+            "hb452_crossref": {
+              "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
+              "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
+              "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
+              "original": {
+                "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
+                "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
+              },
+              "acquisition": "retained_snapshot",
+              "document_id": "Utah HB 452 (2025)",
+              "document_title": "Enrolled Copy H.B. 452 Artificial Intelligence Amendments",
+              "issuing_body": "Utah State Legislature",
+              "document_type": "enacted legislation",
+              "version": "2025 General Session enrolled copy",
+              "locator": "Section 2, Utah Code 13-72a-101(1), p3 line 89",
+              "excerpt": "\"Artificial intelligence\" means the same as that term is defined in Section 13-72-101.",
+              "identity_excerpts": [
+                "Artificial Intelligence Amendments"
+              ]
+            },
+            "oaip_home": {
+              "official_url": "https://commerce.utah.gov/ai/",
+              "snapshot_path": "data/admission/sources/oaip-pilots/OAIP-AI-Home-2026-09-24.txt",
+              "snapshot_sha256": "8a86df5aec4d2c3cd1d7e1aec45577c61f12e04e0df11fec1cb6d1ef05e61062",
+              "original": {
+                "path": "data/admission/sources/oaip-pilots/OAIP-AI-Home-2026-09-24.html",
+                "sha256": "8b9be8a722a44067aa49121a01729188bad79262843a01b21dc9e37ed7c7f42b"
+              },
+              "acquisition": "primary_retrieval",
+              "retrieval": {
+                "http_status": 200,
+                "retrieved_at": "2026-09-24T02:10:40Z",
+                "final_url": "https://commerce.utah.gov/ai/",
+                "content_type": "text/html; charset=UTF-8",
+                "redirects": 0,
+                "bytes": 132890,
+                "server_last_modified": "Fri, 04 Sep 2026 07:18:27 GMT"
+              },
+              "document_id": "Utah OAIP home page",
+              "document_title": "AI Home - commerce.utah.gov",
+              "issuing_body": "Utah Department of Commerce, Office of Artificial Intelligence Policy",
+              "document_type": "official agency web page",
+              "version": "commerce.utah.gov/ai/ retrieved 2026-09-24",
+              "locator": "Page body, Our Mission paragraph",
+              "excerpt": "The Office of Artificial Intelligence Policy is dedicated to regulating the bleeding edge of AI.",
+              "identity_excerpts": [
+                "AI Home - commerce.utah.gov"
+              ]
+            }
+          },
+          "units": {
+            "metadata:last_verified": {
+              "before_sha256": "e690a9db34a506022ddcf5d28c9159f07399430eedcb1db905f601ca73e1a743",
+              "after_sha256": "203550de69fd32247aa59c67343c1ec7437181af7576b6b4a0750aca2b15d62b",
+              "candidate_content": "2026-09-23",
+              "reason": "Human reviewer renews verification after reviewing the corrected record against its retained sources.",
+              "qualifications": {
+                "scope": "Whole-record source-consistency review against the retained sources cited in this receipt.",
+                "exceptions": "Items listed as unresolved remain unverified; review does not certify legal currentness beyond the cited sources.",
+                "time": "Reviewed 2026-09-23."
+              },
+              "evidence": [
+                "sb149"
+              ]
+            },
+            "metadata:modified": {
+              "before_sha256": "e690a9db34a506022ddcf5d28c9159f07399430eedcb1db905f601ca73e1a743",
+              "after_sha256": "203550de69fd32247aa59c67343c1ec7437181af7576b6b4a0750aca2b15d62b",
+              "candidate_content": "2026-09-23",
+              "reason": "Record the date of this bounded source-backed correction without renewing legal currentness.",
+              "qualifications": {
+                "scope": "This record edit only.",
+                "exceptions": "No last_verified, legal status or currentness renewal is accepted by this review.",
+                "time": "Correction reviewed September 24, 2026 UTC against retained sources."
+              },
+              "evidence": [
+                "sb149",
+                "status_senate_3rd"
+              ]
+            },
+            "section:Timeline/text": {
+              "before_sha256": "ebf841fff57f44783d2c74badcf8f1381dcaa56d8dcdffb5efeaac9a012566eb",
+              "after_sha256": "3c8f3c9fc855d7497b6712f41e54a2994e2d1827fc25c9cd7b50295037a7fb93",
+              "candidate_content": "| Milestone | Date | Notes |\n|-----------|------|-------|\n| Introduced | 2024-01-26 | Senate 1st reading, to Senate Rules Committee (numbered and publicly distributed 2024-01-25) |\n| Senate passed | 2024-02-13 | 26-0-3 on 3rd reading (2nd reading 2024-02-12, 22-0-7) |\n| House passed | 2024-02-28 | 73-0-2 |\n| Governor Signed | 2024-03-13 | Gov. Cox |\n| Effective | 2024-05-01 | Office of AI Policy operational, §76-2-107 criminal mirror, §13-2-12 disclosure |\n| Boyd appointed | 2024-04-30 | First Director, Office of AI Policy (unconfirmed: not in the enrolled bill or bill status page) |\n| Amended by SB 226 | 2025-05-07 | §13-2-12 repealed; disclosure moved to Chapter 75 |\n| HB 452 effective | 2025-05-07 | Related Chapter 72a (mental health chatbots) enacted; HB 452 amends no section SB 149 enacted |\n| Amended by HB 320 | 2026-05-06 | Chapter 72 restructured; Learning Lab + JIA instrument added |\n| Chapter 72 sunset | 2027-07-01 | Office + Lab + agreements expire unless extended |\n\n---",
+              "reason": "Correct the Introduced and Senate passed rows to the status page (1st reading 2024-01-26; 3rd reading 2024-02-13, 26-0-3), mark the Boyd row unconfirmed, and recast HB 452 as a related chapter, since HB 452 amends 13-2-1 and enacts Chapter 72a only.",
+              "qualifications": {
+                "scope": "SB 149 legislative history rows and the HB 452 relation row.",
+                "exceptions": "Boyd appointment remains unconfirmed; other dates (SB 226, HB 320, sunset) are unchanged and not re-reviewed beyond the cited bills.",
+                "time": "Status page retrieved 2026-09-24; enrolled copies 2024-2026."
+              },
+              "evidence": [
+                "status_introduced",
+                "status_numbered",
+                "status_senate_2nd",
+                "status_senate_3rd",
+                "hb452_sections_affected"
+              ]
+            },
+            "section:Summary/text": {
+              "before_sha256": "9cbacc9bc0c0aa57f1b51e35681438b656bf75866c47ead90be39bc781e0a0ac",
+              "after_sha256": "34d826187ad610d6bcf34888dd57f4e4529e9ec6dab60d0e5a9abeb64348e8f7",
+              "candidate_content": "SB 149 established Utah's AI policy architecture: the Office of Artificial Intelligence Policy (OAIP), the Artificial Intelligence Learning Laboratory (regulatory mitigation program), a generative AI disclosure requirement for consumer transactions (§13-2-12), and statutory treatment of AI-assisted violations in civil (§13-2-12(2)) and criminal (§76-2-107) contexts. The enrolled bill numbered the new chapter Title 13, Chapter 70; it is codified as Chapter 72, the chapter number later bills amend.\n\nKey provisions have been substantially amended or supplemented by subsequent legislation:\n- **SB 226 (2025)** repealed §13-2-12 and re-enacted the disclosure framework as Chapter 75 with a narrower \"clear and unambiguous request\" trigger and a safe-harbor for outset+throughout disclosure.\n- **HB 452 (2025)** added the related Chapter 72a for mental health chatbot suppliers, including disclosure and data-protection requirements. It cross-references Chapter 72 definitions but amends no section SB 149 enacted.\n- **HB 320 (2026)** restructured Chapter 72, added the Joint Interpretation Agreement instrument, and extended the maximum agreement term from 24 months (12 plus a single 12-month extension) to 36 months (12 plus up to two 12-month extensions).\n- **SB 332 (2025)** extended the Chapter 72 sunset from 2025-05-01 to 2027-07-01; SB 226 (2025) made the same §63I-2-213 amendment.\n\nFor the consolidated obligations matrix across the full Utah AI stack, see [everyailaw.com/regulation/utah-sb149](https://everyailaw.com/regulation/utah-sb149/).",
+              "reason": "Cite 13-2-12(2) for the civil rule, note the enrolled Chapter 70 numbering later cited as Chapter 72, qualify HB 452 as non-amending, correct the prior term ceiling to 24 months and the pre-SB 332 sunset to 2025-05-01, and note SB 226 made the same repeal-date amendment.",
+              "qualifications": {
+                "scope": "Utah SB 149 enrolled copy, its le.utah.gov bill status page, and the later Utah bills named in the record.",
+                "exceptions": "No nationwide comparison, legal status or relationship-field change is accepted; amended_by is unchanged.",
+                "time": "SB 149 effective 2024-05-01; later bills 2025-2026; reviewed September 24, 2026 UTC."
+              },
+              "evidence": [
+                "sb149",
+                "sb149_civil",
+                "sb149_chapter70",
+                "sb149_single_extension",
+                "sb226",
+                "sb226_repeal",
+                "sb332",
+                "sb332_repeal",
+                "hb320",
+                "hb320_codified",
+                "hb320_two_extensions",
+                "hb452",
+                "hb452_crossref"
+              ]
+            },
+            "section:Summary/subsection:Talking Point/text": {
+              "before_sha256": "73f6e739312aa2039325dbf78c9ad2a0cbca500f8e03d3570617fc1054caaebf",
+              "after_sha256": "e7ded560198e8883a990626e89efb7a18f50575f4549e58db5c2819aad1ce7fd",
+              "candidate_content": "> \"Utah SB 149 (2024) created OAIP and the Learning Lab. Later legislation moved the disclosure framework, added mental-health-chatbot rules and Joint Interpretation Agreements, and expanded potential agreement duration through extensions.\"",
+              "reason": "Remove unsupported nationwide comparative language while retaining the source-supported Utah statutory description.",
+              "qualifications": {
+                "scope": "Utah SB 149 source-supported Utah provisions only.",
+                "exceptions": "No last_verified, legal status, effective date, relationship, obligation, or nationwide comparison is accepted by this review.",
+                "time": "Historical enactment source retained; wording correction reviewed September 12, 2026."
+              },
+              "evidence": [
+                "sb149",
+                "sb226",
+                "hb452",
+                "sb332",
+                "hb320"
+              ]
+            },
+            "section:Summary/subsection:Sources/text": {
+              "before_sha256": "cbfce15b614c2551f5e33c10a5477c554abd257340b91bb79960f2c923d402fa",
+              "after_sha256": "ba7c0b00626a5f9071161f9560744ef4f7cd3d734722d4d419dbf2d5f3c82554",
+              "candidate_content": "- [SB 149 Bill Text (le.utah.gov)](https://le.utah.gov/~2024/bills/static/SB0149.html)\n- [EveryAILaw — Utah AI Stack](https://everyailaw.com/regulation/utah-sb149/)\n- [Utah Office of Artificial Intelligence Policy](https://commerce.utah.gov/ai/)",
+              "reason": "Replace the dead OAIP Learning Lab link with the official OAIP home page that returned HTTP 200 and describes the office.",
+              "qualifications": {
+                "scope": "Sources link list only.",
+                "exceptions": "Does not assert a current Learning Lab page exists.",
+                "time": "OAIP home page retrieved 2026-09-24."
+              },
+              "evidence": [
+                "oaip_home"
+              ]
+            }
+          }
+        }
       },
       "review": {
-        "actor_type": "human",
-        "actor": "Sam Rogers",
-        "reviewed_at": "2026-09-24T02:36:37Z",
+        "actor_type": "agent",
+        "actor": "Codex",
+        "reviewed_at": "2026-12-31T06:10:11.264Z",
+        "human_approved": false,
         "decision": "source-consistency-reviewed",
-        "human_approved": true,
-        "scope": "Human review and approval by Sam Rogers, attested in the Claude Code session on 2026-09-23, of source-consistency corrections prepared by an agent (Claude). Renews last_verified to 2026-09-23 on that basis. Agent preparation scope: Correct SB 149 Timeline introduction and Senate vote rows from the retained bill status page; mark the Boyd appointment row unconfirmed; recast the HB 452 row and bullet as a related, non-amending chapter; fix the civil/criminal locators, add the Chapter 70/72 numbering note, correct the prior 24-month term ceiling and the 2025-05-01 sunset from-date; replace the dead OAIP Learning Lab link with the retrieved OAIP home page; set modified. Earlier Talking Point review carried forward unchanged. Agent source-consistency correction only; does not renew last_verified, Verified rows, legal status or legal currentness.",
-        "packet_sha256": "4638f21fae0dfa0223ba78a611e37ad1d1c900807b53ff46a89832c0ba759e74"
+        "scope": "Separate enrolled and codified disclosure chapters and remove the unsupported appointment milestone.",
+        "packet_sha256": "74eb3c4aeda5b5014b26f898641f94fa89c73f99f5e50bb1f4907836827b614e"
       },
       "unresolved": [
         "Boyd appointment date (2024-04-30) is not in the SB 149 enrolled copy or the retained bill status page; the row is kept but marked unconfirmed.",
         "amended_by still lists us-ut-legislature-statute-2025-hb452 although HB 452 amends no section SB 149 enacted (it amends 13-2-1 and enacts Chapter 72a and 58-60-118). The schema relation was left for a human decision; the body text now states the non-amending relation.",
         "The commerce.utah.gov/ai/learning-lab/ link (404 on 2026-09-24 per ops/evidence/utah-overdue-dispositions-2026-09-23.json url_checks) was replaced with the retrieved OAIP home page; whether a dedicated current Learning Lab page exists needs human confirmation.",
-        "That SB 149 is Laws of Utah 2024, Chapter 186 is inferred from HB 320 amendment citations, not stated in the SB 149 enrolled copy."
+        "That SB 149 is Laws of Utah 2024, Chapter 186 is inferred from HB 320 amendment citations, not stated in the SB 149 enrolled copy.",
+        "No finding on the appointment date."
       ],
       "evidence": {
-        "sb149": {
-          "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
-          "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
-          "original": {
-            "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
-            "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
-          },
-          "acquisition": "retained_snapshot",
-          "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
-          "document_id": "Utah SB 149 (2024)",
-          "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2024 General Session enrolled copy",
-          "locator": "Long title and enacted Artificial Intelligence Policy Act provisions",
-          "excerpt": "creates the Office of Artificial Intelligence Policy (office) and a regulatory AI analysis",
-          "identity_excerpts": [
-            "ARTIFICIAL INTELLIGENCE AMENDMENTS"
-          ]
-        },
         "sb226": {
           "snapshot_path": "data/admission/sources/utah-sb226/SB0226-enrolled.txt",
           "snapshot_sha256": "088cb7315787b8f1a2c999ab3cdf9527b10eae034d032c7912ad6530441f08d7",
@@ -3263,367 +3809,27 @@
             "Artificial Intelligence Consumer Protection Amendments"
           ]
         },
-        "hb452": {
-          "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
-          "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
+        "chapter": {
+          "snapshot_path": "data/admission/sources/utah-sb226/2026-10-15/chapter77.txt",
+          "snapshot_sha256": "90cbca8fe0dbde70774b71ee087e1d0160fdd9ad3fb0e28c9879b798e4ba9c53",
           "original": {
-            "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
-            "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
+            "path": "data/admission/sources/utah-sb226/2026-10-15/chapter77.pdf",
+            "sha256": "4c97f7617a282ea8083c87ea04ffe547128640bd6129d4dc7f7526f7287496ef"
           },
+          "official_url": "https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.pdf",
+          "document_title": "Utah Code Chapter 77",
+          "document_id": "Utah Code Chapter 77",
+          "issuing_body": "Utah Legislature",
+          "document_type": "enacted statute",
+          "version": "2026-11-24 retained publisher version; SHA-256 4c97f7617a282e",
           "acquisition": "retained_snapshot",
-          "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
-          "document_id": "Utah HB 452 (2025)",
-          "document_title": "Enrolled Copy H.B. 452 Artificial Intelligence Amendments",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2025 General Session enrolled copy",
-          "locator": "Chapter 72a enactment",
-          "excerpt": "13-72a-203 . Disclosure requirements.",
           "identity_excerpts": [
-            "Artificial Intelligence Amendments"
-          ]
+            "Liability for violation of consumer protection law"
+          ],
+          "locator": "Current Utah Code 13-77-102",
+          "excerpt": "13-77-102 Liability for violation of consumer protection law.\nIt is not a defense to the violation of any statute administered and enforced by the division under\n     Section 13-2-102 that generative artificial intelligence:\n     (1) made the violative statement;\n     (2) undertook the violative act; or\n     (3) was used in furtherance of the violation.\n\n    Amended by Chapter 95, 2026 General Session\n\n    13-77-103 Required disclosures.\n    (1)\n      (a) A supplier that uses generative artificial intelligence to interact with an individual in connection\n          with a consumer transaction shall disclose to the individual that the individual is interacting\n          with generative artificial intelligence and not a human, if the individual asks or otherwise"
         },
-        "sb332": {
-          "snapshot_path": "data/admission/sources/utah-sb332/SB0332-enrolled.txt",
-          "snapshot_sha256": "2db8a28ce75c50fd5e19b4db5453a1d7b61e6c515243466ff4927e17c0d5cc0a",
-          "original": {
-            "path": "data/admission/sources/utah-sb332/SB0332-enrolled.pdf",
-            "sha256": "40fc7c8eb86e26fe4c8529dec31ee94c740ab9bb221640fb1ee7dab0d7301884"
-          },
-          "acquisition": "retained_snapshot",
-          "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0332.pdf",
-          "document_id": "Utah SB 332 (2025)",
-          "document_title": "Enrolled Copy S.B. 332 Artificial Intelligence Revisions",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2025 General Session enrolled copy",
-          "locator": "Section 63I-2-213 repeal date",
-          "excerpt": "extends the repeal date of the Artificial Intelligence Policy Act to July 1, 2027.",
-          "identity_excerpts": [
-            "Artificial Intelligence Revisions"
-          ]
-        },
-        "hb320": {
-          "snapshot_path": "data/admission/sources/utah-hb320/HB0320-enrolled.txt",
-          "snapshot_sha256": "5887b8a936ee0f8c13ceafc678cf0467464b7609841870c0cf3f613f0b5b8310",
-          "original": {
-            "path": "data/admission/sources/utah-hb320/HB0320-enrolled.pdf",
-            "sha256": "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
-          },
-          "acquisition": "retained_snapshot",
-          "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf",
-          "document_id": "Utah HB 320 (2026)",
-          "document_title": "Enrolled Copy H.B. 320 Office of Artificial Intelligence Policy Amendments",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2026 General Session enrolled copy",
-          "locator": "Sections 13-72-401 through 13-72-403",
-          "excerpt": "The office may grant up to two extensions for any regulatory mitigation or joint",
-          "identity_excerpts": [
-            "Office of Artificial Intelligence Policy Amendments"
-          ]
-        },
-        "status_introduced": {
-          "official_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-          "snapshot_path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.txt",
-          "snapshot_sha256": "0a4bbd42f4970021907e36ba30bde7d7ba9a7b5000a611dde7d2f83b94b72e99",
-          "original": {
-            "path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.html",
-            "sha256": "02db4dfb7fcc9c536f4aa7e006458da3ed0ba3567a7cc4478db9e3d5c3195514"
-          },
-          "acquisition": "primary_retrieval",
-          "retrieval": {
-            "http_status": 200,
-            "retrieved_at": "2026-09-24T02:10:40Z",
-            "final_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-            "content_type": "text/html",
-            "redirects": 0,
-            "bytes": 48574,
-            "server_last_modified": "Tue, 01 Jul 2025 16:05:38 GMT"
-          },
-          "document_id": "Utah SB 149 (2024) bill status page",
-          "document_title": "S.B. 149 Artificial Intelligence Amendments (bill status)",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "official bill status page",
-          "version": "le.utah.gov static status page retrieved 2026-09-24",
-          "locator": "Bill Status / Votes rows dated 1/25/2024 and 1/26/2024",
-          "excerpt": "1/26/2024\nSenate/ 1st reading (Introduced)\nSenate Rules Committee",
-          "identity_excerpts": [
-            "S.B. 149 Artificial Intelligence Amendments",
-            "2024 General Session"
-          ]
-        },
-        "status_numbered": {
-          "official_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-          "snapshot_path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.txt",
-          "snapshot_sha256": "0a4bbd42f4970021907e36ba30bde7d7ba9a7b5000a611dde7d2f83b94b72e99",
-          "original": {
-            "path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.html",
-            "sha256": "02db4dfb7fcc9c536f4aa7e006458da3ed0ba3567a7cc4478db9e3d5c3195514"
-          },
-          "acquisition": "primary_retrieval",
-          "retrieval": {
-            "http_status": 200,
-            "retrieved_at": "2026-09-24T02:10:40Z",
-            "final_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-            "content_type": "text/html",
-            "redirects": 0,
-            "bytes": 48574,
-            "server_last_modified": "Tue, 01 Jul 2025 16:05:38 GMT"
-          },
-          "document_id": "Utah SB 149 (2024) bill status page",
-          "document_title": "S.B. 149 Artificial Intelligence Amendments (bill status)",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "official bill status page",
-          "version": "le.utah.gov static status page retrieved 2026-09-24",
-          "locator": "Bill Status / Votes row dated 1/25/2024",
-          "excerpt": "1/25/2024\nNumbered Bill Publicly Distributed",
-          "identity_excerpts": [
-            "S.B. 149 Artificial Intelligence Amendments",
-            "2024 General Session"
-          ]
-        },
-        "status_senate_2nd": {
-          "official_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-          "snapshot_path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.txt",
-          "snapshot_sha256": "0a4bbd42f4970021907e36ba30bde7d7ba9a7b5000a611dde7d2f83b94b72e99",
-          "original": {
-            "path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.html",
-            "sha256": "02db4dfb7fcc9c536f4aa7e006458da3ed0ba3567a7cc4478db9e3d5c3195514"
-          },
-          "acquisition": "primary_retrieval",
-          "retrieval": {
-            "http_status": 200,
-            "retrieved_at": "2026-09-24T02:10:40Z",
-            "final_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-            "content_type": "text/html",
-            "redirects": 0,
-            "bytes": 48574,
-            "server_last_modified": "Tue, 01 Jul 2025 16:05:38 GMT"
-          },
-          "document_id": "Utah SB 149 (2024) bill status page",
-          "document_title": "S.B. 149 Artificial Intelligence Amendments (bill status)",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "official bill status page",
-          "version": "le.utah.gov static status page retrieved 2026-09-24",
-          "locator": "Bill Status / Votes row 2/12/2024 (2:37:26 PM)",
-          "excerpt": "2/12/2024 (2:37:26 PM)\nSenate/ passed 2nd reading\nSenate 3rd Reading Calendar\n22 0 7",
-          "identity_excerpts": [
-            "S.B. 149 Artificial Intelligence Amendments",
-            "2024 General Session"
-          ]
-        },
-        "status_senate_3rd": {
-          "official_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-          "snapshot_path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.txt",
-          "snapshot_sha256": "0a4bbd42f4970021907e36ba30bde7d7ba9a7b5000a611dde7d2f83b94b72e99",
-          "original": {
-            "path": "data/admission/sources/utah-sb149/SB0149-status-2026-09-24.html",
-            "sha256": "02db4dfb7fcc9c536f4aa7e006458da3ed0ba3567a7cc4478db9e3d5c3195514"
-          },
-          "acquisition": "primary_retrieval",
-          "retrieval": {
-            "http_status": 200,
-            "retrieved_at": "2026-09-24T02:10:40Z",
-            "final_url": "https://le.utah.gov/~2024/bills/static/SB0149.html",
-            "content_type": "text/html",
-            "redirects": 0,
-            "bytes": 48574,
-            "server_last_modified": "Tue, 01 Jul 2025 16:05:38 GMT"
-          },
-          "document_id": "Utah SB 149 (2024) bill status page",
-          "document_title": "S.B. 149 Artificial Intelligence Amendments (bill status)",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "official bill status page",
-          "version": "le.utah.gov static status page retrieved 2026-09-24",
-          "locator": "Bill Status / Votes row 2/13/2024 (11:50:33 AM)",
-          "excerpt": "2/13/2024 (11:50:33 AM)\nSenate/ passed 3rd reading\nClerk of the House\n26 0 3",
-          "identity_excerpts": [
-            "S.B. 149 Artificial Intelligence Amendments",
-            "2024 General Session"
-          ]
-        },
-        "sb149_civil": {
-          "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
-          "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
-          "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
-          "original": {
-            "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
-            "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
-          },
-          "acquisition": "retained_snapshot",
-          "document_id": "Utah SB 149 (2024)",
-          "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2024 General Session enrolled copy",
-          "locator": "Section 1, Utah Code 13-2-12(2), p3 lines 65-66",
-          "excerpt": "(2) It is not a defense to the violation of any statute administered and enforced by the\n66        division, as described in Section 13-2-1, that generative artificial intelligence:",
-          "identity_excerpts": [
-            "ARTIFICIAL INTELLIGENCE AMENDMENTS"
-          ]
-        },
-        "sb149_chapter70": {
-          "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
-          "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
-          "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
-          "original": {
-            "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
-            "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
-          },
-          "acquisition": "retained_snapshot",
-          "document_id": "Utah SB 149 (2024)",
-          "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2024 General Session enrolled copy",
-          "locator": "Section 11, Utah Code 63I-2-213(3), p18 line 583",
-          "excerpt": "(3) Title 13, Chapter 70, Artificial Intelligence Act, is repealed on May 1, 2025.",
-          "identity_excerpts": [
-            "ARTIFICIAL INTELLIGENCE AMENDMENTS"
-          ]
-        },
-        "sb149_single_extension": {
-          "official_url": "https://le.utah.gov/Session/2024/bills/enrolled/SB0149.pdf",
-          "snapshot_path": "data/admission/sources/utah-sb149/SB0149-enrolled.txt",
-          "snapshot_sha256": "0a85408fb06d18d8a6fd3ce2db74c19e86c17c84d9c375daecb5a0b3eece8d86",
-          "original": {
-            "path": "data/admission/sources/utah-sb149/SB0149-enrolled.pdf",
-            "sha256": "bfa2cca6c0a5a1f6e8c7ab123127d7c0263ef8f5f5a582672c8185af6c865835"
-          },
-          "acquisition": "retained_snapshot",
-          "document_id": "Utah SB 149 (2024)",
-          "document_title": "Enrolled Copy S.B. 149 Artificial Intelligence Amendments",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2024 General Session enrolled copy",
-          "locator": "Section 10, Utah Code 13-70-305(2), p18 line 574",
-          "excerpt": "A participant may request a single 12-month extension for participation in the learning",
-          "identity_excerpts": [
-            "ARTIFICIAL INTELLIGENCE AMENDMENTS"
-          ]
-        },
-        "sb332_repeal": {
-          "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0332.pdf",
-          "snapshot_path": "data/admission/sources/utah-sb332/SB0332-enrolled.txt",
-          "snapshot_sha256": "2db8a28ce75c50fd5e19b4db5453a1d7b61e6c515243466ff4927e17c0d5cc0a",
-          "original": {
-            "path": "data/admission/sources/utah-sb332/SB0332-enrolled.pdf",
-            "sha256": "40fc7c8eb86e26fe4c8529dec31ee94c740ab9bb221640fb1ee7dab0d7301884"
-          },
-          "acquisition": "retained_snapshot",
-          "document_id": "Utah SB 332 (2025)",
-          "document_title": "Enrolled Copy S.B. 332 Artificial Intelligence Revisions",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2025 General Session enrolled copy",
-          "locator": "Section 1, Utah Code 63I-2-213(5), p2 lines 30-31",
-          "excerpt": "(5) Title 13, Chapter 72, Artificial Intelligence Policy Act, is repealed [May] July 1, [2025]",
-          "identity_excerpts": [
-            "Artificial Intelligence Revisions"
-          ]
-        },
-        "sb226_repeal": {
-          "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf",
-          "snapshot_path": "data/admission/sources/utah-sb226/SB0226-enrolled.txt",
-          "snapshot_sha256": "088cb7315787b8f1a2c999ab3cdf9527b10eae034d032c7912ad6530441f08d7",
-          "original": {
-            "path": "data/admission/sources/utah-sb226/SB0226-enrolled.pdf",
-            "sha256": "279184eb1ee69adb7c9ada3e29763f9766b0705c87770b6330c13bada07c60e8"
-          },
-          "acquisition": "retained_snapshot",
-          "document_id": "Utah SB 226 (2025)",
-          "document_title": "Enrolled Copy S.B. 226 Artificial Intelligence Consumer Protection Amendments",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2025 General Session enrolled copy",
-          "locator": "Section 7, Utah Code 63I-2-213(5), p6 lines 181-182",
-          "excerpt": "(5) Title 13, Chapter 72, Artificial Intelligence Policy Act, is repealed [May 1, 2025] July 1,",
-          "identity_excerpts": [
-            "Artificial Intelligence Consumer Protection Amendments"
-          ]
-        },
-        "hb320_codified": {
-          "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf",
-          "snapshot_path": "data/admission/sources/utah-hb320/HB0320-enrolled.txt",
-          "snapshot_sha256": "5887b8a936ee0f8c13ceafc678cf0467464b7609841870c0cf3f613f0b5b8310",
-          "original": {
-            "path": "data/admission/sources/utah-hb320/HB0320-enrolled.pdf",
-            "sha256": "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
-          },
-          "acquisition": "retained_snapshot",
-          "document_id": "Utah HB 320 (2026)",
-          "document_title": "Enrolled Copy H.B. 320 Office of Artificial Intelligence Policy Amendments",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2026 General Session enrolled copy",
-          "locator": "Utah Code Sections Affected, p1 line 20",
-          "excerpt": "13-72-101, as enacted by Laws of Utah 2024, Chapter 186",
-          "identity_excerpts": [
-            "Office of Artificial Intelligence Policy Amendments"
-          ]
-        },
-        "hb320_two_extensions": {
-          "official_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf",
-          "snapshot_path": "data/admission/sources/utah-hb320/HB0320-enrolled.txt",
-          "snapshot_sha256": "5887b8a936ee0f8c13ceafc678cf0467464b7609841870c0cf3f613f0b5b8310",
-          "original": {
-            "path": "data/admission/sources/utah-hb320/HB0320-enrolled.pdf",
-            "sha256": "d27d659781af84c97cfffb677089c1f91711edd76b47c692be3adb62380e1211"
-          },
-          "acquisition": "retained_snapshot",
-          "document_id": "Utah HB 320 (2026)",
-          "document_title": "Enrolled Copy H.B. 320 Office of Artificial Intelligence Policy Amendments",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2026 General Session enrolled copy",
-          "locator": "Section 6, Utah Code 13-72-403(4), p8 lines 244-245",
-          "excerpt": "The office may grant up to two extensions for any regulatory mitigation or joint",
-          "identity_excerpts": [
-            "Office of Artificial Intelligence Policy Amendments"
-          ]
-        },
-        "hb452_sections_affected": {
-          "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
-          "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
-          "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
-          "original": {
-            "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
-            "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
-          },
-          "acquisition": "retained_snapshot",
-          "document_id": "Utah HB 452 (2025)",
-          "document_title": "Enrolled Copy H.B. 452 Artificial Intelligence Amendments",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2025 General Session enrolled copy",
-          "locator": "Utah Code Sections Affected, p1 lines 23-26",
-          "excerpt": "AMENDS:\n24        13-2-1, as last amended by Laws of Utah 2024, Chapter 132\n25    ENACTS:\n26        13-72a-101, Utah Code Annotated 1953",
-          "identity_excerpts": [
-            "Artificial Intelligence Amendments"
-          ]
-        },
-        "hb452_crossref": {
-          "official_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf",
-          "snapshot_path": "data/admission/sources/utah-hb452/HB0452-enrolled.txt",
-          "snapshot_sha256": "1223a7bd0156baa3d35ce2f93e71df811de442c5e12e4535caceb332595db481",
-          "original": {
-            "path": "data/admission/sources/utah-hb452/HB0452-enrolled.pdf",
-            "sha256": "4a46dfa2524603d0ae5b90b9941c755206c19b16b269add496f55191749c4e9f"
-          },
-          "acquisition": "retained_snapshot",
-          "document_id": "Utah HB 452 (2025)",
-          "document_title": "Enrolled Copy H.B. 452 Artificial Intelligence Amendments",
-          "issuing_body": "Utah State Legislature",
-          "document_type": "enacted legislation",
-          "version": "2025 General Session enrolled copy",
-          "locator": "Section 2, Utah Code 13-72a-101(1), p3 line 89",
-          "excerpt": "\"Artificial intelligence\" means the same as that term is defined in Section 13-72-101.",
-          "identity_excerpts": [
-            "Artificial Intelligence Amendments"
-          ]
-        },
-        "oaip_home": {
+        "office": {
           "official_url": "https://commerce.utah.gov/ai/",
           "snapshot_path": "data/admission/sources/oaip-pilots/OAIP-AI-Home-2026-09-24.txt",
           "snapshot_sha256": "8a86df5aec4d2c3cd1d7e1aec45577c61f12e04e0df11fec1cb6d1ef05e61062",
@@ -3654,109 +3860,52 @@
         }
       },
       "units": {
-        "metadata:last_verified": {
-          "before_sha256": "e690a9db34a506022ddcf5d28c9159f07399430eedcb1db905f601ca73e1a743",
-          "after_sha256": "203550de69fd32247aa59c67343c1ec7437181af7576b6b4a0750aca2b15d62b",
-          "candidate_content": "2026-09-23",
-          "reason": "Human reviewer renews verification after reviewing the corrected record against its retained sources.",
-          "qualifications": {
-            "scope": "Whole-record source-consistency review against the retained sources cited in this receipt.",
-            "exceptions": "Items listed as unresolved remain unverified; review does not certify legal currentness beyond the cited sources.",
-            "time": "Reviewed 2026-09-23."
-          },
-          "evidence": [
-            "sb149"
-          ]
-        },
         "metadata:modified": {
-          "before_sha256": "e690a9db34a506022ddcf5d28c9159f07399430eedcb1db905f601ca73e1a743",
-          "after_sha256": "203550de69fd32247aa59c67343c1ec7437181af7576b6b4a0750aca2b15d62b",
-          "candidate_content": "2026-09-23",
-          "reason": "Record the date of this bounded source-backed correction without renewing legal currentness.",
+          "before_sha256": "203550de69fd32247aa59c67343c1ec7437181af7576b6b4a0750aca2b15d62b",
+          "after_sha256": "fd2b1a0695eb23c1db5d89f75b3e7ce54df2ae341fac8cc9a1be0acab97395df",
+          "candidate_content": "2026-12-30",
+          "reason": "Separate enrolled and codified disclosure chapters and remove the unsupported appointment milestone.",
           "qualifications": {
-            "scope": "This record edit only.",
-            "exceptions": "No last_verified, legal status or currentness renewal is accepted by this review.",
-            "time": "Correction reviewed September 24, 2026 UTC against retained sources."
+            "scope": "Separate enrolled and codified disclosure chapters and remove the unsupported appointment milestone.",
+            "exceptions": "No finding on the appointment date.",
+            "time": "December 30, 2026 review. Each provision and agreement retains its separate term."
           },
           "evidence": [
-            "sb149",
-            "status_senate_3rd"
+            "sb226",
+            "chapter",
+            "office"
           ]
         },
         "section:Timeline/text": {
-          "before_sha256": "ebf841fff57f44783d2c74badcf8f1381dcaa56d8dcdffb5efeaac9a012566eb",
-          "after_sha256": "3c8f3c9fc855d7497b6712f41e54a2994e2d1827fc25c9cd7b50295037a7fb93",
-          "candidate_content": "| Milestone | Date | Notes |\n|-----------|------|-------|\n| Introduced | 2024-01-26 | Senate 1st reading, to Senate Rules Committee (numbered and publicly distributed 2024-01-25) |\n| Senate passed | 2024-02-13 | 26-0-3 on 3rd reading (2nd reading 2024-02-12, 22-0-7) |\n| House passed | 2024-02-28 | 73-0-2 |\n| Governor Signed | 2024-03-13 | Gov. Cox |\n| Effective | 2024-05-01 | Office of AI Policy operational, §76-2-107 criminal mirror, §13-2-12 disclosure |\n| Boyd appointed | 2024-04-30 | First Director, Office of AI Policy (unconfirmed: not in the enrolled bill or bill status page) |\n| Amended by SB 226 | 2025-05-07 | §13-2-12 repealed; disclosure moved to Chapter 75 |\n| HB 452 effective | 2025-05-07 | Related Chapter 72a (mental health chatbots) enacted; HB 452 amends no section SB 149 enacted |\n| Amended by HB 320 | 2026-05-06 | Chapter 72 restructured; Learning Lab + JIA instrument added |\n| Chapter 72 sunset | 2027-07-01 | Office + Lab + agreements expire unless extended |\n\n---",
-          "reason": "Correct the Introduced and Senate passed rows to the status page (1st reading 2024-01-26; 3rd reading 2024-02-13, 26-0-3), mark the Boyd row unconfirmed, and recast HB 452 as a related chapter, since HB 452 amends 13-2-1 and enacts Chapter 72a only.",
+          "before_sha256": "3c8f3c9fc855d7497b6712f41e54a2994e2d1827fc25c9cd7b50295037a7fb93",
+          "after_sha256": "361e7fdcb0bcf8509b371eaa31385b85cb3b35de94e1b8ac4a9ee29122b53bff",
+          "candidate_content": "| Milestone | Date | Notes |\n|-----------|------|-------|\n| Introduced | 2024-01-26 | Senate 1st reading, to Senate Rules Committee (numbered and publicly distributed 2024-01-25) |\n| Senate passed | 2024-02-13 | 26-0-3 on 3rd reading (2nd reading 2024-02-12, 22-0-7) |\n| House passed | 2024-02-28 | 73-0-2 |\n| Governor Signed | 2024-03-13 | Gov. Cox |\n| Effective | 2024-05-01 | Office of AI Policy operational, §76-2-107 criminal mirror, §13-2-12 disclosure |\n| Amended by SB 226 | 2025-05-07 | §13-2-12 repealed. The enrolled disclosure provisions use Chapter 75 and the Utah Code uses Chapter 77. |\n| HB 452 effective | 2025-05-07 | Related Chapter 72a (mental health chatbots) enacted; HB 452 amends no section SB 149 enacted |\n| Amended by HB 320 | 2026-05-06 | Chapter 72 restructured; Learning Lab + JIA instrument added |\n| Chapter 72 sunset | 2027-07-01 | Office + Lab + agreements expire unless extended |\n\n---",
+          "reason": "Separate enrolled and codified disclosure chapters and remove the unsupported appointment milestone.",
           "qualifications": {
-            "scope": "SB 149 legislative history rows and the HB 452 relation row.",
-            "exceptions": "Boyd appointment remains unconfirmed; other dates (SB 226, HB 320, sunset) are unchanged and not re-reviewed beyond the cited bills.",
-            "time": "Status page retrieved 2026-09-24; enrolled copies 2024-2026."
+            "scope": "Separate enrolled and codified disclosure chapters and remove the unsupported appointment milestone.",
+            "exceptions": "No finding on the appointment date.",
+            "time": "December 30, 2026 review. Each provision and agreement retains its separate term."
           },
           "evidence": [
-            "status_introduced",
-            "status_numbered",
-            "status_senate_2nd",
-            "status_senate_3rd",
-            "hb452_sections_affected"
+            "sb226",
+            "chapter",
+            "office"
           ]
         },
         "section:Summary/text": {
-          "before_sha256": "9cbacc9bc0c0aa57f1b51e35681438b656bf75866c47ead90be39bc781e0a0ac",
-          "after_sha256": "34d826187ad610d6bcf34888dd57f4e4529e9ec6dab60d0e5a9abeb64348e8f7",
-          "candidate_content": "SB 149 established Utah's AI policy architecture: the Office of Artificial Intelligence Policy (OAIP), the Artificial Intelligence Learning Laboratory (regulatory mitigation program), a generative AI disclosure requirement for consumer transactions (§13-2-12), and statutory treatment of AI-assisted violations in civil (§13-2-12(2)) and criminal (§76-2-107) contexts. The enrolled bill numbered the new chapter Title 13, Chapter 70; it is codified as Chapter 72, the chapter number later bills amend.\n\nKey provisions have been substantially amended or supplemented by subsequent legislation:\n- **SB 226 (2025)** repealed §13-2-12 and re-enacted the disclosure framework as Chapter 75 with a narrower \"clear and unambiguous request\" trigger and a safe-harbor for outset+throughout disclosure.\n- **HB 452 (2025)** added the related Chapter 72a for mental health chatbot suppliers, including disclosure and data-protection requirements. It cross-references Chapter 72 definitions but amends no section SB 149 enacted.\n- **HB 320 (2026)** restructured Chapter 72, added the Joint Interpretation Agreement instrument, and extended the maximum agreement term from 24 months (12 plus a single 12-month extension) to 36 months (12 plus up to two 12-month extensions).\n- **SB 332 (2025)** extended the Chapter 72 sunset from 2025-05-01 to 2027-07-01; SB 226 (2025) made the same §63I-2-213 amendment.\n\nFor the consolidated obligations matrix across the full Utah AI stack, see [everyailaw.com/regulation/utah-sb149](https://everyailaw.com/regulation/utah-sb149/).",
-          "reason": "Cite 13-2-12(2) for the civil rule, note the enrolled Chapter 70 numbering later cited as Chapter 72, qualify HB 452 as non-amending, correct the prior term ceiling to 24 months and the pre-SB 332 sunset to 2025-05-01, and note SB 226 made the same repeal-date amendment.",
+          "before_sha256": "34d826187ad610d6bcf34888dd57f4e4529e9ec6dab60d0e5a9abeb64348e8f7",
+          "after_sha256": "8137937e2a7a3f077197768baf6b6871300bbc02d3a6cb5dc5de754ed1665617",
+          "candidate_content": "SB 149 established Utah's AI policy architecture: the Office of Artificial Intelligence Policy (OAIP), the Artificial Intelligence Learning Laboratory (regulatory mitigation program), a generative AI disclosure requirement for consumer transactions (§13-2-12), and statutory treatment of AI-assisted violations in civil (§13-2-12(2)) and criminal (§76-2-107) contexts. The enrolled bill numbered the new chapter Title 13, Chapter 70; it is codified as Chapter 72, the chapter number later bills amend.\n\nKey provisions have been substantially amended or supplemented by subsequent legislation:\n- **SB 226 (2025)** repealed §13-2-12 and re-enacted the disclosure framework (enrolled Chapter 75, codified Chapter 77) with a narrower \"clear and unambiguous request\" trigger and a safe-harbor for outset+throughout disclosure.\n- **HB 452 (2025)** added the related Chapter 72a for mental health chatbot suppliers, including disclosure and data-protection requirements. It cross-references Chapter 72 definitions but amends no section SB 149 enacted.\n- **HB 320 (2026)** restructured Chapter 72, added the Joint Interpretation Agreement instrument, and extended the maximum agreement term from 24 months (12 plus a single 12-month extension) to 36 months (12 plus up to two 12-month extensions).\n- **SB 332 (2025)** extended the Chapter 72 sunset from 2025-05-01 to 2027-07-01; SB 226 (2025) made the same §63I-2-213 amendment.\n\nFor the consolidated obligations matrix across the full Utah AI stack, see [everyailaw.com/regulation/utah-sb149](https://everyailaw.com/regulation/utah-sb149/).",
+          "reason": "Separate enrolled and codified disclosure chapters and remove the unsupported appointment milestone.",
           "qualifications": {
-            "scope": "Utah SB 149 enrolled copy, its le.utah.gov bill status page, and the later Utah bills named in the record.",
-            "exceptions": "No nationwide comparison, legal status or relationship-field change is accepted; amended_by is unchanged.",
-            "time": "SB 149 effective 2024-05-01; later bills 2025-2026; reviewed September 24, 2026 UTC."
+            "scope": "Separate enrolled and codified disclosure chapters and remove the unsupported appointment milestone.",
+            "exceptions": "No finding on the appointment date.",
+            "time": "December 30, 2026 review. Each provision and agreement retains its separate term."
           },
           "evidence": [
-            "sb149",
-            "sb149_civil",
-            "sb149_chapter70",
-            "sb149_single_extension",
             "sb226",
-            "sb226_repeal",
-            "sb332",
-            "sb332_repeal",
-            "hb320",
-            "hb320_codified",
-            "hb320_two_extensions",
-            "hb452",
-            "hb452_crossref"
-          ]
-        },
-        "section:Summary/subsection:Talking Point/text": {
-          "before_sha256": "73f6e739312aa2039325dbf78c9ad2a0cbca500f8e03d3570617fc1054caaebf",
-          "after_sha256": "e7ded560198e8883a990626e89efb7a18f50575f4549e58db5c2819aad1ce7fd",
-          "candidate_content": "> \"Utah SB 149 (2024) created OAIP and the Learning Lab. Later legislation moved the disclosure framework, added mental-health-chatbot rules and Joint Interpretation Agreements, and expanded potential agreement duration through extensions.\"",
-          "reason": "Remove unsupported nationwide comparative language while retaining the source-supported Utah statutory description.",
-          "qualifications": {
-            "scope": "Utah SB 149 source-supported Utah provisions only.",
-            "exceptions": "No last_verified, legal status, effective date, relationship, obligation, or nationwide comparison is accepted by this review.",
-            "time": "Historical enactment source retained; wording correction reviewed September 12, 2026."
-          },
-          "evidence": [
-            "sb149",
-            "sb226",
-            "hb452",
-            "sb332",
-            "hb320"
-          ]
-        },
-        "section:Summary/subsection:Sources/text": {
-          "before_sha256": "cbfce15b614c2551f5e33c10a5477c554abd257340b91bb79960f2c923d402fa",
-          "after_sha256": "ba7c0b00626a5f9071161f9560744ef4f7cd3d734722d4d419dbf2d5f3c82554",
-          "candidate_content": "- [SB 149 Bill Text (le.utah.gov)](https://le.utah.gov/~2024/bills/static/SB0149.html)\n- [EveryAILaw — Utah AI Stack](https://everyailaw.com/regulation/utah-sb149/)\n- [Utah Office of Artificial Intelligence Policy](https://commerce.utah.gov/ai/)",
-          "reason": "Replace the dead OAIP Learning Lab link with the official OAIP home page that returned HTTP 200 and describes the office.",
-          "qualifications": {
-            "scope": "Sources link list only.",
-            "exceptions": "Does not assert a current Learning Lab page exists.",
-            "time": "OAIP home page retrieved 2026-09-24."
-          },
-          "evidence": [
-            "oaip_home"
+            "chapter",
+            "office"
           ]
         }
       }
@@ -7380,23 +7529,232 @@
       }
     },
     "data/examples/obligations/named-prescriber-enforcement-forborne.md": {
-      "record_sha256": "7dc4b7ad687deab2b549477c9e6f9630e149d7276ad1b2a14e5792a23ad39a2e",
-      "baseline_sha256": "3efcdd6116bdcae121cc7aa3a01540886abcc8f1c02fd41381410d06eeae01b2",
+      "record_sha256": "78dceeb49d667ff9918f5f350a9f6b3d6b1a05c3dfd3508fad4be7752e40ea8a",
+      "baseline_sha256": "7dc4b7ad687deab2b549477c9e6f9630e149d7276ad1b2a14e5792a23ad39a2e",
       "whole_record": {
-        "before_sha256": "3efcdd6116bdcae121cc7aa3a01540886abcc8f1c02fd41381410d06eeae01b2",
-        "after_sha256": "7dc4b7ad687deab2b549477c9e6f9630e149d7276ad1b2a14e5792a23ad39a2e"
+        "before_sha256": "7dc4b7ad687deab2b549477c9e6f9630e149d7276ad1b2a14e5792a23ad39a2e",
+        "after_sha256": "78dceeb49d667ff9918f5f350a9f6b3d6b1a05c3dfd3508fad4be7752e40ea8a"
+      },
+      "supersedes": {
+        "packet_sha256": "a0c3843be94bb884536528046719eb207d6b40ff0e8ab6bb43e4c49a484dbf75",
+        "reason": "Limit named-prescriber coverage to the listed parties and provisions.",
+        "receipt": {
+          "record_sha256": "7dc4b7ad687deab2b549477c9e6f9630e149d7276ad1b2a14e5792a23ad39a2e",
+          "baseline_sha256": "3efcdd6116bdcae121cc7aa3a01540886abcc8f1c02fd41381410d06eeae01b2",
+          "whole_record": {
+            "before_sha256": "3efcdd6116bdcae121cc7aa3a01540886abcc8f1c02fd41381410d06eeae01b2",
+            "after_sha256": "7dc4b7ad687deab2b549477c9e6f9630e149d7276ad1b2a14e5792a23ad39a2e"
+          },
+          "review": {
+            "actor_type": "agent",
+            "actor": "Claude source-consistency correction review",
+            "reviewed_at": "2026-09-24T02:17:00Z",
+            "decision": "source-consistency-reviewed",
+            "scope": "Separated the Doctronic 15.D and Legion 16.D named-prescriber chapter lists and conditions instead of one merged list, plus the modified date. Does not renew last_verified or legal currentness.",
+            "packet_sha256": "a0c3843be94bb884536528046719eb207d6b40ff0e8ab6bb43e4c49a484dbf75"
+          },
+          "unresolved": [
+            "The Doctronic signed text cites 59-67-502 and 59-70a-503, which appear to be typographical errors for chapter 58 provisions; reproduced as written with [sic].",
+            "This agent review does not renew last_verified or authenticate human review."
+          ],
+          "evidence": {
+            "legion_16D": {
+              "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+              "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+              "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+              "original": {
+                "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+                "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+              },
+              "acquisition": "primary_retrieval",
+              "retrieval": {
+                "http_status": 200,
+                "retrieved_at": "2026-09-24T02:10:38Z",
+                "final_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+                "content_type": "application/pdf"
+              },
+              "document_id": "Legion Health Regulatory Mitigation Agreement",
+              "document_title": "Agreement between the Office of Artificial Intelligence Policy, Legion Health PA, Legion Health, Inc., and the Division of Professional Licensing",
+              "issuing_body": "Utah Office of Artificial Intelligence Policy and Utah Division of Professional Licensing",
+              "document_type": "signed agreement",
+              "version": "signed March 18-19, 2026; OCR text of retrieved PDF",
+              "locator": "Schedule A Section 16.D.2 (PDF p.10; 58-31b confirmed on page image)",
+              "excerpt": "58-67-501-503, and 58-68-501-503, for unlawful or unprofessional",
+              "identity_excerpts": [
+                "LEGION HEALTH PA, LEGION HEALTH, INC., AND THE DIVISION OF"
+              ]
+            },
+            "legion_16D_condition": {
+              "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+              "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+              "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+              "original": {
+                "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+                "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+              },
+              "acquisition": "primary_retrieval",
+              "retrieval": {
+                "http_status": 200,
+                "retrieved_at": "2026-09-24T02:10:38Z",
+                "final_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+                "content_type": "application/pdf"
+              },
+              "document_id": "Legion Health Regulatory Mitigation Agreement",
+              "document_title": "Agreement between the Office of Artificial Intelligence Policy, Legion Health PA, Legion Health, Inc., and the Division of Professional Licensing",
+              "issuing_body": "Utah Office of Artificial Intelligence Policy and Utah Division of Professional Licensing",
+              "document_type": "signed agreement",
+              "version": "signed March 18-19, 2026; OCR text of retrieved PDF",
+              "locator": "Schedule A Section 16.D (PDF p.10)",
+              "excerpt": "professional entity or provider employed or contracted by Participant who (1) abides by the",
+              "identity_excerpts": [
+                "LEGION HEALTH PA, LEGION HEALTH, INC., AND THE DIVISION OF"
+              ]
+            },
+            "legion_16E": {
+              "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+              "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+              "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+              "original": {
+                "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+                "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+              },
+              "acquisition": "primary_retrieval",
+              "retrieval": {
+                "http_status": 200,
+                "retrieved_at": "2026-09-24T02:10:38Z",
+                "final_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+                "content_type": "application/pdf"
+              },
+              "document_id": "Legion Health Regulatory Mitigation Agreement",
+              "document_title": "Agreement between the Office of Artificial Intelligence Policy, Legion Health PA, Legion Health, Inc., and the Division of Professional Licensing",
+              "issuing_body": "Utah Office of Artificial Intelligence Policy and Utah Division of Professional Licensing",
+              "document_type": "signed agreement",
+              "version": "signed March 18-19, 2026; OCR text of retrieved PDF",
+              "locator": "Schedule A Section 16.E.2 (PDF p.11)",
+              "excerpt": "58-31b-501-503, 58-60-109-111, 58-61-501-503, 58-67-501-503, 58-68-501-503, and",
+              "identity_excerpts": [
+                "LEGION HEALTH PA, LEGION HEALTH, INC., AND THE DIVISION OF"
+              ]
+            },
+            "doctronic_15D": {
+              "snapshot_path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.txt",
+              "snapshot_sha256": "5c3b3a54fd01a88472f6e28a1ae43d88e84f71534387e6c602f77169f8252044",
+              "original": {
+                "path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.pdf",
+                "sha256": "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+              },
+              "acquisition": "retained_snapshot",
+              "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
+              "document_id": "Doctronic Regulatory Mitigation Agreement",
+              "document_title": "DRAFT AGREEMENT BETWEEN THE OFFICE OF ARTIFICIAL INTELLIGENCE POLICY, DOCTRONIC, LLC, AND THE DIVISION OF PROFESSIONAL LICENSING",
+              "issuing_body": "Utah Office of Artificial Intelligence Policy and Utah Division of Professional Licensing",
+              "document_type": "signed agreement",
+              "version": "signed October 23-24, 2025",
+              "locator": "Schedule A Section 15.D",
+              "excerpt": "contracted by Participant who (1) acts in reliance on Participant's artificial intelligence technology to",
+              "identity_excerpts": [
+                "DRAFT AGREEMENT BETWEEN THE OFFICE OF ARTIFICIAL INTELLIGENCE"
+              ]
+            },
+            "doctronic_15D_cites": {
+              "snapshot_path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.txt",
+              "snapshot_sha256": "5c3b3a54fd01a88472f6e28a1ae43d88e84f71534387e6c602f77169f8252044",
+              "original": {
+                "path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.pdf",
+                "sha256": "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+              },
+              "acquisition": "retained_snapshot",
+              "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
+              "document_id": "Doctronic Regulatory Mitigation Agreement",
+              "document_title": "DRAFT AGREEMENT BETWEEN THE OFFICE OF ARTIFICIAL INTELLIGENCE POLICY, DOCTRONIC, LLC, AND THE DIVISION OF PROFESSIONAL LICENSING",
+              "issuing_body": "Utah Office of Artificial Intelligence Policy and Utah Division of Professional Licensing",
+              "document_type": "signed agreement",
+              "version": "signed October 23-24, 2025",
+              "locator": "Schedule A Section 15.D.2",
+              "excerpt": "58-61-502, 59-67-502, 58-68-502, 59-70a-503, and 58-71-502.",
+              "identity_excerpts": [
+                "DRAFT AGREEMENT BETWEEN THE OFFICE OF ARTIFICIAL INTELLIGENCE"
+              ]
+            }
+          },
+          "units": {
+            "section:Summary/text": {
+              "before_sha256": "1158ab4be7fa008745bdb665103eff87b2ea809159d2d406adaee56afd69030b",
+              "after_sha256": "d9580cdc4ba4ca6f14ee9b5fde1387bb10b22ea06b72ef90dcc08486086e7a78",
+              "candidate_content": "DOPL forgoes unlawful-conduct and unprofessional-conduct enforcement under §58-1-501(1)-(2) and related professional-licensing provisions against any provider who (1) acts solely as the named prescriber for AI-authorized renewals and (2) does not interact directly with a patient or other provider. Legion §16(D) adds a condition that the provider abides by the agreement and any agreement with the participant; Doctronic §15(D) states no such condition. The covered chapter provisions differ by agreement. Forbearance applies only to conduct authorized by the agreement.",
+              "reason": "Only Legion 16.D has the abides-by-terms condition; the chapter lists differ by agreement.",
+              "qualifications": {
+                "scope": "Named-prescriber conditions.",
+                "exceptions": "Supporting-services forbearance (Legion 16.E) is separate.",
+                "time": "Doctronic signed October 2025; Legion signed March 2026."
+              },
+              "evidence": [
+                "legion_16D_condition",
+                "doctronic_15D"
+              ]
+            },
+            "section:What Counts/text": {
+              "before_sha256": "377afdbda2e5b8641b61b6d38852b7457dfa8f8edea372d69b2985277aa17cec",
+              "after_sha256": "34216b365e0f46c5bb630e19061412ff7b1aa85ff6087aaeac02ef285e4d2901",
+              "candidate_content": "- Provider's role is limited to being the named prescriber for AI-generated renewal\n- Provider does not interact directly with the patient or another provider in the renewal chain\n- Provider acts in reliance on the participant's AI technology\n- Provider abides by the terms of the RMA and any separate agreement with the participant (Legion §16(D) condition; not stated in Doctronic §15(D))\n- Doctronic §15(D)(2) chapter provisions, as written in the signed text: 58-31b-502, 58-60-110, 58-61-502, 59-67-502 [sic], 58-68-502, 59-70a-503 [sic], and 58-71-502\n- Legion §16(D)(2) chapter provisions: 58-31b-501-503, 58-67-501-503, and 58-68-501-503 (the broader list adding 58-60, 58-61 and 58-70a is in §16(E), which covers supporting-services providers, not named prescribers)",
+              "reason": "State each agreement's named-prescriber chapter list separately; 58-60, 58-61 and 58-70a are Legion 16.E only.",
+              "qualifications": {
+                "scope": "Chapter lists and conditions.",
+                "exceptions": "Doctronic cites reproduced as written with [sic].",
+                "time": "Doctronic signed October 2025; Legion signed March 2026."
+              },
+              "evidence": [
+                "legion_16D",
+                "legion_16E",
+                "legion_16D_condition",
+                "doctronic_15D_cites"
+              ]
+            },
+            "section:Statute Anchors/text": {
+              "before_sha256": "1962e0966a5b67786e02a4573dcba0dc18094a3e1242088a3604c26fa1f3039c",
+              "after_sha256": "5391afa6c2a45a7c9a88c4a4061124f80ec2624921e63d1ce316ed31ebdd25a5",
+              "candidate_content": "- Utah Code §58-1-501(1) and (2) — Unlawful and unprofessional conduct baseline\n- UAC R156-1-501(2)(b) — Administrative rule\n- Utah RMAs 2025-002 (Doctronic) §15(D) and 2026-001 (Legion) §16(D) (supporting-services forbearance is separate, §16(E))",
+              "reason": "Anchor Legion to 16.D and note 16.E is separate supporting-services forbearance.",
+              "qualifications": {
+                "scope": "Anchor line.",
+                "exceptions": "No other anchors changed.",
+                "time": "Legion signed March 2026."
+              },
+              "evidence": [
+                "legion_16D",
+                "legion_16E"
+              ]
+            },
+            "metadata:modified": {
+              "before_sha256": null,
+              "after_sha256": "203550de69fd32247aa59c67343c1ec7437181af7576b6b4a0750aca2b15d62b",
+              "candidate_content": "2026-09-23",
+              "reason": "Record the date of this bounded correction.",
+              "qualifications": {
+                "scope": "This file edit only.",
+                "exceptions": "last_verified and lifecycle_status unchanged.",
+                "time": "Edit date 2026-09-23."
+              },
+              "evidence": [
+                "legion_16D"
+              ]
+            }
+          }
+        }
       },
       "review": {
         "actor_type": "agent",
-        "actor": "Claude source-consistency correction review",
-        "reviewed_at": "2026-09-24T02:17:00Z",
+        "actor": "Codex",
+        "reviewed_at": "2026-12-31T06:10:11.229Z",
+        "human_approved": false,
         "decision": "source-consistency-reviewed",
-        "scope": "Separated the Doctronic 15.D and Legion 16.D named-prescriber chapter lists and conditions instead of one merged list, plus the modified date. Does not renew last_verified or legal currentness.",
-        "packet_sha256": "a0c3843be94bb884536528046719eb207d6b40ff0e8ab6bb43e4c49a484dbf75"
+        "scope": "Limit named-prescriber coverage to the listed parties and provisions.",
+        "packet_sha256": "5ced79b66cfb7982c3e131ff94aae55ca6b1c20971aad6c6bafc1408f07112e9"
       },
       "unresolved": [
         "The Doctronic signed text cites 59-67-502 and 59-70a-503, which appear to be typographical errors for chapter 58 provisions; reproduced as written with [sic].",
-        "This agent review does not renew last_verified or authenticate human review."
+        "This agent review does not renew last_verified or authenticate human review.",
+        "Preserve printed Title 59 references without assuming corrected section numbers."
       ],
       "evidence": {
         "legion_16D": {
@@ -7516,68 +7874,115 @@
           "identity_excerpts": [
             "DRAFT AGREEMENT BETWEEN THE OFFICE OF ARTIFICIAL INTELLIGENCE"
           ]
+        },
+        "legion": {
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+          "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+          "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+          "original": {
+            "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+            "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+          },
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-09-24T02:10:38Z",
+            "final_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+            "content_type": "application/pdf"
+          },
+          "document_id": "Legion Health Regulatory Mitigation Agreement",
+          "document_title": "Agreement between the Office of Artificial Intelligence Policy, Legion Health PA, Legion Health, Inc., and the Division of Professional Licensing",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy and Utah Division of Professional Licensing",
+          "document_type": "signed agreement",
+          "version": "signed March 18-19, 2026; OCR text of retrieved PDF",
+          "locator": "§16.D",
+          "excerpt": "D. The Division will forgo enforcement of the following provisions against any affiliated\nprofessional entity or provider employed or contracted by Participant who (1) abides by the\nterms of this Agreement and of any agreement the entity or provider has with Participant; (2) acts\nin reliance on Participant's artificial intelligence technology to facilitate the renewal of a\nprescription solely by being the named prescriber for such renewals; and (3) does not interact\ndirectly with a patient or other health care provider:\n\n1. Utah Code §§ 58-1-501(1)(a)(i),(d), and (f) and (2)(a)(i) and (a)(xiii) and\nadministrative rule UAC R156-1-501(2)(b), for unlawful or unprofessional conduct\nrelating to actions authorized by this Agreement; and\n\n2. Provisions relating to unlawful or unprofessional conduct in Utah Code §§\n\n58-3 1b-501-503, 58-67-501-503, and 58-68-501-503, for unlawful or unprofessional\nconduct relating to actions authorized by this Agreement.\n=== page 11",
+          "identity_excerpts": [
+            "LEGION HEALTH PA, LEGION HEALTH, INC., AND THE DIVISION OF"
+          ]
+        },
+        "initial": {
+          "snapshot_path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.txt",
+          "snapshot_sha256": "5c3b3a54fd01a88472f6e28a1ae43d88e84f71534387e6c602f77169f8252044",
+          "original": {
+            "path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.pdf",
+            "sha256": "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+          },
+          "acquisition": "retained_snapshot",
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
+          "document_id": "Doctronic Regulatory Mitigation Agreement",
+          "document_title": "DRAFT AGREEMENT BETWEEN THE OFFICE OF ARTIFICIAL INTELLIGENCE POLICY, DOCTRONIC, LLC, AND THE DIVISION OF PROFESSIONAL LICENSING",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy and Utah Division of Professional Licensing",
+          "document_type": "signed agreement",
+          "version": "signed October 23-24, 2025",
+          "locator": "§15.D",
+          "excerpt": "D. The Division will forgo enforcement of the following provisions against any provider employed or\ncontracted by Participant who (1) acts in reliance on Participant's artificial intelligence technology to\nfacilitate the renewal of a prescription solely by being the named prescriber for such renewals and solely\nfor such action, and (2) does not interact directly with a patient or other health care provider:\n     1.​ Utah Code § 58-1-501(1) and (2) and administrative rule UAC R156-1-501(2)(b);\n     2.​ Provisions relating to unprofessional conduct in Utah Code sections 58-31b-502, 58-60-110,\n         58-61-502, 59-67-502, 58-68-502, 59-70a-503, and 58-71-502.",
+          "identity_excerpts": [
+            "DRAFT AGREEMENT BETWEEN THE OFFICE OF ARTIFICIAL INTELLIGENCE"
+          ]
+        },
+        "extension": {
+          "snapshot_path": "data/admission/sources/doctronic/2026-12-30/utdoctronic-extension.txt",
+          "snapshot_sha256": "d80bb81e7000f7ac07edeb37667e075015f98cb25271f2f95c89c64fd09f1461",
+          "original": {
+            "path": "data/admission/sources/doctronic/2026-12-30/utdoctronic-extension.pdf",
+            "sha256": "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/12/RMA-Doctronic-Extension-10.23.26.pdf",
+          "document_title": "Doctronic Agreement Extension",
+          "document_id": "Doctronic Agreement Extension",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "Executed 2026-10-23",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "Doctronic Inc."
+          ],
+          "locator": "§19",
+          "excerpt": "Section 19. Mitigation Offered\n\nThe Office, in agreement with the Division, grants Participant the following regulatory\nmitigation measures during the demonstration period articulated in Section 2 and Section 4 so\nlong as Participant abides by the terms of this Agreement:\n\nA. Participant may, using its artificial intelligence technology, deploy a prescription refill\nplatform for routine refills of existing, provider-prescribed medications under Utah Code § 58-\n17b.\n\nB. The Division will, regarding the activities described in Section 19(A) of this Agreement,\nforgo any enforcement action against Participant under the following provisions solely for\nroutine refills of existing, provider-prescribed medications for patients with an established\ntreatment plan:\n\n       1. Utah Code § 58-1-501(1) and (2) and administrative rule UAC R156-1-501(2)(b);\n\n       2. Provisions relating to unlawful conduct in Utah Code §§ 58-17b-501, 58-31b-501, 58-\n       67-501, and 58-68-501;\n\n       3. Provisions relating to unprofessional conduct in Utah Code §§ 58-17b-502, 58-31b-\n       502, 58-67-502, and 58-68-502; and\n\n       4. Provisions relating to unprofessional conduct in Utah Admin. Code R156-17b-502,\n       R156-31b-502, R156-67-502, and R156-68-502.\n\nC. The Division will forgo any enforcement action against Participant under Utah Code § 26B-4-\n704(6) and administrative rule UAC R156-1-602 provided that Participant’s artificial intelligence\ntechnology meets all obligations of telehealth providers in Section 20(A) of this Agreement.\n\nD. The Division will, regarding the activities described in Section 19(A) of this Agreement,\nforgo any enforcement action against any affiliated professional entity or provider employed or\ncontracted by Participant who (1) acts in reliance on Participant's artificial intelligence\ntechnology to authorize medical care described in the Proposal and (2) does not interact directly\nwith a patient or other health care provider under the following provisions solely for routine\nrefills of existing, provider-prescribed medications for patients with an established treatment\nplan:\n\n\n\n\n                                                                                                  11\n\f       1. Utah Code § 58-1-501(1) and (2) and administrative rule UAC R156-1-501(2)(b);\n\n       2. Provisions relating to unlawful conduct in Utah Code §§ 58-17b-501, 58-31b-501, 58-\n       67-501, and 58-68-501;\n\n       3. Provisions relating to unprofessional conduct in Utah Code §§ 58-17b-502, 58-31b-\n       502, 58-67-502, and 58-68-502; and\n\n       4. Provisions relating to unprofessional conduct in Utah Admin. Code R156-17b-502,\n       R156-31b-502, R156-67-502, and R156-68-502.\n\nE. The nonenforcement mitigation articulated in this Section applies only to actions authorized\nby this Agreement and does not preclude enforcement actions for other unlawful or\nunprofessional conduct.\n\nF. No mitigation articulated in this section applies to any other services offered by Participant on\nhttps://www.doctronic.ai/ or any Doctronic apps. The mitigation articulated in this Agreement\napplies only to Participant’s technology that autonomously refills existing, provider-prescribed\nmedications for patients with an established treatment plan, as described in the Proposal. No\nmitigation articulated in this Section provides any exemption to, stay of enforcement of, or other\nmitigation from, any other provision of law related to such additional services."
         }
       },
       "units": {
         "section:Summary/text": {
-          "before_sha256": "1158ab4be7fa008745bdb665103eff87b2ea809159d2d406adaee56afd69030b",
-          "after_sha256": "d9580cdc4ba4ca6f14ee9b5fde1387bb10b22ea06b72ef90dcc08486086e7a78",
-          "candidate_content": "DOPL forgoes unlawful-conduct and unprofessional-conduct enforcement under §58-1-501(1)-(2) and related professional-licensing provisions against any provider who (1) acts solely as the named prescriber for AI-authorized renewals and (2) does not interact directly with a patient or other provider. Legion §16(D) adds a condition that the provider abides by the agreement and any agreement with the participant; Doctronic §15(D) states no such condition. The covered chapter provisions differ by agreement. Forbearance applies only to conduct authorized by the agreement.",
-          "reason": "Only Legion 16.D has the abides-by-terms condition; the chapter lists differ by agreement.",
+          "before_sha256": "d9580cdc4ba4ca6f14ee9b5fde1387bb10b22ea06b72ef90dcc08486086e7a78",
+          "after_sha256": "88ec9969cef855985ec1d3660c8f33427c5bf3ca708564d933e80937908ab84d",
+          "candidate_content": "The initial Doctronic agreement (§15.D) covers providers employed or contracted by the participant. Legion (§16.D) includes affiliated professional entities or providers employed or contracted by the participant. In both cases the prescriber must rely on the participant’s AI solely as the named prescriber for renewals and have no direct interaction with a patient or other health care provider. Legion also requires compliance with the agreement and any agreement with the participant.\n\nDoctronic’s original clause cites §58-1-501(1) and (2). Legion limits that reference to (1)(a)(i), (d), (f) and (2)(a)(i), (a)(xiii). The Division’s forbearance extends only to the listed provisions and covered conduct. This mapping excludes the Doctronic extension and Legion’s separate supporting-services clause.",
+          "reason": "Limit named-prescriber coverage to the listed parties and provisions.",
           "qualifications": {
-            "scope": "Named-prescriber conditions.",
-            "exceptions": "Supporting-services forbearance (Legion 16.E) is separate.",
-            "time": "Doctronic signed October 2025; Legion signed March 2026."
-          },
-          "evidence": [
-            "legion_16D_condition",
-            "doctronic_15D"
-          ]
-        },
-        "section:What Counts/text": {
-          "before_sha256": "377afdbda2e5b8641b61b6d38852b7457dfa8f8edea372d69b2985277aa17cec",
-          "after_sha256": "34216b365e0f46c5bb630e19061412ff7b1aa85ff6087aaeac02ef285e4d2901",
-          "candidate_content": "- Provider's role is limited to being the named prescriber for AI-generated renewal\n- Provider does not interact directly with the patient or another provider in the renewal chain\n- Provider acts in reliance on the participant's AI technology\n- Provider abides by the terms of the RMA and any separate agreement with the participant (Legion §16(D) condition; not stated in Doctronic §15(D))\n- Doctronic §15(D)(2) chapter provisions, as written in the signed text: 58-31b-502, 58-60-110, 58-61-502, 59-67-502 [sic], 58-68-502, 59-70a-503 [sic], and 58-71-502\n- Legion §16(D)(2) chapter provisions: 58-31b-501-503, 58-67-501-503, and 58-68-501-503 (the broader list adding 58-60, 58-61 and 58-70a is in §16(E), which covers supporting-services providers, not named prescribers)",
-          "reason": "State each agreement's named-prescriber chapter list separately; 58-60, 58-61 and 58-70a are Legion 16.E only.",
-          "qualifications": {
-            "scope": "Chapter lists and conditions.",
-            "exceptions": "Doctronic cites reproduced as written with [sic].",
-            "time": "Doctronic signed October 2025; Legion signed March 2026."
+            "scope": "Limit named-prescriber coverage to the listed parties and provisions.",
+            "exceptions": "Preserve printed Title 59 references without assuming corrected section numbers.",
+            "time": "December 30, 2026 review. Each provision and agreement retains its separate term."
           },
           "evidence": [
             "legion_16D",
+            "legion_16D_condition",
             "legion_16E",
-            "legion_16D_condition",
-            "doctronic_15D_cites"
-          ]
-        },
-        "section:Statute Anchors/text": {
-          "before_sha256": "1962e0966a5b67786e02a4573dcba0dc18094a3e1242088a3604c26fa1f3039c",
-          "after_sha256": "5391afa6c2a45a7c9a88c4a4061124f80ec2624921e63d1ce316ed31ebdd25a5",
-          "candidate_content": "- Utah Code §58-1-501(1) and (2) — Unlawful and unprofessional conduct baseline\n- UAC R156-1-501(2)(b) — Administrative rule\n- Utah RMAs 2025-002 (Doctronic) §15(D) and 2026-001 (Legion) §16(D) (supporting-services forbearance is separate, §16(E))",
-          "reason": "Anchor Legion to 16.D and note 16.E is separate supporting-services forbearance.",
-          "qualifications": {
-            "scope": "Anchor line.",
-            "exceptions": "No other anchors changed.",
-            "time": "Legion signed March 2026."
-          },
-          "evidence": [
-            "legion_16D",
-            "legion_16E"
+            "doctronic_15D",
+            "doctronic_15D_cites",
+            "legion",
+            "initial",
+            "extension"
           ]
         },
         "metadata:modified": {
-          "before_sha256": null,
-          "after_sha256": "203550de69fd32247aa59c67343c1ec7437181af7576b6b4a0750aca2b15d62b",
-          "candidate_content": "2026-09-23",
-          "reason": "Record the date of this bounded correction.",
+          "before_sha256": "203550de69fd32247aa59c67343c1ec7437181af7576b6b4a0750aca2b15d62b",
+          "after_sha256": "fd2b1a0695eb23c1db5d89f75b3e7ce54df2ae341fac8cc9a1be0acab97395df",
+          "candidate_content": "2026-12-30",
+          "reason": "Limit named-prescriber coverage to the listed parties and provisions.",
           "qualifications": {
-            "scope": "This file edit only.",
-            "exceptions": "last_verified and lifecycle_status unchanged.",
-            "time": "Edit date 2026-09-23."
+            "scope": "Limit named-prescriber coverage to the listed parties and provisions.",
+            "exceptions": "Preserve printed Title 59 references without assuming corrected section numbers.",
+            "time": "December 30, 2026 review. Each provision and agreement retains its separate term."
           },
           "evidence": [
-            "legion_16D"
+            "legion_16D",
+            "legion_16D_condition",
+            "legion_16E",
+            "doctronic_15D",
+            "doctronic_15D_cites",
+            "legion",
+            "initial",
+            "extension"
           ]
         }
       }
@@ -16866,23 +17271,201 @@
       }
     },
     "data/examples/obligations/rma-end-of-term-report.md": {
-      "record_sha256": "64d91f7944bb5f44058a5f81e68172ee8e3b533f166a40d713366bd8f91a9dc3",
-      "baseline_sha256": "586635e7aab5b3e7a2cee4a350077549ae5fe92c5dccf44c55df59ff6ddd9aac",
+      "record_sha256": "ed738af0a3499a0a1bbf709a601c409a40170a3afcbe780ec76b2c131ca13807",
+      "baseline_sha256": "64d91f7944bb5f44058a5f81e68172ee8e3b533f166a40d713366bd8f91a9dc3",
       "whole_record": {
-        "before_sha256": "586635e7aab5b3e7a2cee4a350077549ae5fe92c5dccf44c55df59ff6ddd9aac",
-        "after_sha256": "64d91f7944bb5f44058a5f81e68172ee8e3b533f166a40d713366bd8f91a9dc3"
+        "before_sha256": "64d91f7944bb5f44058a5f81e68172ee8e3b533f166a40d713366bd8f91a9dc3",
+        "after_sha256": "ed738af0a3499a0a1bbf709a601c409a40170a3afcbe780ec76b2c131ca13807"
+      },
+      "supersedes": {
+        "packet_sha256": "99fb61c85fe5e672041567654d50b7037b0b0c95ce44a543705c68ad07663ffe",
+        "reason": "Identify the four agreements subject to this post-term deadline.",
+        "receipt": {
+          "record_sha256": "64d91f7944bb5f44058a5f81e68172ee8e3b533f166a40d713366bd8f91a9dc3",
+          "baseline_sha256": "586635e7aab5b3e7a2cee4a350077549ae5fe92c5dccf44c55df59ff6ddd9aac",
+          "whole_record": {
+            "before_sha256": "586635e7aab5b3e7a2cee4a350077549ae5fe92c5dccf44c55df59ff6ddd9aac",
+            "after_sha256": "64d91f7944bb5f44058a5f81e68172ee8e3b533f166a40d713366bd8f91a9dc3"
+          },
+          "review": {
+            "actor_type": "agent",
+            "actor": "Codex",
+            "reviewed_at": "2026-12-31T05:26:26.643Z",
+            "decision": "source-consistency-reviewed",
+            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only. Retained agreements as written. No determination of current effect, extension or participant performance.",
+            "packet_sha256": "99fb61c85fe5e672041567654d50b7037b0b0c95ce44a543705c68ad07663ffe"
+          },
+          "unresolved": [
+            "No separate statutory deadline or permission to extend the filing period established here.",
+            "Human verification remains due."
+          ],
+          "evidence": {
+            "VI.I.4-0": {
+              "snapshot_path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.ocr.txt",
+              "snapshot_sha256": "72c8f0b1255dab74819cc133cc7dc1160c772ed39a2724439fd9b8c775dfc85b",
+              "original": {
+                "path": "data/admission/sources/elizachat/Signed-Elizachat-Agreement-November-2024-2026-09-24.pdf",
+                "sha256": "3b02de08d771cfe3b90f3f7913cb84c3516d61fd7041fcd60fd6deffb6b7cf1c"
+              },
+              "official_url": "https://commerce.utah.gov/wp-content/uploads/2024/11/Signed-Elizachat-Agreement-November-2024.pdf",
+              "document_title": "ElizaChat regulatory mitigation agreement",
+              "document_id": "ElizaChat regulatory mitigation agreement",
+              "issuing_body": "Utah Office of Artificial Intelligence Policy",
+              "document_type": "signed agreement",
+              "version": "2026-11-24 retained publisher version; SHA-256 3b02de08d771cf",
+              "acquisition": "retained_snapshot",
+              "identity_excerpts": [
+                "ELIZACHAT"
+              ],
+              "locator": "VI.I.4",
+              "excerpt": "4. No later than 30 days after the end date of this Agreement, Participant will submit a written report\nto the Office describing an overview of Participant’s demonstration including any incidents of\nharm to users, legal action filed against Participant as a result of the demonstration, and\ncomplaints filed as a result of the demonstration."
+            },
+            "6.G.3-1": {
+              "snapshot_path": "data/admission/sources/currentness-2026-11-24/dentacor-pdf.txt",
+              "snapshot_sha256": "e4472d58e9f819accbb39371cec83786b46faaef895c2f63787ac8c660444d06",
+              "original": {
+                "path": "data/admission/sources/dentacor/retained-2026-10-03/Dentacor-Mitigation-Agreement.pdf",
+                "sha256": "066abb3c61caf45ab9c88aa58ec76134c352191c57d9b75361c375cbe5d5d9be"
+              },
+              "official_url": "https://commerce.utah.gov/wp-content/uploads/2025/06/Dentacor-Mitigation-Agreement.pdf",
+              "document_title": "Dentacor regulatory mitigation agreement",
+              "document_id": "Dentacor regulatory mitigation agreement",
+              "issuing_body": "Utah Office of Artificial Intelligence Policy",
+              "document_type": "signed agreement",
+              "version": "2026-11-24 retained publisher version; SHA-256 066abb3c61caf4",
+              "acquisition": "retained_snapshot",
+              "identity_excerpts": [
+                "DENTACOR"
+              ],
+              "locator": "6.G.3",
+              "excerpt": "    3.​ Not later than 30 days after the end date of this Agreement, Participant will submit a written\n        report to the Office describing an overview of Participant’s demonstration including any incidents\n        of harm, legal action filed against Participant as a result of the demonstration, and complaints\n        filed as a result of the demonstration."
+            },
+            "6.H.3-2": {
+              "snapshot_path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.txt",
+              "snapshot_sha256": "5c3b3a54fd01a88472f6e28a1ae43d88e84f71534387e6c602f77169f8252044",
+              "original": {
+                "path": "data/admission/sources/doctronic/Doctronic-Final-Agreement-2026-09-09.pdf",
+                "sha256": "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+              },
+              "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/01/Doctronic-Final-Agreement.pdf",
+              "document_title": "Doctronic regulatory mitigation agreement",
+              "document_id": "Doctronic regulatory mitigation agreement",
+              "issuing_body": "Utah Office of Artificial Intelligence Policy",
+              "document_type": "signed agreement",
+              "version": "2026-11-24 retained publisher version; SHA-256 a608ae66c362d6",
+              "acquisition": "retained_snapshot",
+              "identity_excerpts": [
+                "DOCTRONIC"
+              ],
+              "locator": "6.H.3",
+              "excerpt": "    3.​ Not later than 30 days after the end date of this Agreement, Participant will submit a written\n        report to the Office describing an overview of Participant’s deployment and user’s use of\n        Participant’s AI technology including any incidents of harm to users, legal action filed against\n        Participant as a result of the demonstration, and complaints filed as a result of the such\n        deployment and use."
+            },
+            "6.H.3-3": {
+              "snapshot_path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.ocr.txt",
+              "snapshot_sha256": "5b9403a371d62f6c0c2062d170d0f07f9b5932cd6b9f9634cb0c6e6efca38801",
+              "original": {
+                "path": "data/admission/sources/utah-legion/Legion-Agreement-2026-09-24.pdf",
+                "sha256": "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d"
+              },
+              "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/03/Legion-Agreement.pdf",
+              "document_title": "Legion Health regulatory mitigation agreement",
+              "document_id": "Legion Health regulatory mitigation agreement",
+              "issuing_body": "Utah Office of Artificial Intelligence Policy",
+              "document_type": "signed agreement",
+              "version": "2026-11-24 retained publisher version; SHA-256 6b7c88c3117323",
+              "acquisition": "retained_snapshot",
+              "identity_excerpts": [
+                "LEGION HEALTH"
+              ],
+              "locator": "6.H.3",
+              "excerpt": "3. Not later than 30 days after the end date of this Agreement, Participant will submit a\nwritten report to the Office describing an overview of Participant’s deployment and user’s\nuse of Participant’s AI technology including any incidents of harm to users, legal action\nfiled against Participant as a result of the demonstration, and complaints filed as a result\nof the such deployment and use."
+            }
+          },
+          "units": {
+            "section:Summary/text": {
+              "before_sha256": "9c00f5fd5324974b46a99180735df1fd427d99f597e7c47c05fc96a42b6de0e7",
+              "after_sha256": "4a2f52644b4a0b9747576979c438109eafd381325147487d93bdce44e36c325f",
+              "candidate_content": "Each of the four agreements requires the participant to submit a written report to the Office no later than 30 days after the agreement’s end date. The required overview and the scope of incident and complaint reporting vary by agreement.",
+              "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
+              "qualifications": {
+                "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+                "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
+                "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+              },
+              "evidence": [
+                "VI.I.4-0",
+                "6.G.3-1",
+                "6.H.3-2",
+                "6.H.3-3"
+              ]
+            },
+            "section:What Counts/text": {
+              "before_sha256": "305a1aae8cc7cef7016462c4deaae53a64b69a20232c6df52794b144adc2a075",
+              "after_sha256": "4a72f3080948a84f643717ccccc865d025eee7b7e24d7c7aaf31b3fcb0e155c1",
+              "candidate_content": "- ElizaChat and Dentacor describe the demonstration and complaints filed as a result of it. ElizaChat specifies harm to users. Dentacor calls for any incidents of harm.\n- Doctronic and Legion describe deployment and users’ use of the AI technology, including harm to users and complaints filed as a result of that deployment and use.\n- All four include legal action filed against the participant as a result of the demonstration.",
+              "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
+              "qualifications": {
+                "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+                "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
+                "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+              },
+              "evidence": [
+                "VI.I.4-0",
+                "6.G.3-1",
+                "6.H.3-2",
+                "6.H.3-3"
+              ]
+            },
+            "section:What Does Not Count/text": {
+              "before_sha256": "4a8d360d19b0efdbd5d383a151b3f37d70dd35c64bc54b17fcf2f35bb2bb5266",
+              "after_sha256": "68614269ecb42f8d4f3dd80d3179536eccb1445b7ad843562f252cfe5daffb1b",
+              "candidate_content": "- A monthly report alone does not establish that the participant met the separate closeout requirements.\n- The clauses do not limit complaints to those filed by users or received during the demonstration.",
+              "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
+              "qualifications": {
+                "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+                "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
+                "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+              },
+              "evidence": [
+                "VI.I.4-0",
+                "6.G.3-1",
+                "6.H.3-2",
+                "6.H.3-3"
+              ]
+            },
+            "section:Statute Anchors/text": {
+              "before_sha256": "7a08a9857b9b9c31254710f3d41f0cdb128ecde722b66a3649ae53886260db92",
+              "after_sha256": "1cccc774d084554b0203824d41a954cbe8545c8056d315804450c3539ea2e63e",
+              "candidate_content": "ElizaChat VI.I.4, Dentacor §6.G.3, Doctronic §6.H.3 and Legion §6.H.3.",
+              "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
+              "qualifications": {
+                "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
+                "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
+                "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+              },
+              "evidence": [
+                "VI.I.4-0",
+                "6.G.3-1",
+                "6.H.3-2",
+                "6.H.3-3"
+              ]
+            }
+          }
+        }
       },
       "review": {
         "actor_type": "agent",
         "actor": "Codex",
-        "reviewed_at": "2026-12-31T05:26:26.643Z",
+        "reviewed_at": "2026-12-31T06:10:11.254Z",
+        "human_approved": false,
         "decision": "source-consistency-reviewed",
-        "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only. Retained agreements as written. No determination of current effect, extension or participant performance.",
-        "packet_sha256": "99fb61c85fe5e672041567654d50b7037b0b0c95ce44a543705c68ad07663ffe"
+        "scope": "Identify the four agreements subject to this post-term deadline.",
+        "packet_sha256": "544d140b2d9bcac74fa6a74fd52b1a0e34907b6a32a879345760eabcc2bab2b7"
       },
       "unresolved": [
         "No separate statutory deadline or permission to extend the filing period established here.",
-        "Human verification remains due."
+        "Human verification remains due.",
+        "Extension §20.E.4 uses a pre-expiry deadline. No conclusion about performance."
       ],
       "evidence": {
         "VI.I.4-0": {
@@ -16964,75 +17547,45 @@
           ],
           "locator": "6.H.3",
           "excerpt": "3. Not later than 30 days after the end date of this Agreement, Participant will submit a\nwritten report to the Office describing an overview of Participant’s deployment and user’s\nuse of Participant’s AI technology including any incidents of harm to users, legal action\nfiled against Participant as a result of the demonstration, and complaints filed as a result\nof the such deployment and use."
+        },
+        "extension": {
+          "snapshot_path": "data/admission/sources/doctronic/2026-12-30/utdoctronic-extension.txt",
+          "snapshot_sha256": "d80bb81e7000f7ac07edeb37667e075015f98cb25271f2f95c89c64fd09f1461",
+          "original": {
+            "path": "data/admission/sources/doctronic/2026-12-30/utdoctronic-extension.pdf",
+            "sha256": "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
+          },
+          "official_url": "https://commerce.utah.gov/wp-content/uploads/2026/12/RMA-Doctronic-Extension-10.23.26.pdf",
+          "document_title": "Doctronic Agreement Extension",
+          "document_id": "Doctronic Agreement Extension",
+          "issuing_body": "Utah Office of Artificial Intelligence Policy",
+          "document_type": "signed agreement",
+          "version": "Executed 2026-10-23",
+          "acquisition": "retained_snapshot",
+          "identity_excerpts": [
+            "Doctronic Inc."
+          ],
+          "locator": "§20.E.4",
+          "excerpt": "4. Final Report: To be submitted to the office no later than 30 days prior to the\nexpiration of an ongoing 12-month demonstration period (e.g. if a contract commences\non Jan 1, 2020, the Final Report with an extension request should be submitted by the\ncompany no later than December 1, 2020). If the agreement is renewed, an additional\nreport will be required at the end of the second year, according to the same terms. The\nannual report should include:"
         }
       },
       "units": {
         "section:Summary/text": {
-          "before_sha256": "9c00f5fd5324974b46a99180735df1fd427d99f597e7c47c05fc96a42b6de0e7",
-          "after_sha256": "4a2f52644b4a0b9747576979c438109eafd381325147487d93bdce44e36c325f",
-          "candidate_content": "Each of the four agreements requires the participant to submit a written report to the Office no later than 30 days after the agreement’s end date. The required overview and the scope of incident and complaint reporting vary by agreement.",
-          "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
+          "before_sha256": "4a2f52644b4a0b9747576979c438109eafd381325147487d93bdce44e36c325f",
+          "after_sha256": "ad3c5d46c5a916068533a9742b037ee0a19d5f5666f8bed33754fb74a8d68665",
+          "candidate_content": "ElizaChat, Dentacor, the initial Doctronic agreement and Legion each require the participant to submit a written report to the Office no later than 30 days after the agreement’s end date. The required overview and the scope of incident and complaint reporting vary by agreement.",
+          "reason": "Identify the four agreements subject to this post-term deadline.",
           "qualifications": {
-            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
-            "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
-            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
+            "scope": "Identify the four agreements subject to this post-term deadline.",
+            "exceptions": "Extension §20.E.4 uses a pre-expiry deadline. No conclusion about performance.",
+            "time": "December 30, 2026 review. Each provision and agreement retains its separate term."
           },
           "evidence": [
             "VI.I.4-0",
             "6.G.3-1",
             "6.H.3-2",
-            "6.H.3-3"
-          ]
-        },
-        "section:What Counts/text": {
-          "before_sha256": "305a1aae8cc7cef7016462c4deaae53a64b69a20232c6df52794b144adc2a075",
-          "after_sha256": "4a72f3080948a84f643717ccccc865d025eee7b7e24d7c7aaf31b3fcb0e155c1",
-          "candidate_content": "- ElizaChat and Dentacor describe the demonstration and complaints filed as a result of it. ElizaChat specifies harm to users. Dentacor calls for any incidents of harm.\n- Doctronic and Legion describe deployment and users’ use of the AI technology, including harm to users and complaints filed as a result of that deployment and use.\n- All four include legal action filed against the participant as a result of the demonstration.",
-          "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
-          "qualifications": {
-            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
-            "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
-            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
-          },
-          "evidence": [
-            "VI.I.4-0",
-            "6.G.3-1",
-            "6.H.3-2",
-            "6.H.3-3"
-          ]
-        },
-        "section:What Does Not Count/text": {
-          "before_sha256": "4a8d360d19b0efdbd5d383a151b3f37d70dd35c64bc54b17fcf2f35bb2bb5266",
-          "after_sha256": "68614269ecb42f8d4f3dd80d3179536eccb1445b7ad843562f252cfe5daffb1b",
-          "candidate_content": "- A monthly report alone does not establish that the participant met the separate closeout requirements.\n- The clauses do not limit complaints to those filed by users or received during the demonstration.",
-          "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
-          "qualifications": {
-            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
-            "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
-            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
-          },
-          "evidence": [
-            "VI.I.4-0",
-            "6.G.3-1",
-            "6.H.3-2",
-            "6.H.3-3"
-          ]
-        },
-        "section:Statute Anchors/text": {
-          "before_sha256": "7a08a9857b9b9c31254710f3d41f0cdb128ecde722b66a3649ae53886260db92",
-          "after_sha256": "1cccc774d084554b0203824d41a954cbe8545c8056d315804450c3539ea2e63e",
-          "candidate_content": "ElizaChat VI.I.4, Dentacor §6.G.3, Doctronic §6.H.3 and Legion §6.H.3.",
-          "reason": "Bind the deadline and report contents to the four clauses and remove the unsupported extension exception and statutory attribution.",
-          "qualifications": {
-            "scope": "ElizaChat, Dentacor, Doctronic and Legion agreement clauses only.",
-            "exceptions": "No separate statutory deadline or permission to extend the filing period established here.",
-            "time": "Retained agreements as written. No determination of current effect, extension or participant performance."
-          },
-          "evidence": [
-            "VI.I.4-0",
-            "6.G.3-1",
-            "6.H.3-2",
-            "6.H.3-3"
+            "6.H.3-3",
+            "extension"
           ]
         }
       }

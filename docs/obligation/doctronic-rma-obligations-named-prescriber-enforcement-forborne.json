@@ -74,7 +74,8 @@
     "November1dated source observation: one robots and one canonical register200; selected Doctronic card equalsOct26,stillActive+initialOct24,2025-Oct24,2026term. No attributable extension/denial/termination/new-interval decision orqualifying link supplied by selected scope; actual present legal status remains unresolved and the existing temporal finding remains.",
     "The signed extension resolves earlier uncertainty about continuation. Corporate continuity, the separate commencement notice and compliance remain unverified. No Phase 2 approval is reported.",
     "The Doctronic signed text cites 59-67-502 and 59-70a-503, which appear to be typographical errors for chapter 58 provisions; reproduced as written with [sic].",
-    "This agent review does not renew last_verified or authenticate human review."
+    "This agent review does not renew last_verified or authenticate human review.",
+    "Preserve printed Title 59 references without assuming corrected section numbers."
   ],
   "pub:source_review_state": "known-and-unknown",
   "pub:evidence_inputs": [
@@ -125,19 +126,21 @@
     {
       "kind": "obligation-definition",
       "native_path": "data/examples/obligations/named-prescriber-enforcement-forborne.md",
-      "native_file_sha256": "a387cda4d9c8ae0c04a890f5cb8f665334ded7bf384cdab2048006bcd0818164",
+      "native_file_sha256": "df1bde2aa129992169d7fb7a2e8e67f63df4a166ebb54f6ae9637a2be552a6b2",
       "canonical_unit": null,
-      "canonical_sha256": "7dc4b7ad687deab2b549477c9e6f9630e149d7276ad1b2a14e5792a23ad39a2e",
+      "canonical_sha256": "78dceeb49d667ff9918f5f350a9f6b3d6b1a05c3dfd3508fad4be7752e40ea8a",
       "admission_status": "reviewed-changes",
-      "review_packet_sha256": "a0c3843be94bb884536528046719eb207d6b40ff0e8ab6bb43e4c49a484dbf75",
+      "review_packet_sha256": "5ced79b66cfb7982c3e131ff94aae55ca6b1c20971aad6c6bafc1408f07112e9",
       "retained_primary_sha256": [
         "6b7c88c3117323ed84ac2e7e59820193aec5677a8d6cda04637cba9edff36b8d",
-        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f"
+        "a608ae66c362d6b6dd87a68d25055642d6dfcc6a19685aa614c9bb48c5340f7f",
+        "e084ac49dd2ae18fd80808f477fd4e6f30c7bab54d967c502f8b084884ca9e13"
       ],
       "unresolved_review_state": "declared",
       "unresolved": [
         "The Doctronic signed text cites 59-67-502 and 59-70a-503, which appear to be typographical errors for chapter 58 provisions; reproduced as written with [sic].",
-        "This agent review does not renew last_verified or authenticate human review."
+        "This agent review does not renew last_verified or authenticate human review.",
+        "Preserve printed Title 59 references without assuming corrected section numbers."
       ]
     }
   ]
