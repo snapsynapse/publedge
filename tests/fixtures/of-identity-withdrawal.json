@@ -1,0 +1,27 @@
+{
+  "base": "4dc2d3f74d4e6a6a3602dcff071662f8cc66607c",
+  "before": "8f28b4750e6b029f66395ee0fd0176fe9020420006901af4c79e958ebe4c219f",
+  "after": "6d3454c8575d55ff42d4ba65985b9098e40820b8c491f522ac75678ec47b4a3a",
+  "changes": [
+    {
+      "kind": "top",
+      "subject": "https://publedge.org/authority/cfpb.json",
+      "predicate": "sameAs",
+      "old_targets": [
+        "https://wikidata.org/wiki/Q3078237"
+      ],
+      "new_targets": []
+    }
+  ],
+  "inputs": {
+    "data/admission/receipts.json": "6840f36507c6deeac4e4ba009d9306eeffd056899758647d6c73dbcceba83786",
+    "data/examples/authorities/cfpb.md": "3ca5f6965c9280d0c9545c09200173ac348c0a3d0f60d133a98d0b0fa2d3e4a4",
+    "tests/fixtures/authority-identities-2026-12-31.json": "03a2e4f34cd3645ac950db7ab4fbbdbe97e75fa3d2704b07aaa95799fe5d110c",
+    "data/admission/sources/cfpb-identity/Q3078237.json": "1fc15c2310f183fd79bf7333888c0478213d34151f9a986ab5ef1618b09cdffa",
+    "data/admission/sources/cfpb-identity/target.json": "e8d0cd90d7e761159f68d4ad7f63b4cdb6b59ecf28b12252c22721d4b8397204"
+  },
+  "actor": "Codex",
+  "actor_type": "agent",
+  "date": "2026-12-31",
+  "scope": "Remove only the listed unsupported external equivalences. No replacement, change to local identity, substantive endorsement or renewal of verification dates."
+}

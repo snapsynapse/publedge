@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-31",
+  "source": "https://wikidata.org/w/api.php",
+  "method": "Read wbgetentities with redirects and English labels. Where unavailable, inspect multilingual labels and sitelinks. A missing target does not establish that no entry exists for the organization.",
+  "scope": "Withdraw optional external identity only. No replacement, local ID change, review date renewal, new power or change of historical findings.",
+  "items": [
+    {
+      "subject": "https://publedge.org/authority/cfpb.json",
+      "object": "https://wikidata.org/wiki/Q3078237",
+      "name": "Consumer Financial Protection Bureau",
+      "qid": "Q3078237",
+      "revision": 2537704812,
+      "display": "Ejike Uzoenyi",
+      "screen": "contradicted"
+    }
+  ]
+}

@@ -20094,6 +20094,65 @@
           ]
         }
       }
+    },
+    "data/examples/authorities/cfpb.md": {
+      "record_sha256": "4ed9d0b80eedb5dc395eeecdb5b12ac5edcdfedf15373af964de2d1fef454685",
+      "baseline_sha256": "4e1615d94069ac57da1e65ffb7b201f8b02a29759a88d42f511ab0b607aa19ab",
+      "whole_record": {
+        "before_sha256": "4e1615d94069ac57da1e65ffb7b201f8b02a29759a88d42f511ab0b607aa19ab",
+        "after_sha256": "4ed9d0b80eedb5dc395eeecdb5b12ac5edcdfedf15373af964de2d1fef454685"
+      },
+      "review": {
+        "actor_type": "agent",
+        "actor": "Codex",
+        "reviewed_at": "2026-12-31T18:52:00.354Z",
+        "decision": "source-consistency-reviewed",
+        "scope": "Withdraw only the CFPB external identity.",
+        "packet_sha256": "22538876e707c04d5fae3611ba3f3aa43d86635acdb32a9a862d97351f9c2c8f",
+        "human_approved": false
+      },
+      "unresolved": [
+        "No substitute mapping assessed."
+      ],
+      "evidence": {
+        "target": {
+          "acquisition": "retained_snapshot",
+          "document_type": "Controlled vocabulary entry",
+          "snapshot_path": "data/admission/sources/cfpb-identity/target.json",
+          "snapshot_sha256": "e8d0cd90d7e761159f68d4ad7f63b4cdb6b59ecf28b12252c22721d4b8397204",
+          "official_url": "https://wikidata.org/wiki/Q3078237",
+          "document_title": "Ejike Uzoenyi",
+          "document_id": "Q3078237",
+          "issuing_body": "Wikidata",
+          "version": "2537704812",
+          "locator": "English label and description",
+          "excerpt": "\"value\": \"Nigerian footballer\"",
+          "identity_excerpts": [
+            "\"id\": \"Q3078237\"",
+            "\"value\": \"Ejike Uzoenyi\""
+          ],
+          "original": {
+            "path": "data/admission/sources/cfpb-identity/Q3078237.json",
+            "sha256": "1fc15c2310f183fd79bf7333888c0478213d34151f9a986ab5ef1618b09cdffa"
+          }
+        }
+      },
+      "units": {
+        "metadata:wikidata_qid": {
+          "before_sha256": "1e41fcf3930514fed0212964449181bc7a4294e8d9377994b83b3a1cdf98c1f7",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "The identifier denotes a football player, unrelated to the Bureau.",
+          "qualifications": {
+            "scope": "Withdraw only the CFPB external identity.",
+            "exceptions": "Keep all local references and native claims unchanged.",
+            "time": "Mapping review only. No renewal of verification dates."
+          },
+          "evidence": [
+            "target"
+          ]
+        }
+      }
     }
   }
 }

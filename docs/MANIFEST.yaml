@@ -48,7 +48,7 @@ files:
 
   - path: data/examples/authorities/cfpb.md
     role: authority
-    hash: sha256:65d858460f28a4228125b92d6f62fcb3f11bf12de93e1c2be2a43ac5fe3f867c
+    hash: sha256:3ca5f6965c9280d0c9545c09200173ac348c0a3d0f60d133a98d0b0fa2d3e4a4
     note: data/examples/authorities/cfpb.md
 
   - path: data/examples/authorities/cftc-dsio.md
@@ -73,7 +73,7 @@ files:
 
   - path: .github/workflows/build.yml
     role: ci
-    hash: sha256:a42378aa153862f12d252322e223562f4b1958bbe4a5d69de2ee0b1ece13b365
+    hash: sha256:60a30f8fbbdfa08e2ced560d72a3f568671c059d807436d1562807b10673d811
     note: .github/workflows/build.yml
 
   - path: .github/workflows/verify.yml

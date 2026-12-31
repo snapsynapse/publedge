@@ -16,11 +16,6 @@
   },
   "exact_edges": [
     [
-      "https://publedge.org/authority/cfpb.json",
-      "sameAs",
-      "https://wikidata.org/wiki/Q3078237"
-    ],
-    [
       "https://publedge.org/determination/us-cfpb-ao-2022-001-issuance.json",
       "issuedBy",
       "https://publedge.org/authority/cfpb.json"
@@ -1151,7 +1146,7 @@
       "https://publedge.org/instrument/us-ut-oaip-jia-2026-001.json"
     ]
   ],
-  "exact_edges_sha256": "96599587d8e2ae8d6892a15be796d5390206340ecfa68133e4403b49a9abed23",
+  "exact_edges_sha256": "98cc3d661e0cd54accfa36f669d97aa11420d69df373635cbd1f558868899269",
   "field_coverage": {
     "of:Authority": {
       "@context": {
@@ -1210,21 +1205,16 @@
         "present": 5
       },
       "pub:source_review_state": {
-        "explicit_unknown": 2,
+        "explicit_unknown": 1,
         "missing": 0,
-        "populated": 3,
+        "populated": 4,
         "present": 5
       },
       "pub:source_review_unresolved": {
         "missing": 0,
-        "null": 2,
-        "populated": 3,
+        "null": 1,
+        "populated": 4,
         "present": 5
-      },
-      "sameAs": {
-        "missing": 4,
-        "populated": 1,
-        "present": 1
       },
       "source": {
         "missing": 0,
@@ -2536,26 +2526,30 @@
   },
   "provenance_claims": {
     "https://publedge.org/authority/cfpb.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://publedge.org/",
-      "evidence_type": "legacy-unreviewed-source-reference",
+      "evidence_type": "reviewed-source-reference",
       "projection_basis": "native-record-projection",
       "pub:evidence_inputs": [
         {
-          "admission_status": "legacy-unreviewed",
-          "canonical_sha256": "4e1615d94069ac57da1e65ffb7b201f8b02a29759a88d42f511ab0b607aa19ab",
+          "admission_status": "reviewed-changes",
+          "canonical_sha256": "4ed9d0b80eedb5dc395eeecdb5b12ac5edcdfedf15373af964de2d1fef454685",
           "canonical_unit": null,
           "kind": "authority",
-          "native_file_sha256": "65d858460f28a4228125b92d6f62fcb3f11bf12de93e1c2be2a43ac5fe3f867c",
+          "native_file_sha256": "3ca5f6965c9280d0c9545c09200173ac348c0a3d0f60d133a98d0b0fa2d3e4a4",
           "native_path": "data/examples/authorities/cfpb.md",
           "retained_primary_sha256": null,
-          "review_packet_sha256": null,
-          "unresolved": null,
-          "unresolved_review_state": "unknown"
+          "review_packet_sha256": "22538876e707c04d5fae3611ba3f3aa43d86635acdb32a9a862d97351f9c2c8f",
+          "unresolved": [
+            "No substitute mapping assessed."
+          ],
+          "unresolved_review_state": "declared"
         }
       ],
-      "pub:source_review_state": "unknown",
-      "pub:source_review_unresolved": null,
+      "pub:source_review_state": "declared",
+      "pub:source_review_unresolved": [
+        "No substitute mapping assessed."
+      ],
       "source": "https://www.consumerfinance.gov/",
       "source_review_conflicts": null
     },
@@ -10462,13 +10456,6 @@
       "sources": 15,
       "target_hosts": {
         "publedge.org": 15
-      }
-    },
-    "sameAs": {
-      "edges": 1,
-      "sources": 1,
-      "target_hosts": {
-        "wikidata.org": 1
       }
     },
     "supersedes": {

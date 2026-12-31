@@ -38,30 +38,31 @@
   "territorial_scope": [
     "us"
   ],
-  "sameAs": [
-    "https://wikidata.org/wiki/Q3078237"
-  ],
   "source": "https://www.consumerfinance.gov/",
-  "evidence_type": "legacy-unreviewed-source-reference",
+  "evidence_type": "reviewed-source-reference",
   "verified": "2026-04-19",
   "asserted_by_adopter": "https://publedge.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed",
+  "admission_status": "source-consistency-reviewed-changes",
   "source_review_conflicts": null,
-  "pub:source_review_unresolved": null,
-  "pub:source_review_state": "unknown",
+  "pub:source_review_unresolved": [
+    "No substitute mapping assessed."
+  ],
+  "pub:source_review_state": "declared",
   "pub:evidence_inputs": [
     {
       "kind": "authority",
       "native_path": "data/examples/authorities/cfpb.md",
-      "native_file_sha256": "65d858460f28a4228125b92d6f62fcb3f11bf12de93e1c2be2a43ac5fe3f867c",
+      "native_file_sha256": "3ca5f6965c9280d0c9545c09200173ac348c0a3d0f60d133a98d0b0fa2d3e4a4",
       "canonical_unit": null,
-      "canonical_sha256": "4e1615d94069ac57da1e65ffb7b201f8b02a29759a88d42f511ab0b607aa19ab",
-      "admission_status": "legacy-unreviewed",
-      "review_packet_sha256": null,
+      "canonical_sha256": "4ed9d0b80eedb5dc395eeecdb5b12ac5edcdfedf15373af964de2d1fef454685",
+      "admission_status": "reviewed-changes",
+      "review_packet_sha256": "22538876e707c04d5fae3611ba3f3aa43d86635acdb32a9a862d97351f9c2c8f",
       "retained_primary_sha256": null,
-      "unresolved_review_state": "unknown",
-      "unresolved": null
+      "unresolved_review_state": "declared",
+      "unresolved": [
+        "No substitute mapping assessed."
+      ]
     }
   ]
 }
