@@ -1179,6 +1179,16 @@ files:
     hash: sha256:30c8e3ca09b5cf766055de66d0cf2e666ea919c51224795e40c632b80ea46e3d
     note: SB226 Summary successor embeds the human receipt and changes one unit
 
+  - path: ops/evidence/sb26-189-hb320-qualification-successors-2026-12-30.md
+    role: evidence
+    hash: sha256:25b945b6450a190cfb760d0f34d7001ac939a2de9b805af138f1dcaf664806b7
+    note: Dated clarification of Colorado SB 26-189 and Utah HB 320 legislative dates
+
+  - path: ops/evidence/sb332-qualification-successors-2026-12-30.md
+    role: evidence
+    hash: sha256:c19a49700ea12503996355c1237f8d791c8bc5116fc3095a95141bdf1931c679
+    note: Dated clarification of Utah SB 332 commencement and legislative history
+
   - path: ops/evidence/qualification-successors-2026-12-30.md
     role: evidence
     hash: sha256:31a0c6dfb8d83f32c16eee5a41c517a97796c75fb5dc4ac0e2fc6c2c77dd4cd9
