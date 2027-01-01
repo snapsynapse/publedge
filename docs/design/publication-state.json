@@ -5,53 +5,47 @@
     "name": "publedge",
     "registry_server_name": "io.github.snapsynapse/publedge"
   },
-  "source_candidate": {
-    "version": "1.0.0",
-    "status": "unpublished-source",
-    "base_commit": "4dc2d3f74d4e6a6a3602dcff071662f8cc66607c",
-    "working_tree": true
-  },
   "observations": {
     "npm": {
       "status": "published",
-      "version": "0.2.5",
-      "observed_at": "2026-09-12T20:39:41.859Z",
-      "evidence_url": "https://registry.npmjs.org/publedge/0.2.5",
-      "evidence_path": "design/PUBLICATION-PROVIDERS-2026-09-12-v0.2.5.snapshot.json",
-      "evidence_sha256": "ec1f7f2c529fbd10eec02fe79ff5646554124fbe9787cdbd855642cd8374f71d",
-      "integrity": "sha512-lW4/dL65pt0d6KuQ1qmZsOILHsTfoWLTyebc9vPyDCZYGI5ZprOV3grlyvyWqL+h7f412aqdumZ7GcN0nLJ0GA==",
-      "tarball_sha256": "7eaea341b2d399cad25ec7d6e0314741a650d84773814cd039ae95d1674c6851",
-      "artifact_snapshot_path": "design/PUBLISHED-MCP-0.2.5.snapshot.json",
-      "artifact_snapshot_sha256": "9261f60702cbd603a3deabe0d8180a6441f8e601e683e50ecce92bc09d416876",
+      "version": "1.0.0",
+      "observed_at": "2027-01-01T04:03:22.898Z",
+      "evidence_url": "https://registry.npmjs.org/publedge/1.0.0",
+      "evidence_path": "design/PUBLICATION-PROVIDERS-2026-12-31-v1.0.0.snapshot.json",
+      "evidence_sha256": "17b24d645a0a4987f37b0e278ae9161cbb71515b4deb2c3d6a43b8ef92b748c8",
+      "integrity": "sha512-NL/yCqBoHKWRSZjUSjSiFgwq9SqdIrIG1d1PbH/o8YbzBh97UvbOvgeH+kC/3sk+u4ASbF3kp3hFpdBgq1EBAQ==",
+      "tarball_sha256": "7f2dbae666b9bc584450ec0beff794b2c079fe3f091c223611e51e1054e10481",
+      "artifact_snapshot_path": "design/PUBLISHED-MCP-1.0.0.snapshot.json",
+      "artifact_snapshot_sha256": "8101f8bc4666fb2e123da7a6480d27676683eea194c392aaf8239510d14c7328",
       "error": null
     },
     "mcp_registry": {
       "status": "published",
-      "version": "0.2.5",
-      "observed_at": "2026-09-12T20:39:41.859Z",
+      "version": "1.0.0",
+      "observed_at": "2027-01-01T04:03:22.898Z",
       "evidence_url": "https://registry.modelcontextprotocol.io/v0/servers?search=publedge&version=latest",
-      "evidence_path": "design/PUBLICATION-PROVIDERS-2026-09-12-v0.2.5.snapshot.json",
-      "evidence_sha256": "ec1f7f2c529fbd10eec02fe79ff5646554124fbe9787cdbd855642cd8374f71d",
+      "evidence_path": "design/PUBLICATION-PROVIDERS-2026-12-31-v1.0.0.snapshot.json",
+      "evidence_sha256": "17b24d645a0a4987f37b0e278ae9161cbb71515b4deb2c3d6a43b8ef92b748c8",
       "error": null
     },
     "github_tag": {
       "status": "published",
-      "version": "0.2.5",
-      "tag": "v0.2.5",
-      "observed_at": "2026-09-12T20:39:41.859Z",
-      "evidence_url": "https://api.github.com/repos/snapsynapse/publedge/git/refs/tags/v0.2.5",
-      "evidence_path": "design/PUBLICATION-PROVIDERS-2026-09-12-v0.2.5.snapshot.json",
-      "evidence_sha256": "ec1f7f2c529fbd10eec02fe79ff5646554124fbe9787cdbd855642cd8374f71d",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "observed_at": "2027-01-01T04:03:22.898Z",
+      "evidence_url": "https://api.github.com/repos/snapsynapse/publedge/git/refs/tags/v1.0.0",
+      "evidence_path": "design/PUBLICATION-PROVIDERS-2026-12-31-v1.0.0.snapshot.json",
+      "evidence_sha256": "17b24d645a0a4987f37b0e278ae9161cbb71515b4deb2c3d6a43b8ef92b748c8",
       "error": null
     },
     "github_release": {
       "status": "published",
-      "version": "0.2.5",
-      "tag": "v0.2.5",
-      "observed_at": "2026-09-12T20:39:41.859Z",
-      "evidence_url": "https://github.com/snapsynapse/publedge/releases/tag/v0.2.5",
-      "evidence_path": "design/PUBLICATION-PROVIDERS-2026-09-12-v0.2.5.snapshot.json",
-      "evidence_sha256": "ec1f7f2c529fbd10eec02fe79ff5646554124fbe9787cdbd855642cd8374f71d",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "observed_at": "2027-01-01T04:03:22.898Z",
+      "evidence_url": "https://github.com/snapsynapse/publedge/releases/tag/v1.0.0",
+      "evidence_path": "design/PUBLICATION-PROVIDERS-2026-12-31-v1.0.0.snapshot.json",
+      "evidence_sha256": "17b24d645a0a4987f37b0e278ae9161cbb71515b4deb2c3d6a43b8ef92b748c8",
       "error": null
     }
   },
@@ -64,12 +58,7 @@
     "Provider observations are independent and may report different versions; a Git tag is not a GitHub Release.",
     "Null and error states are unknown, not evidence of absence.",
     "The hosted install identity and capability catalog come from the verified npm artifact, not the working source candidate.",
-    "This file records independent provider observations and can show partial publication without treating one channel as evidence for another.",
-    "guide_source binds the current source and expected generated verification guide, not a fresh hosted observation. Historical package/provider snapshots remain unchanged; no npm or MCP Registry republication is implied."
+    "This file records independent provider observations and can show partial publication without treating one channel as evidence for another."
   ],
-  "guide_source": {
-    "supersedes_source_sha256": "84eba64b88b72a028b0c869785ea1da09b8114ad1b12b93b5917b09457ad8d30",
-    "source_sha256": "ab0a9b516003258cbef0e8e9dcf0ac82c0702c3a6e705301efa9acd88ee93391",
-    "generated_sha256": "aa15e3f267fe8e4ba4c233e6246ec171a4169dccd3e059c6a4336fa993cfae63"
-  }
+  "source_candidate": null
 }
