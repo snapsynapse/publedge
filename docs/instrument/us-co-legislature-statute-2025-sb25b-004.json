@@ -27,6 +27,7 @@
   "pub:id": "us-co-legislature-statute-2025-sb25b-004",
   "title": "Colorado SB 25B-004 (2025) — Increase Transparency for Algorithmic Systems (Colorado AI Act Effective-Date Delay)",
   "short_title": "Colorado SB 25B-004 (2025) — Increase Transparency for Algorithmic Systems (Colorado AI Act Effective-Date Delay)",
+  "notes": "Operative refers only to the effective-date amendment. Its commencement does not establish enforcement of the affected duties.",
   "issuedBy": [
     "https://publedge.org/authority/colorado-legislature.json"
   ],
@@ -36,7 +37,7 @@
   "effective": "2025-11-25",
   "lifecycle_status": "in-force",
   "operative_status": "operative",
-  "enforcement_status": "enforceable",
+  "enforcement_status": "unknown",
   "hasTerm": [],
   "embodies_determination": [
     "https://publedge.org/determination/us-co-legislature-statute-2025-sb25b-004-issuance.json"

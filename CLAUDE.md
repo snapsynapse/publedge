@@ -35,7 +35,7 @@ published static site under `docs/` (served by GitHub Pages from `main /docs`).
 
 | Path | Purpose |
 |---|---|
-| `PROTOCOL.md` | The specification (spec version `v0.2.0`, decoupled from npm version) |
+| `PROTOCOL.md` | The specification (spec version `v1.0.0`, decoupled from npm version) |
 | `PRIOR-ART.md`, `DEFINITIONS.md` | Prior-art survey; canonical vocabulary |
 | `MANIFEST.yaml` | SHA-256 hashes for every canonical file |
 | `_templates/jia/`, `_templates/rma/` | Fill-in templates with `{{variable}}` placeholders |
@@ -56,7 +56,7 @@ published static site under `docs/` (served by GitHub Pages from `main /docs`).
 ./scripts/validate-hashes.sh          # verify content integrity
 node scripts/validate.js              # cross-reference + frontmatter checks
 npm run build                         # build.js + build-extras.js -> regenerate docs/
-npm run verify                        # freshness / drift check (also runs weekly in CI)
+npm run verify                        # freshness / drift check (manual only)
 ```
 
 After **intentional** content edits, refresh hashes with

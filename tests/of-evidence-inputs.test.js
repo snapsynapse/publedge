@@ -238,7 +238,7 @@ test('withdrawn draft issuance remains reserved without a successor', t => {
     assert.deepEqual(fs.readdirSync(dir), []);
 });
 
-test('development fixture pins every exclusion and separates the live 0.6 profile', () => {
+test('v1 projection matches the independently pinned profile and keeps every exclusion', () => {
     const fixture = 'tests/fixtures/of-v1-candidate/';
     const readJson = relative => JSON.parse(fs.readFileSync(path.join(ROOT, relative), 'utf8'));
     // A regenerated declaration must not silently authorize removing a hold.
@@ -248,8 +248,8 @@ test('development fixture pins every exclusion and separates the live 0.6 profil
         assert.equal(digestFile(fixture + file), expected, file);
     }
     const live = 'docs/.well-known/obligation-first-naming-profile';
-    assert.equal(digestFile(live + '.jsonld'), '01245abaae4ebfac855b48f62ea1e02178d158f0d21befb1579f2cd087e5e7ab');
-    assert.equal(digestFile(live + '-manifest.txt'), 'e1370c3231e38297c7feb5c73dccaff73b3c2596accf839faf36618f5f3747ee');
+    assert.equal(digestFile(live + '.jsonld'), '2ced8acf29c2ef8312df778a855ea866f9ebe1dff35cf0c440e62383996ac801');
+    assert.equal(digestFile(live + '-manifest.txt'), 'be6dd1b4bb13b7ff2bb4d1ba4944da958af8c0b8a2c2af96a53ba2a31430dd1c');
     assert.deepEqual(readJson(fixture + 'profile.jsonld'), {
         ...readJson(live + '.jsonld'),
         profileVersion: '2.0.3',

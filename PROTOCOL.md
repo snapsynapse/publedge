@@ -1,10 +1,10 @@
 ---
 "@type": "https://w3id.org/semanticarts/ns/ontology/gist/Specification"
 title: "PubLedge Protocol"
-version: "0.2.0"
+version: "1.0.0"
 license: "CC-BY-4.0"
 created: 2026-04-18
-modified: 2026-10-15
+modified: 2026-12-31
 ---
 
 # PubLedge Protocol
@@ -12,6 +12,10 @@ modified: 2026-10-15
 PubLedge is an open recordkeeping protocol for fact-specific written interpretations between two parties.
 
 A PubLedge record captures a question, an answer, who agreed to it, what statutes or rules it relies on, and what the parties are now permitted, required, or restricted from doing as a result. Records are plain markdown with structured frontmatter. They are versioned in git, hash-pinned for integrity, and machine-readable through schemas bound to an open upper ontology.
+
+## Edition and evidence
+
+This edition uses September 30, 2026 inclusive in Denver. The registry also retains later evidence. Compare issue, commencement, expiry and observation dates separately. A signature can support issuance without settling commencement or present legal effect. A checksum identifies bytes. It does not establish issuance, force, the authority of a signer or compliance. Draft and unresolved records must retain their limitations when exported. Keep retired identifiers resolvable without inferring a successor.
 
 ## What PubLedge is for
 

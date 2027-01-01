@@ -9,7 +9,7 @@
     }
   },
   "adopter": "https://publedge.org/",
-  "applies_to": "obligation-first >=0.6.0 <0.7.0",
+  "applies_to": "obligation-first >=1.0.0 <1.0.1",
   "contexts": {
     "[\"https://obligationfirst.org/v1/context.jsonld\",{\"pub\":\"https://publedge.org/vocab/\",\"admission_status\":\"pub:admissionStatus\",\"projection_basis\":\"pub:projectionBasis\",\"source_review_conflicts\":\"pub:sourceReviewConflicts\",\"pub:evidence_inputs\":{\"@id\":\"https://publedge.org/vocab/evidence_inputs\",\"@context\":{\"admission_status\":\"pub:inputAdmissionStatus\",\"canonical_sha256\":\"pub:canonicalSha256\",\"canonical_unit\":\"pub:canonicalUnit\",\"native_file_sha256\":\"pub:nativeFileSha256\",\"native_path\":\"pub:nativePath\",\"retained_primary_sha256\":\"pub:retainedPrimarySha256\",\"review_packet_sha256\":\"pub:reviewPacketSha256\",\"unresolved\":\"pub:unresolved\",\"unresolved_review_state\":\"pub:unresolvedReviewState\"}}}]": 125,
     "[\"https://obligationfirst.org/v1/context.jsonld\",{\"pub\":\"https://publedge.org/vocab/\"}]": 15
@@ -1408,9 +1408,9 @@
         "present": 15
       },
       "enforcement_status": {
-        "explicit_unknown": 2,
+        "explicit_unknown": 3,
         "missing": 0,
-        "populated": 14,
+        "populated": 13,
         "present": 16
       },
       "evidence_type": {
@@ -1450,9 +1450,9 @@
         "present": 16
       },
       "notes": {
-        "missing": 15,
-        "populated": 1,
-        "present": 1
+        "missing": 14,
+        "populated": 2,
+        "present": 2
       },
       "operative_status": {
         "explicit_unknown": 3,
@@ -2332,7 +2332,7 @@
     "Term",
     "Tombstone"
   ],
-  "naming_profile_version": "2.0.2",
+  "naming_profile_version": "2.0.3",
   "nested_edges": [
     [
       "https://publedge.org/instrument/us-ut-oaip-jia-2026-001.json",
@@ -8155,7 +8155,7 @@
       ],
       "source": "https://leg.colorado.gov/bills/sb26-189",
       "source_citation": "Colorado SB 26-189 (2026 Regular Session), Governor Signed May 14, 2026",
-      "source_locator": "Summary",
+      "source_locator": "Signed SB 26-189, § 1, C.R.S. § 6-1-1706(3)(a)–(d), (f) and (4), and act § 5",
       "source_review_conflicts": null
     },
     "https://publedge.org/obligation/sb26-189-admt-act-obligations-admt-correction-and-human-review.json": {

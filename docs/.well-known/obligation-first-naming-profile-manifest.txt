@@ -1,8 +1,8 @@
 profile-path: /.well-known/obligation-first-naming-profile.jsonld
-profile-version: 2.0.2
-profile-sha256: 01245abaae4ebfac855b48f62ea1e02178d158f0d21befb1579f2cd087e5e7ab
+profile-version: 2.0.3
+profile-sha256: 2ced8acf29c2ef8312df778a855ea866f9ebe1dff35cf0c440e62383996ac801
 profile-bytes: 2085
 adopter: https://publedge.org/
 spec: obligation-first
-spec-version-range: >=0.6.0, <0.7.0
+spec-version-range: >=1.0.0 <1.0.1
 canonical-url: https://publedge.org/.well-known/obligation-first-naming-profile.jsonld

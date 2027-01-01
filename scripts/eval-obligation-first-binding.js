@@ -143,6 +143,15 @@ if (delayAct?.enacted !== '2025-08-28' || delayAct?.effective !== '2025-11-25') 
     failures.push('SB25B-004: signature must not replace the evidenced act commencement date');
 }
 
+if (delayAct?.enforcement_status !== 'unknown' || !delayAct.notes?.includes('only to the effective-date amendment')) {
+    failures.push('SB25B-004: delay cannot imply enforcement of the underlying duties');
+}
+const cure = recordsById.get('https://publedge.org/obligation/sb26-189-admt-act-obligations-admt-60-day-cure-period.json');
+if (cure?.['@type'] !== 'of:Permission' || !cure.source_locator?.includes('6-1-1706(3)') ||
+    !/January 1, 2027.*deems cure possible.*Attorney General may bring an action.*sixty days after receipt.*knowing or repeated.*can demonstrate.*court may consider.*January 1, 2030.*no new private right/.test(cure.content)) {
+    failures.push('SB26-189: preserve the authorized actor, conditions, timing and exception');
+}
+
 const jiaTerm = recordsById.get('https://publedge.org/term/utah-mental-health-chatbot-disclosure-2026q2-first-session.json');
 if (!jiaTerm) {
     failures.push('missing Utah mental-health chatbot JIA term');

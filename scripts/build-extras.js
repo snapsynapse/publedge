@@ -880,9 +880,9 @@ function writeMcpDiscovery() {
 // aspirational: the regex patterns below are derived from the published
 // records, so `npm run validate:of` and this file cannot disagree silently.
 // PubLedge mints no Proceeding or Allegation records, so those types are absent.
-const OF_NAMING_PROFILE_VERSION = '2.0.2';
-const OF_SPEC_APPLIES_TO = 'obligation-first >=0.6.0 <0.7.0';
-const OF_SPEC_VERSION_RANGE = '>=0.6.0, <0.7.0';
+const OF_NAMING_PROFILE_VERSION = '2.0.3';
+const OF_SPEC_APPLIES_TO = 'obligation-first >=1.0.0 <1.0.1';
+const OF_SPEC_VERSION_RANGE = '>=1.0.0 <1.0.1';
 
 function ofEntityProfile(segment, crosswalks) {
     const space = `${SITE_URL}${segment}/`;

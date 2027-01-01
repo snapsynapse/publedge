@@ -55,7 +55,7 @@ function rpc(proc, id, method, params) {
         });
 
         const packagedReadme = fs.readFileSync(path.join(tempDir, 'node_modules', 'publedge', 'README.md'), 'utf8');
-        if (!packagedReadme.includes(`Package v${packageVersion}; protocol specification v0.2.0.`)) {
+        if (!packagedReadme.includes(`Package v${packageVersion}; protocol specification v1.0.0.`)) {
             failures.push('installed package README is missing its package and protocol version contract');
         }
         for (const [pattern, label] of [
