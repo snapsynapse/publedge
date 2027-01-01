@@ -2,19 +2,19 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.snapsynapse/publedge",
   "title": "PubLedge",
-  "description": "Open recordkeeping protocol for JIAs, RMAs, no-action letters, and analogous instruments.",
+  "description": "Frozen public recordkeeping examples (2026-09-30). Monitoring and updates have ended.",
   "websiteUrl": "https://publedge.org/",
   "repository": {
     "url": "https://github.com/snapsynapse/publedge",
     "source": "github"
   },
-  "version": "0.2.5",
+  "version": "1.0.0",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "publedge",
-      "version": "0.2.5",
+      "version": "1.0.0",
       "transport": {
         "type": "stdio"
       }
@@ -31,7 +31,7 @@
       "legal_graph_position": 3,
       "legal_graph_narrative": "https://aiincidentlaw.org/docs/legal-graph.html",
       "protocol_spec": "https://publedge.org/PROTOCOL.md",
-      "spec_version": "v0.2.0"
+      "spec_version": "v1.0.0"
     }
   }
 }

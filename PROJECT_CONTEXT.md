@@ -51,9 +51,9 @@ registry through structured endpoints and the MCP server.
 - Ontology: https://semanticarts.com/gist/
 - Related: https://everyailaw.com · https://knowledge-as-code.com
 
-## Current status (2026-09)
+## Current status (2026-12)
 
-Public and maintained. Spec at `v0.2.0`; package `v0.2.5` is published to npm
+The v1.0.0 package and protocol await selection. Historical package `v0.2.5` is published to npm
 and the Official MCP Registry. Current npm, MCP Registry, Git tag, and GitHub
 Release observations are recorded in `design/publication-state.json`. PubLedge is the
 thin recordkeeping convention of the PAICE legal graph. Standalone product expansion is parked pending a concrete
@@ -62,7 +62,7 @@ legal-graph, regulator, court, civic-body, or adopter demand signal. See
 
 ## Maintenance scope
 
-Weekly checks flag overdue records and temporal inconsistencies for human review. A separate manual pilot observes three selected official sources and retains inaccessible sources and unresolved findings. It does not renew verification dates, legal statuses, or the wider corpus. Independent missing-run monitoring and recovery email acceptance remain open. The September 6 pilot left all nine overdue record reviews open; its retained receipt is historical evidence, not a new verification.
+This is a frozen reference for the September 30, 2026 edition. Monitoring and updates have ended. Manual checks can flag stale records and temporal inconsistencies. The closed review retains seven holds and 28 other records without fresh human verification. No review date or legal status changed on closure. The September 6 pilot left all nine overdue record reviews open; its retained receipt is historical evidence, not a new verification.
 
 ## Documentation audit map
 

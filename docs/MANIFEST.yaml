@@ -25,8 +25,8 @@
 #   - Workshop scratchpad (_workshop/)
 
 bundle: publedge
-bundle_version: 0.2.3
-bundle_date: 2026-09-08
+bundle_version: 1.0.0
+bundle_date: 2026-12-31
 description: >
   PubLedge open recordkeeping protocol for fact-specific written
   interpretations between two parties.
@@ -73,7 +73,7 @@ files:
 
   - path: .github/workflows/build.yml
     role: ci
-    hash: sha256:60a30f8fbbdfa08e2ced560d72a3f568671c059d807436d1562807b10673d811
+    hash: sha256:84191f8fc0c75fb4a6d0ea65b867afde8cf6321457199f57c97b30487884985a
     note: .github/workflows/build.yml
 
   - path: .github/workflows/verify.yml
@@ -108,17 +108,17 @@ files:
 
   - path: server.json
     role: config
-    hash: sha256:bd894c77c334b85e83a29550cfd07092868d2ed13665f9582f0766ed0cf4d9a0
+    hash: sha256:d4177ece218b73d391c4e428d36fd2b3fa8a9ae615bee607bad8da41f626f6ee
     note: server.json
 
   - path: package.json
     role: config
-    hash: sha256:5ded7128665499296d4c1b1cb7e5572b55544f39e99c82bfe26fa07d631f624c
+    hash: sha256:c67f1824eb4c45273abbb08ed85c5a6847b0b48cef4aea97c2e7e5b02ee28efd
     note: package.json
 
   - path: package-lock.json
     role: config
-    hash: sha256:61047a8a989d634b6076eb351acc47ebf71f75fb48040855c770ad4d13ed7d6d
+    hash: sha256:1ed3c25a96cdb8b1720e6b24325eff2f48beda05f38044ab1bbfa96c8425c97f
     note: package-lock.json
 
   - path: project.yml
@@ -393,7 +393,7 @@ files:
 
   - path: CHANGELOG.md
     role: protocol
-    hash: sha256:5a47b0420b1d5cdadd20d8ac10ccf7a6e5b2ee631e507dc33e4c3efd92654930
+    hash: sha256:f710d5832ff1fbf04582092b866f9db318cafa98d08e83748b7ba1fd70170669
     note: CHANGELOG.md
 
   - path: CONTRIBUTING.md
@@ -413,12 +413,12 @@ files:
 
   - path: PROTOCOL.md
     role: protocol
-    hash: sha256:9d8bb67279e410f8916c432728d2ed85dab5e5595d8aec8d0d911381110c3ba1
+    hash: sha256:55b470bed13b59508e19aa7dc3196b5a768795f469085a371da112e5ffb0fdf0
     note: PROTOCOL.md
 
   - path: README.md
     role: protocol
-    hash: sha256:0f4bad302424c51a32191e264d05bcf472dcd165b7fb6405a66934c7f5dbba42
+    hash: sha256:e2a991ff9ae152344f700e0527b1595db6a4f3992ce2a2b14f57f74f8d19977e
     note: README.md
 
   - path: RELEASE_NOTES-v0.2.2.md
@@ -441,9 +441,14 @@ files:
     hash: sha256:103efd529e4dc45935bdc448d6c67bcb08a3c4fc489b9c841436cd12a342dbeb
     note: RELEASE_NOTES-v0.2.5.md
 
+  - path: RELEASE_NOTES-v1.0.0.md
+    role: release-notes
+    hash: sha256:917a3a0d7660df11853408b479f6229e9d82f0d89d4b16b5d11d5f81f5f7a428
+    note: RELEASE_NOTES-v1.0.0.md
+
   - path: ROADMAP.md
     role: protocol
-    hash: sha256:899af62f2847b0bb2fcb12b75137bed9536836cea3a42273922905f8fd1bfb02
+    hash: sha256:1c2d131123f5c37ae2a60ef88aeeaaa4ab42dec90c1c19e3282f28708fc9a7bb
     note: ROADMAP.md
 
   - path: INTENT.md
@@ -553,12 +558,12 @@ files:
 
   - path: scripts/build-extras.js
     role: tooling
-    hash: sha256:892e35d01e05de0082734f84b513bc8c8f6202d92976408e8c2df413db939a12
+    hash: sha256:6a526a76717bb5899674c83af495f5e9d867e95f8defd90f52dea08adc99e38e
     note: scripts/build-extras.js
 
   - path: scripts/build.js
     role: tooling
-    hash: sha256:8a14520332a46ef7560089936ce696cdba388d5725da5f04f277cf3553ead36d
+    hash: sha256:6b54f75055813e4264cecd6eb99d87b8f25ca1599079e78b00b865921a4ab162
     note: scripts/build.js
 
   - path: scripts/check-production-search.mjs
@@ -663,12 +668,12 @@ files:
 
   - path: scripts/eval-package-smoke.js
     role: tooling
-    hash: sha256:a668d4a75074f75da1b55d596c6c365072a7037050cf2862e2beb107242ce187
+    hash: sha256:28d0ecb10a4e6b500e1f516bcd9bf209eefc2d42802f79d5924d39f86450bc1b
     note: scripts/eval-package-smoke.js
 
   - path: scripts/eval-obligation-first-binding.js
     role: tooling
-    hash: sha256:a56dbe5fbe5bb880801d1dfb32df5040cfd92283884f2b8627028d5b5fde711c
+    hash: sha256:66c749eb5c6c7d099372e8d9aee4a13781398a18c7c98a31c43b653a7f0a7808
     note: scripts/eval-obligation-first-binding.js
 
   - path: scripts/eval-parser.js
@@ -783,7 +788,7 @@ files:
 
   - path: scripts/lib/obligation-first.js
     role: tooling
-    hash: sha256:f34219429949cf9e9717fabbf24d966e2984d5ac91fdeb4b5daa1dfd374a71fd
+    hash: sha256:b509d0b7d46423dbfd272c1a33321544a57475207ca14e4f69f8306589e418a8
     note: scripts/lib/obligation-first.js
 
   - path: scripts/lib/temporal-status.js
@@ -838,17 +843,17 @@ files:
 
   - path: CLAUDE.md
     role: agent-guidance
-    hash: sha256:e9147e4560a7c060e09babe1efbde4326c6b3a542259600a5518279fc5666699
+    hash: sha256:a6242852d3c1c123717adaf45c8d214ed3641798d56787e305e5cc75cd1ea42f
     note: CLAUDE.md
 
   - path: PROJECT_CONTEXT.md
     role: agent-guidance
-    hash: sha256:273ac3473924c9d98f2399f15f553b8cae8f6eb8bd431e660963f634a6b197d6
+    hash: sha256:56589f5b024d77a6ead20162ff9f7afd9115bd7f6ef5fe2076cb2e00eef63160
     note: PROJECT_CONTEXT.md
 
   - path: about/index.html
     role: site-source
-    hash: sha256:551297f6cf9914ee10c1d3fbdd0ebe4045493e91fc765880288566b406a3a4e4
+    hash: sha256:e6a8df509e3c9e7b6e28e27e32092ced6af8571dfa8d330505ddb0abcfc094df
     note: about/index.html
 
   - path: assets/search.js
@@ -883,7 +888,7 @@ files:
 
   - path: reference/prior-art/index.html
     role: site-source
-    hash: sha256:a46dd0e90b0e27d24b962f5bb7e70abf1da7cdcbc7bee3a648d39f3698c497ab
+    hash: sha256:1656b93195e2f988a6df92f59b2f75e31d3efaa59096c24cefc7f94bb56e4e43
     note: reference/prior-art/index.html
 
   - path: reference/registry/index.html
@@ -898,7 +903,7 @@ files:
 
   - path: reference/vocabulary/index.html
     role: site-source
-    hash: sha256:258613f3461a78b3eb2005c64408c4cc92655e8594304c88634be5e9cef58d4e
+    hash: sha256:9a7ebb8cb959a120abf626b5a9ca99e47beea12c070f1b794f5b4fb75ee7b4f7
     note: reference/vocabulary/index.html
 
   - path: vendor/gist/gistCore.ttl
@@ -1043,7 +1048,7 @@ files:
 
   - path: tests/of-evidence-inputs.test.js
     role: code
-    hash: sha256:86bc3bd6131d71b4fab01bee7af21838a46d60ae08364ffd10215cf4c5f4f1b1
+    hash: sha256:0d30972fc0d231b2842090d262df7ffa0f7fe85d67ba05e3c8e851050c8046ef
     note: Per-kind native evidence input and review-boundary regressions
 
   - path: tests/of-wrapper-exit.test.js
@@ -1058,7 +1063,7 @@ files:
 
   - path: design/publication-state.json
     role: evidence
-    hash: sha256:d8358bbf7f0bae9cbd334536174a19e41c08bd6e5ba57281d307c77e78a645c4
+    hash: sha256:c347bd6ff88e09e9fe5d5c0daf82b9469dc0274a4d0a9b8c3aeca797e47d0ec8
     note: Independent provider observations and hosted selection policy
 
   - path: design/PUBLISHED-MCP-0.2.2.snapshot.json

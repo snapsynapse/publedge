@@ -1,8 +1,8 @@
 {
   "@context": "https://obligationfirst.org/v1/context.jsonld",
   "@type": "of:NamingProfile",
-  "profileVersion": "2.0.2",
-  "appliesTo": "obligation-first >=0.6.0 <0.7.0",
+  "profileVersion": "2.0.3",
+  "appliesTo": "obligation-first >=1.0.0 <1.0.1",
   "adopter": "https://publedge.org/",
   "entities": {
     "Authority": {

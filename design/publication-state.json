@@ -1,11 +1,16 @@
 {
   "schema_version": 1,
-  "document_updated": "2026-11-04",
+  "document_updated": "2026-12-31",
   "package": {
     "name": "publedge",
     "registry_server_name": "io.github.snapsynapse/publedge"
   },
-  "source_candidate": null,
+  "source_candidate": {
+    "version": "1.0.0",
+    "status": "unpublished-source",
+    "base_commit": "4dc2d3f74d4e6a6a3602dcff071662f8cc66607c",
+    "working_tree": true
+  },
   "observations": {
     "npm": {
       "status": "published",

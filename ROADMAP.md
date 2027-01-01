@@ -19,7 +19,7 @@ Maintenance remains limited to existing-record fidelity, Obligation-First compat
 
 ## Current version
 
-Package `v0.2.5`; protocol specification `v0.2.0`. Current npm, MCP Registry, GitHub tag, and GitHub Release observations are recorded in the [publication state](design/publication-state.json).
+Package `v1.0.0`; protocol specification `v1.0.0`. Current npm, MCP Registry, GitHub tag, and GitHub Release observations are recorded in the [publication state](design/publication-state.json).
 
 ## Current disposition
 

@@ -31,7 +31,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           repository: snapsynapse/obligation-first
-          ref: c399a0103ca04c9617bc59b3a9a4b69f88448642
+          ref: f217f7f92ff9ab75b3b8d61b31d58794b7a946aa
           path: obligation-first
           persist-credentials: false
 

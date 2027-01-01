@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Not all v0.1.0-pre history is versioned separately; early drafting work was compressed into a single prerelease entry below. Subsequent releases are tracked individually.
 
+## 1.0.0 - 2026-12-31
+
+Distinguish draft, issuance and operative effect. Keep the extension and its dependent records outside September answers. The two legislature identity links are withdrawn without replacements. A digest establishes byte identity only. Preserve all seven held reviews and leave human dates unchanged. Read the Colorado cure provision as a conditional enforcement power of the Attorney General. The timing amendment alone establishes no enforcement status. Keep the two federal examples for structural validation only. See [migration and edition limits](RELEASE_NOTES-v1.0.0.md).
+
 ## Unreleased
 
 Source admission, per-kind evidence, and qualified legal uncertainty. The protocol specification remains v0.2.0 and the Obligation-First record contract remains v0.6. Current provider-specific package, MCP Registry, Git tag, and GitHub Release observations are recorded in `design/publication-state.json`.

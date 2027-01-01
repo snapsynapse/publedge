@@ -2757,7 +2757,7 @@ function build() {
         '',
         '## Maintenance scope',
         '',
-        "Weekly checks flag overdue records and temporal inconsistencies for human review. A separate manual pilot observes three selected official sources and retains inaccessible sources and unresolved findings. It does not renew verification dates, legal statuses, or the wider corpus. Independent missing-run monitoring and recovery email acceptance remain open.",
+        "This is a frozen reference for the September 30, 2026 edition. Monitoring and updates have ended. Manual checks can flag stale records and temporal inconsistencies. The closed review retains seven holds and 28 other records without fresh human verification. No review date or legal status changed on closure.",
         '',
         `## ${cPlural}`,
         '',
@@ -2794,7 +2794,7 @@ function build() {
 
     // agents.json — agent-readable site metadata
     const agentsJson = {
-        maintenance_scope: "Weekly checks flag overdue records and temporal inconsistencies for human review. A separate manual pilot observes three selected official sources and retains inaccessible sources and unresolved findings. It does not renew verification dates, legal statuses, or the wider corpus. Independent missing-run monitoring and recovery email acceptance remain open.",
+        maintenance_scope: "This is a frozen reference for the September 30, 2026 edition. Monitoring and updates have ended. Manual checks can flag stale records and temporal inconsistencies. The closed review retains seven holds and 28 other records without fresh human verification. No review date or legal status changed on closure.",
         schema_version: '1.0',
         site: {
             name: config.name || 'Knowledge Base',

@@ -311,6 +311,9 @@ function buildInstrumentRecords(config, data, determinations) {
     return data.containers.map(container => {
         const force = normativeForce(container);
         const instrumentId = instrumentUri(config, container.id);
+        // Commencement of a delay amendment supplies no assertion that the
+        // underlying duties were enforceable on that date or at the cutoff.
+        const delay = container.id === 'us-co-legislature-statute-2025-sb25b-004';
         return withEvidenceBoundary(compact({
             '@context': recordContext(config),
             '@type': 'of:Instrument',
@@ -320,7 +323,7 @@ function buildInstrumentRecords(config, data, determinations) {
             short_title: container.title || container.name || container.id,
             supersedes: container.supersedes ? [].concat(container.supersedes).map(id => instrumentUri(config, id)) : undefined,
             describesSameEntityAs: container.describesSameEntityAs || undefined,
-            notes: container.of_notes || undefined,
+            notes: delay ? 'Operative refers only to the effective-date amendment. Its commencement does not establish enforcement of the affected duties.' : container.of_notes || undefined,
             issuedBy: container.issued_by ? [authorityUri(config, container.authority)] : undefined,
             parties: containerPartyUris(config, container).length ? containerPartyUris(config, container) : undefined,
             actor_roles: containerActorRoles(config, container).length ? containerActorRoles(config, container) : undefined,
@@ -330,7 +333,7 @@ function buildInstrumentRecords(config, data, determinations) {
             effective: container.effective || undefined,
             lifecycle_status: container.lifecycle_status || normalizeStatus(container.status),
             operative_status: container.operative_status || operativeStatus(container.status, force),
-            enforcement_status: container.enforcement_status || enforcementStatus(container, force),
+            enforcement_status: delay ? 'unknown' : container.enforcement_status || enforcementStatus(container, force),
             hasTerm: termsByInstrument.get(container.id) || [],
             resulting_instrument: undefined,
             embodies_determination: determinationByInstrument.has(instrumentId) ? [determinationByInstrument.get(instrumentId)] : undefined,
@@ -390,6 +393,15 @@ function scopedPosition(mapping, primary, container, provision) {
     if (isOriginalDraft(container) && id === 'disclose-genai-on-first-session') {
         if (container.terms?.length !== 1 || !container.terms[0].text) throw new Error('Missing exact draft disclosure');
         return position(container.terms[0].text, mapping.source_heading, 'Proposed first-access and resumption disclosure');
+    }
+    if (mapping.regulation === 'us-co-legislature-statute-2026-sb26-189' && id === 'admt-60-day-cure-period') {
+        // The authorized act in subsection (3)(b) belongs to the AG.
+        // Subsection (3)(d) separately permits a court to consider mitigation.
+        return position(
+            'For consequential decisions made from January 1, 2027, the Attorney General must give notice to a developer or deployer if the Attorney General deems cure possible. The Attorney General may bring an action if the violation remains uncured sixty days after receipt. A cure period is unnecessary for a knowing or repeated violation that the Attorney General finds and can demonstrate. For violations discovered during enforcement, a court may consider timely cure after written notice in mitigation of monetary relief. Subsection (3) is repealed January 1, 2030. Part 17 creates no new private right of action.',
+            'Signed SB 26-189, § 1, C.R.S. § 6-1-1706(3)(a)–(d), (f) and (4), and act § 5',
+            'Attorney General action after notice and opportunity to cure'
+        );
     }
     // The six historical types remain for identifier continuity. The scoped
     // wording distinguishes defenses and forbearance from independent duties.

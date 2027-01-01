@@ -3,7 +3,7 @@
 [![Project Status: Suspended – Initial development has started, but there has not yet been a stable, usable release; work has been stopped for the time being but the author(s) intend on resuming work.](https://www.repostatus.org/badges/latest/suspended.svg)](https://www.repostatus.org/#suspended)
 
 [![CI](https://github.com/snapsynapse/publedge/actions/workflows/build.yml/badge.svg)](https://github.com/snapsynapse/publedge/actions/workflows/build.yml)
-[![Spec](https://img.shields.io/badge/spec-v0.2.0-blue)](PROTOCOL.md)
+[![Spec](https://img.shields.io/badge/spec-v1.0.0-blue)](PROTOCOL.md)
 [![Registry](https://img.shields.io/badge/registry-16%20instruments%20%C2%B7%2032%20obligations%20%C2%B7%205%20authorities-informational)](data/examples/instruments/)
 [![Content license: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey)](LICENSE-CC-BY-4.0)
 [![Code license: Apache 2.0](https://img.shields.io/badge/code-Apache%202.0-lightgrey)](LICENSE-APACHE)
@@ -11,9 +11,11 @@
 
 Open recordkeeping protocol for fact-specific written interpretations between two parties — Joint Interpretation Agreements (JIAs), Regulatory Mitigation Agreements (RMAs), no-action letters, private letter rulings, advisory opinions, and analogous civic instruments (HOA decision logs, co-op governance records, flying-club asset agreements, and the like).
 
+This frozen reference covers the September 30, 2026 edition. Check individual dates and sources before use. PAICE.work PBC prepared this edition. Snap Synapse is taking responsibility for the domain, repository and accounts. Existing license terms apply. Monitoring and updates have ended. No ongoing support is promised.
+
 Plain markdown with structured frontmatter. SHA-256 manifest checks provide source-to-manifest consistency. Bound to the [Semantic Arts gist](https://semanticarts.com/gist/) upper ontology so records from different authorities can be queried together.
 
-**Public and maintained. Package v0.2.5; protocol specification v0.2.0. The MCP server supports the MCP 2026-07-28 stateless core plus the legacy 2024-11-05 handshake. Current npm, MCP Registry, GitHub tag, and GitHub Release observations are recorded in the [publication state](https://publedge.org/design/publication-state.json). Standalone product expansion is parked pending a concrete legal-graph or adopter demand signal.**
+**Package v1.0.0; protocol specification v1.0.0. The MCP server supports the MCP 2026-07-28 stateless core plus the legacy 2024-11-05 handshake. Current npm, MCP Registry, GitHub tag, and GitHub Release observations are recorded in the [publication state](https://publedge.org/design/publication-state.json). Standalone product expansion is parked pending a concrete legal-graph or adopter demand signal.**
 
 ## Who this is for
 
@@ -45,7 +47,7 @@ The December 29, 2026 catalog update retired three demonstration examples. Their
 
 The two remaining federal demonstration remaps (CFPB and CFTC) and their exclusively dependent obligations and authorities are frozen schema fixtures, published for structural illustration and not reviewed for currentness. Their recorded human dates stay unchanged; [INTENT.md](INTENT.md) owns scope and `project.yml` names the exact fixture IDs.
 
-Weekly checks flag overdue records and temporal inconsistencies for human review. A separate manual pilot observes three selected official sources and retains inaccessible sources and unresolved findings. It does not renew verification dates, legal statuses, or the wider corpus. Independent missing-run monitoring and recovery email acceptance remain open. See [the maintenance pilot](ops/MAINTENANCE-PILOT.md) for dated evidence and review boundaries.
+This is a frozen reference for the September 30, 2026 edition. Monitoring and updates have ended. Manual checks can flag stale records and temporal inconsistencies. The closed review retains seven holds and 28 other records without fresh human verification. No review date or legal status changed on closure. See [the maintenance pilot](ops/MAINTENANCE-PILOT.md) for dated evidence and review boundaries.
 
 ## Machine-readable endpoints
 
@@ -116,7 +118,7 @@ curl -sS https://publedge.org/us/federal/cfpb/ao/2022-001/record.json | jq '.id,
   "mcpServers": {
     "publedge": {
       "command": "npx",
-      "args": ["-y", "publedge@0.2.5"]
+      "args": ["-y", "publedge@1.0.0"]
     }
   }
 }
