@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "package": {
+    "name": "publedge",
+    "version": "1.0.0",
+    "integrity": "sha512-NL/yCqBoHKWRSZjUSjSiFgwq9SqdIrIG1d1PbH/o8YbzBh97UvbOvgeH+kC/3sk+u4ASbF3kp3hFpdBgq1EBAQ==",
+    "tarball_sha256": "7f2dbae666b9bc584450ec0beff794b2c079fe3f091c223611e51e1054e10481",
+    "file_count": 68,
+    "unpacked_size": 312919
+  },
+  "runtime": {
+    "server_name": "PubLedge",
+    "server_version": "1.0.0",
+    "protocol_versions": [
+      "2026-07-28",
+      "2024-11-05"
+    ],
+    "network_during_replay": false
+  },
+  "tools": {
+    "count": 13,
+    "free_count": 13,
+    "authenticated": [],
+    "names": [
+      "list_obligations",
+      "get_obligation",
+      "list_legal-instruments",
+      "get_legal-instrument",
+      "list_authorities",
+      "get_authority",
+      "search",
+      "get_matrix",
+      "get_mappings",
+      "fetch_by_url",
+      "search_obligations",
+      "get_upcoming",
+      "get_recently_changed"
+    ]
+  },
+  "embedded_discovery": {
+    "mcp_json_sha256": "c4eeab49387e1bf3a17687bb0eaa2d50ba54aa79c4125ca01a0a2895b1b0d2b4",
+    "readme_sha256": "e2a991ff9ae152344f700e0527b1595db6a4f3992ce2a2b14f57f74f8d19977e"
+  },
+  "guide": {
+    "packaged": false,
+    "source_candidate_path": "reference/verify/index.html",
+    "source_candidate_sha256": "ab0a9b516003258cbef0e8e9dcf0ac82c0702c3a6e705301efa9acd88ee93391",
+    "hosted_url": "https://publedge.org/reference/verify/",
+    "hosted_sha256": "aa15e3f267fe8e4ba4c233e6246ec171a4169dccd3e059c6a4336fa993cfae63"
+  },
+  "verification": {
+    "observed_at": "2027-01-01T04:03:22.898Z",
+    "method": "Verified the anonymous npm v1.0.0 tarball, integrity and file contents. Installed it in an isolated consumer and checked MCP initialization and tool discovery offline."
+  }
+}

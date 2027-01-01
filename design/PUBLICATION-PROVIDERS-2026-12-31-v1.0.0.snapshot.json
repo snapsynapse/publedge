@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "observed_on": "2026-12-31",
+  "limits": "The normalized provider fields are retained evidence. unretained_response_sha256 records the digest observed during retrieval but cannot revalidate response bytes because raw responses are not retained here. Provider endpoints can change after observation. The channels are independent, even when this checkpoint observed all four at v0.2.5.",
+  "npm": {
+    "observation_status": "published",
+    "observed_at": "2027-01-01T04:03:22.898Z",
+    "evidence_url": "https://registry.npmjs.org/publedge/1.0.0",
+    "unretained_response_sha256": "9a9c8ad0ff39888be0ea79a8b85bf1d270cc21bb4648a8844ca373a7b88e4a6f",
+    "name": "publedge",
+    "version": "1.0.0",
+    "integrity": "sha512-NL/yCqBoHKWRSZjUSjSiFgwq9SqdIrIG1d1PbH/o8YbzBh97UvbOvgeH+kC/3sk+u4ASbF3kp3hFpdBgq1EBAQ==",
+    "shasum": "e39baf72a728362807db07122deab1bb412fce91",
+    "tarball_sha256": "7f2dbae666b9bc584450ec0beff794b2c079fe3f091c223611e51e1054e10481",
+    "file_count": 68,
+    "unpacked_size": 312919,
+    "published_at": "2027-01-01T03:54:23.716Z",
+    "time_response_sha256": "a081b1b7bc9a4e41c88beae99631e52b33273633acc673326296d240f77f6952",
+    "time_evidence_url": "https://registry.npmjs.org/publedge"
+  },
+  "mcp_registry": {
+    "observation_status": "published",
+    "observed_at": "2027-01-01T04:03:22.898Z",
+    "evidence_url": "https://registry.modelcontextprotocol.io/v0/servers?search=publedge&version=latest",
+    "unretained_response_sha256": "a115122f5f7d969c1a889c7ac9cf12ba11c88ce58e7875d5a79cf81d284e104e",
+    "name": "io.github.snapsynapse/publedge",
+    "version": "1.0.0",
+    "status": "active",
+    "is_latest": true,
+    "published_at": "2027-01-01T03:56:19.03081Z"
+  },
+  "github_tag": {
+    "observation_status": "published",
+    "observed_at": "2027-01-01T04:03:22.898Z",
+    "evidence_url": "https://api.github.com/repos/snapsynapse/publedge/git/refs/tags/v1.0.0",
+    "unretained_response_sha256": "fc3c2db8e225cb45f5fe133aed7baf0bdd0bcf8a55758486d56b23721b379410",
+    "tag": "v1.0.0",
+    "object_type": "tag",
+    "object_sha": "20d09d868b73b6d69bf2fd23b7387cdfcae9ea31",
+    "target_commit": "9b49ad07870de939b94af72397db95d564bdcc19"
+  },
+  "github_release": {
+    "observation_status": "published",
+    "observed_at": "2027-01-01T04:03:22.898Z",
+    "evidence_url": "https://github.com/snapsynapse/publedge/releases/tag/v1.0.0",
+    "unretained_response_sha256": "f34237ebf97a1e053989c74ff05c6f439c1407cf546b75c5a4c32e9f882a2685",
+    "tag": "v1.0.0",
+    "name": "PubLedge v1.0.0",
+    "release_id": 506101723,
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2027-01-01T03:51:54Z",
+    "target_commit": "9b49ad07870de939b94af72397db95d564bdcc19"
+  }
+}

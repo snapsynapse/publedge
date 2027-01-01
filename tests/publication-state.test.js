@@ -203,11 +203,30 @@ test('guide anchor exists, is hash-bound, and remains outside the published pack
     assert.throws(() => validatePublicationState(state, broken, ROOT), /snapshot content drift/);
 });
 
-test('guide revisions retain the publication snapshot and reject stale or mismatched bindings', () => {
+test('guide revisions retain the publication snapshot and reject stale or mismatched bindings', t => {
     const { state, snapshot } = fixtures();
-    assert.ok(state.guide_source);
+    // Simulate a later guide edit without changing the published snapshot.
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), 'publedge-revised-guide-'));
+    t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+    const npm = state.observations.npm;
+    for (const file of ['package.json', 'server.json', npm.artifact_snapshot_path, npm.evidence_path]) {
+        fs.mkdirSync(path.dirname(path.join(root, file)), { recursive: true });
+        fs.copyFileSync(path.join(ROOT, file), path.join(root, file));
+    }
+    const revision = relative => {
+        const file = path.join(root, relative);
+        fs.mkdirSync(path.dirname(file), { recursive: true });
+        const bytes = fs.readFileSync(path.join(ROOT, relative), 'utf8') + '\n<!-- revision -->';
+        fs.writeFileSync(file, bytes);
+        return require('node:crypto').createHash('sha256').update(bytes).digest('hex');
+    };
+    state.guide_source = {
+        supersedes_source_sha256: snapshot.guide.source_candidate_sha256,
+        source_sha256: revision(snapshot.guide.source_candidate_path),
+        generated_sha256: revision('docs/reference/verify/index.html')
+    };
     const before = JSON.stringify(snapshot);
-    const identity = publicMcpIdentity(state, snapshot, ROOT);
+    const identity = publicMcpIdentity(state, snapshot, root);
     assert.equal(identity.version, state.observations.npm.version);
     assert.equal(JSON.stringify(snapshot), before);
     for (const [field, message] of [
@@ -217,14 +236,14 @@ test('guide revisions retain the publication snapshot and reject stale or mismat
     ]) {
         const broken = structuredClone(state);
         broken.guide_source[field] = '0'.repeat(64);
-        assert.throws(() => validatePublicationState(broken, snapshot, ROOT), message);
+        assert.throws(() => validatePublicationState(broken, snapshot, root), message);
     }
     const missing = structuredClone(state);
     delete missing.guide_source;
-    assert.throws(() => validatePublicationState(missing, snapshot, ROOT), /Source candidate guide hash drift/);
+    assert.throws(() => validatePublicationState(missing, snapshot, root), /Source candidate guide hash drift/);
     const malformed = structuredClone(state);
     malformed.guide_source = null;
-    assert.throws(() => validatePublicationState(malformed, snapshot, ROOT), /Guide source binding must be an object/);
+    assert.throws(() => validatePublicationState(malformed, snapshot, root), /Guide source binding must be an object/);
 });
 
 test('generated publication state and evidence snapshots match source bytes', () => {
